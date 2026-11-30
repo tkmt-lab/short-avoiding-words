@@ -1,0 +1,414 @@
+\documentclass[11pt,a4paper]{article}
+\pdftrailerid{}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Dseg}[1]{D_{\le #1}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cost}{\mathcal C}
+\newcommand{\Rnew}{\mathcal R_{\mathrm{new}}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Orb}{\operatorname{Orb}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\id}[1]{\textnormal{\texttt{\detokenize{#1}}}}
+\DeclareMathOperator{\rank}{rank}
+\title{Short avoiding words for binary automata\\with a fixed state and a cyclic complement}
+\author{Tatsuhiko Takimoto\\Independent researcher}
+\date{Distribution 1.0.0, candidate for 1 December 2026\\Manuscript v1.1 with December supplement}
+\begin{document}
+\maketitle
+\begin{abstract}
+One letter of a complete binary automaton fixes a star and cycles the other $m=n-1$ states $C$. The other letter has rank $n-2$ and exactly three preimages of the star, all in $C$. Its main cycle through the star has length $r+1$, its two incoming chains have lengths $1\le l\le L$, and $e=|E|$ states lie on additional cycles, so $m=r+l+L+e$. When $r=1$, $L\ge2$ and $e\ge2$, Theorem~\ref{thm:r1} constructs a word of length at most $2m$ avoiding the star for every placement and permutation on $E$, even without synchronization. For longer main cycles we give sufficient contact conditions. Under synchronization the technical supplement and reported finite computations restrict the unresolved family to $m\ge16$ and its numerical subbranch to $m\ge29$. In the strongly connected synchronizing class $\Omega$ with $r,l,e\ge2$, let $w=m-A_E$, where $A_E$ is the maximum constructed one-state cost on $E$. Every actual core and every permutation on $E$ satisfy at least one of $K4$, $K5$, $J_E$, \id{L_WEIGHTED_EARLY}, and \id{E_TAIL_P1} (Section~\ref{sec:five}) in either domain: (i) $r=l=2$, $L\ge8$, $2L+4\le m\le3L-1$, $w\ge2$; (ii) $r=2$, $3\le l\le L$, all $m$ with $e\ge2$. The general residual family remains open.
+\end{abstract}
+
+\section{The avoiding-word question and the results}
+A word $w$ avoids a state $q$ of a complete deterministic finite automaton if $q\notin Qw$. Kisielewicz, Kowalski, and Szyku\l a~\cite[Conjecture~5]{KKS} ask whether every state of a strongly connected synchronizing $n$-state automaton admits an avoiding word of length at most $2n-2$. This question concerns avoidance of a state, rather than the length of a reset word.
+
+We consider a restricted binary class. Write $Q=\{*\}\sqcup C$, $|C|=m$, and identify $C$ with $\Z_m$ so that $b$ acts as addition by one and fixes $*$. The other letter $a$ satisfies
+\begin{equation}\label{eq:class}
+ \rank(a)=n-2,\qquad |a^{-1}(*)|=3,\qquad a^{-1}(*)\subset C.
+\end{equation}
+The symbol $*$ is always distinct from the coordinate $0\in\Z_m$.
+Words act from left to right. Put $\cost_{\cA}(q)=\min\{|w|:q\notin Qw\}$, with value $\infty$ if no such word exists.
+
+The structural decomposition below gives parameters $r,l,L,e$, with $m=r+l+L+e$: $r+1$ is the length of the cycle containing $*$, $1\le l\le L$ are the lengths of the two chains entering $*$, and $e$ counts states on the additional cycles.
+
+\begin{theorem}[A main cycle of length two]\label{thm:r1}
+Suppose~\eqref{eq:class} holds, $r=1$, $e\ge2$, and $L\ge2$. Then
+\[\cost_{\cA}(*)\le2m=2n-2.\]
+The conclusion holds for every cyclic placement of the chain and cycle states and every permutation on the additional cycles. Synchronization is not required.
+\end{theorem}
+Sections~\ref{sec:transfer}--\ref{sec:o2} give a prose proof. We treat a chain of length one separately from the case in which both chains have length at least two. The distinction is substantive: the second case has a positive counting margin, whereas the first requires an equality analysis for two cyclic intervals.
+
+For $r\ge2$, Section~\ref{sec:o3} proves sufficient conditions based on chain depth and the first safe root contact. Appendix~\ref{app:catalog} gives the full inherited catalogue of 46 predicates, with four further conditions and one same-cycle condition. The canonical conditions and source correspondence are distributed as Technical Supplement~\cite{SUPP}, version~1.1 (distribution~1.0.0), entered through \href{TECHNICAL-SUPPLEMENT.md}{\texttt{TECHNICAL-SUPPLEMENT.md}} beside this PDF. Their union gives the compiled partial result stated in Section~\ref{sec:residual}. Appendix~\ref{app:dependencies} identifies its mathematical dependencies; the compiled result uses the accompanying technical proofs as well as the proofs reproduced here.
+
+\paragraph{Relation to earlier work.}
+Szyku\l a's avoid-or-compress method~\cite[Lemmas~2 and~4, Corollary~5]{Szy} gives general quadratic bounds. Applying Lemma~4 to $S=Qa$, $A=\{*\}$, and including the initial $a$, gives $(n-3)(n-1)+2$, which exceeds $2n-2$ for $n\ge5$. The present argument uses the special cycle-and-chain structure to control the cost of eliminating the three preimages. Preimage and subset methods themselves are established tools~\cite{BFS}; our contribution is the structural cost analysis. Ferens, Szyku\l a, and Vorel~\cite{FSV} give linear lower-bound examples with a closely related permutation letter. Their rank-$n-1$, two-preimage example does not establish sharpness for the rank-$n-2$, three-preimage class studied here. Their later Conjecture~13~\cite{FSV} proposes the stronger $2n-3$ bound for the one-state avoiding threshold, apart from finitely many exceptions and their trivial extensions. The target here remains the historical $2n-2$ bound for the stated class.
+
+\paragraph{Scope of verification.}
+The arbitrary-size statements in the main proof are prose arguments. The finite computations in Appendix~\ref{app:finite} support only their stated finite domains. The compiled partial result retains technical proof dependencies not reproduced in full here. The current assurance consists of these prose arguments and scoped computational checks. The accompanying \texttt{VERIFICATION-RECORD.md} records the checks and their precise scope. The general avoiding-word conjecture and the residual family are unresolved here.
+
+\section{Cycle-and-chain structure}
+\begin{lemma}\label{lem:structure}
+Under~\eqref{eq:class}, the functional graph of $a$ consists of a cycle
+\[*\longmapsto D_1\longmapsto\cdots\longmapsto D_r\longmapsto *,\quad r\ge1,\]
+two disjoint chains
+\[u_1\longmapsto\cdots\longmapsto u_l\longmapsto *,\qquad
+  v_1\longmapsto\cdots\longmapsto v_L\longmapsto *,\]
+and a permutation $\sigma$ on the remaining set $E$. There are exactly two states of indegree zero, namely $H=\{u_1,v_1\}$. Put $D=\{D_1,\ldots,D_r\}$, $T=\{u_1,\ldots,u_l,v_1,\ldots,v_L\}$, and $x=D_1$. Then $C=D\sqcup T\sqcup E$, and $Q\setminus Qa^L=T$.
+\end{lemma}
+\begin{proof}
+The triple preimage of $*$ accounts for all the excess indegree allowed by rank $n-2$. Every other nonempty preimage is a singleton, and exactly two states have empty preimage. A forward path from $*$ must return to $*$: entering a cycle at another state would give that state two preimages. The two paths from the indegree-zero states cannot merge outside $*$ or enter another cycle, for the same reason. All other components are cycles. The last claim follows because $a^L$ maps both chains into the main cycle and permutes each cycle.
+\end{proof}
+For $p\in T$, let $h(p)$ be its depth counted from its indegree-zero root; thus $h(u_i)=i$. Define
+\[T_j=\{p\in T:h(p)\le j\},\qquad \Dseg{j}=\{D_1,\ldots,D_{\min(j,r)}\}.
+\]
+The notation $\Dseg{j}$ denotes an initial segment, whereas $D_i$ denotes a point. For $1\le j\le\min(r,l)$, put
+\[P_j=(a^j)^{-1}(*)=\{D_{r-j+1},u_{l-j+1},v_{L-j+1}\},\qquad P=P_1.
+\]
+The underlying two-letter automaton is strongly connected: $*a=x\in C$, $b$ cycles $C$, and $P$ returns to $*$. If synchronization is assumed, $m\ge4$; for $m=3$, $a$ exchanges the blocks $\{*\}$ and $C$, while $b$ preserves them.
+
+Every state $q\in C$ is easy to avoid. Choose $h\in H$ and $0\le k<m$ with $h+k=q$. The word $ab^k$ avoids $q$ and has length at most $m$. Thus any $2m$ bound for $*$ implies the same bound for all states of that automaton.
+
+\subsection{Exact inverse operations}
+Write $f=(a|_{C\setminus P})^{-1}$; this is a bijection from $C\setminus(H\cup\{x\})$ onto $C\setminus P$. On subsets $B\subset C$ of size at most three, the inverse operations are
+\begin{equation}\label{eq:gamma}
+ B\longmapsto B-1,\qquad
+ B\longmapsto f(B\setminus H)\quad\text{if }x\notin B.
+\end{equation}
+Both cost one letter. Denote their directed graph by $\Gamma$.
+\begin{lemma}\label{lem:inverse}
+A legal inverse-operation sequence taking $P_j$ to the empty set, of cost $t$, yields an avoiding word of length $j+t$. In particular,
+\[\cost_{\cA}(*)=1+d_\Gamma(P,\varnothing).\]
+\end{lemma}
+\begin{proof}
+Reverse the operation sequence and append $a^j$. The successive sets are its exact preimages of $*$, ending in the empty set. For the equality, a shortest avoiding word ends in $a$, since $b$ fixes $*$. No nonempty suffix of a shortest avoiding word fixes $*$: if $w=uv$ and $*v=*$, avoidance by $w$ implies avoidance by the shorter prefix $u$. Hence its successive preimages avoid $*$, remain of size at most three, and follow~\eqref{eq:gamma}.
+\end{proof}
+This graph has $1+m+\binom m2+\binom m3$ vertices and at most two outgoing edges per vertex. Its use is a finite exact method; a successful finite search alone supplies no arbitrary-$m$ bound.
+
+\section{Missing states and two-state transfer}\label{sec:transfer}
+For this section and the next two, $r=1$, so $*\leftrightarrow x$. Write $S=l+L$. For $z\in E$, define
+\begin{equation}\label{eq:tau}
+ \tau(z)=\min_{p\in T}\{h(p)+(z-p\bmod m)\},\qquad A=\max_{z\in E}\tau(z).
+\end{equation}
+Residues used as rotation costs always have representatives $0,\ldots,m-1$. For $1\le t\le L$, the states missing after $a^t$ are precisely $T_t$. Thus the term attaining~\eqref{eq:tau} gives a prefix $a^{h(p)}b^{z-p}$ missing $z$. The set $T_l$ has $2l$ points. For any target in $E$, the least rotation from one of them is at most $m-2l$; a prefix of depth $l$ followed by that rotation therefore costs at most $m-l$. This gives
+\begin{equation}\label{eq:Abound} A\le m-l.\end{equation}
+Set $F=\sigma^{-L}$. If a prefix misses $F(z)$, appending $a^L$ misses $T\cup\{z\}$, because $F(z)$ is the unique preimage of $z$ under $a^L$.
+
+For $p,q\in E$, call the pair \emph{direct} if $\{p,q\}-k\subset T$ for some $k$. Let $\mathsf D$ be the maximum, over direct pairs, of their least such rotation. For a nondirect pair, a \emph{relay} rotation sends one point into $T$ and the other into $E$. Let $\mathsf J$ be the maximum of the least relay rotation over nondirect pairs. A maximum over an absent type is omitted below.
+
+\begin{lemma}[Transfer costs]\label{lem:transfer}
+One has $\mathsf D\le m-1$ and $\mathsf J\le m-2S+2$. If $x\notin P-k$ and $j=|(P-k)\setminus T|\le2$, there is an avoiding word of length at most
+\begin{equation}\label{eq:transfer}
+ B(k)=\begin{cases}
+ L+k+1&j=0,\\
+ A+L+k+1&j=1,\\
+ \max(2L+\mathsf D+k+1,\ A+2L+\mathsf J+k+1)&j=2.
+ \end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+For a nondirect pair, $p-T$ and $q-T$ are disjoint, each of size $S$, and neither contains zero. In each direction at most one candidate puts the other point at $x$. At least $2S-2$ distinct positive candidates remain; their least is at most $m-2S+2$. This proves existence and the relay bound.
+
+For $j=0$, use $a^Lb^ka$. For $j=1$, first miss $F(z)$ at cost at most $A$, then append $a^Lb^ka$. For $j=2$, put $p=F(z_1)$, $q=F(z_2)$. If direct, use $a^Lb^da^Lb^ka$, where $\{p,q\}-d\subset T$. Otherwise choose a relay, say $q-j'\in T$, $p-j'=z_0\in E$. First miss $F(z_0)$ at cost at most $A$, then append $a^Lb^{j'}a^Lb^ka$. The successive missing sets contain $T\cup\{z_0\}$, then $\{p,q\}$, then $T\cup\{z_1,z_2\}$, and finally $P$ before the last $a$. Each displayed cost counts every letter.
+\end{proof}
+Let $\nu_j$ be the least safe rotation $k$ with $|(P-k)\setminus T|=j$, or $\infty$ if none exists. A rotation is \emph{safe} when $x\notin P-k$. There are three unsafe rotations. The case $\nu_0<\infty$ always costs at most $L+m\le2m$. The same holds when $A+L+\nu_1+1\le2m$. The remaining argument must control the two transfer costs at $\nu_2$.
+
+\begin{lemma}[An early terminal contact]\label{lem:early}
+Put $d=m-A\ge l$. Let $g_*$ be the least positive rotation that sends either terminal $u_l$ or $v_L$ into $T$. Then
+\[g_*\le d-l+1.\]
+For $l=1$, equality $g_*=d$ implies that $T$ is the union of at most two cyclic intervals; if there are two, their first points are $u_1,v_L$.
+\end{lemma}
+\begin{proof}
+Place a point $z\in E$ attaining $A$ at coordinate zero. From~\eqref{eq:tau}, a depth-$i$ point of $T$ has coordinate at most $d+i$. If $L+d<m$, then $T\subset I=[1,L+d]$, with $d-l$ vacancies. Of the two terminals choose one that is not the first point of $T$ in $I$. Its preceding $T$-gap is at most $d-l+1$. For $l=1$ and equality, that gap uses all $d-1$ vacancies of $I$. Thus no vacancy remains before the first point or after the last point of $T$, or inside either remaining block: $T$ has at most two intervals, abutting the ends of $I$. If there are two blocks, then $d\ge2$; a terminal in the interior of either block would give $g_*=1<d$. Since there are two distinct terminals, they must be the two block starts. When $d=1$, there are no vacancies and $T$ is a single interval.
+
+If $L+d\ge m$, every cyclic gap of $T$ is at most $m-S+1\le d-l+1$. For $l=1$, every such gap is at most $m-L$. If $d>m-L$, integrality gives $g_*\le m-L\le d-1$. It remains to exclude $d=m-L$ and $g_*=d$. Equality in the maximal gap uses all $m-S$ vacancies in that gap, so $T$ is one cyclic interval. Of the two distinct terminals, at least one is not its first point and has preceding gap one. This gives $g_*\le1<d$, since $d=m-L=e+2\ge4$, a contradiction. Thus $g_*\le d-1$ also in the equality case.
+\end{proof}
+
+A useful elementary observation is the following. Suppose a terminal contact of rotation $g$ is unsafe, with $q-g=x$ and $p-g\in T$, where $p,q$ are the two terminals. At rotation $q-p$, two points of $P$ land in $T$, and the third is $2p-q$. If this rotation is unsafe, $2p-q=x$. The opposite rotation is safe unless also $2q-p=x$, which forces $3(p-q)=0$. The exceptional set $P$ is then a coset of the subgroup of order three. We refer to this as the order-three case.
+
+We will also use one common support-counting inequality. Put
+$c(k)=|(P-k)\cap T|$ and $N=|P-T|$, so that $\sum_kc(k)=3S$.
+If $\nu_0=\infty$ and $\nu_1\ge m-\ell$ for an integer
+$1\le\ell<m$, there are at most $\ell$ safe double-contact
+rotations. All other safe rotations have at most one contact.
+Each of the three unsafe rotations has at most two contacts, since
+one point lands at $x\notin T$. Counting one contact for each of
+the $N$ support positions, then these possible extra contacts, gives
+\begin{equation}\label{eq:supportcount}
+ 3S\le N+\ell+3.
+\end{equation}
+
+\section{One chain has length one}\label{sec:o1}
+Assume $l=1$, write $u=u_1$, $v=v_L$, and recall $L\ge2$. Here $|T|=L+1$, $d=m-A\ge1$, and $\mathsf J\le m-2L$.
+
+\subsection{The equality needed for relay cost}
+\begin{lemma}[Two-interval equality]\label{lem:rigid}
+If $T$ is the union of at most two cyclic intervals and $\mathsf J=m-2L$, then, for some $s$,
+\begin{equation}\label{eq:rigid}
+ T=\{s\}\sqcup[s+L+1,s+2L],\qquad x=s+3L\pmod m,\qquad m\ge3L+1.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For a single interval, the two disjoint translates $p-T,q-T$ of a nondirect pair are ordinary integer intervals in $[1,m-1]$. The first starts at most $m-2L-2$, and deleting at most one unsafe candidate leaves a relay at most $m-2L-1$. Thus there must be two intervals.
+
+Put $R=m-2L$ and take a pair whose least relay is $R$. There are exactly $2L$ positions in $[R,m-1]$. The $2L+2$ candidates in $p-T,q-T$ must therefore have exactly two rejected candidates below $R$; all other candidates fill $[R,m-1]$. Each translate has at most one rejected candidate, and each component interval is an ordinary interval in $[1,m-1]$: a wrapped component would contain zero, which neither translate contains. Since every valid candidate is at least $R$, a rejected point in a component of length at least two must be its first point $R-1$, followed immediately by valid points. Both translates cannot reject the same point. Hence one interval of $T$ is a singleton $s$, and the other has length $L$.
+
+If both rejected candidates came from singleton translates, the two length-$L$ intervals would split $[R,m-1]$, giving $p-q=\pm L$. Rejection also gives $p-s=q-x$ and $q-s=p-x$, so $2(p-q)=0$. This would force $m=2L$, impossible for $2L+2$ distinct positive candidates.
+
+Interchanging $p,q$ if necessary, let $p-s$ be a rejected singleton and let the length-$L$ interval of $q-T$ start at the rejected point $R-1$. Its valid part is $[R,R+L-2]$. The other length-$L$ interval and the singleton $q-s$ must tile the remaining $L+1$ consecutive positions $[R+L-1,m-1]$. The singleton can only occupy the right endpoint, with the interval immediately to its left, or the left endpoint, with the interval immediately to its right. Comparing the starts of the length-$L$ intervals in $p-T$ and $q-T$ gives the two possibilities:
+\[(p-q,q-s)=(L,m-1)\quad\text{or}\quad(L+1,R+L-1).
+\]
+The second gives $p-s=0$, contradicting $p\in E$. In the first, $p-s=L-1$ and rejection at the other interval gives $p-x=R-1$. Translating back yields~\eqref{eq:rigid}. The rejected values $L-1,R-1$ are distinct and below $R$, so $R\ge L+1$.
+\end{proof}
+
+\subsection{No safe double contact}
+Suppose $\nu_0=\nu_1=\infty$. The observation after Lemma~\ref{lem:early} shows that, outside the order-three case, every terminal contact is safe; otherwise a safe double contact would exist. Hence $\nu_2\le g_*\le d$. In the order-three case, write $m=3t$ and $P=x+\{0,t,2t\}$. There is a point $z\in T\setminus P$, since $|T|=L+1\ge3$ but $P\cap T$ consists of the two terminals. This point is in a different residue class modulo $t$ from $x$. Choosing the representative $k$ of $x-z\pmod t$ gives
+\begin{equation}\label{eq:order3contact}
+ 1\le k\le t-1,\qquad z+k\in P,\qquad
+ k\notin\{0,t,2t\}.
+\end{equation}
+Thus $z\in(P-k)\cap T$ and $x\notin P-k$: this is a safe contact within $t-1$ rotations. If $d<t$, $g_*\le d<t$ cannot be either positive unsafe rotation $t,2t$. Consequently, in all cases
+\begin{equation}\label{eq:nuNd}
+ \nu_2\le d,\qquad g_*\le d-1\ \Longrightarrow\ \nu_2\le d-1.
+\end{equation}
+We claim
+\begin{equation}\label{eq:Jnu}\mathsf J+\nu_2\le m-2L+d-1.\end{equation}
+Only $g_*=d$ and $\mathsf J=m-2L$ need further work. Lemmas~\ref{lem:early} and~\ref{lem:rigid} imply~\eqref{eq:rigid}, with terminals at the two interval starts. Their preceding gaps give $g_*=d=L+1$. Rotation $L$ sends $x$ into $T$; it is safe unless $m=4L$. In that exceptional case rotation $L+1$ puts two points in $T$ and avoids $x$:
+\[P-(L+1)=\{s+3L-1,s,s+2L-1\}.
+\]
+This contradicts the absence of a double contact. Therefore $\nu_2\le L=d-1$, proving~\eqref{eq:Jnu}. The relay cost is now at most
+\[(m-d)+2L+(m-2L+d-1)+1=2m.\]
+
+For the direct cost, let $c(k)=|(P-k)\cap T|$. Then $\sum_k c(k)=3(L+1)$. Outside order three, the unsafe rotations have total contact count at most four: rotation zero contributes two and each other contributes at most one. All safe contacts have count one. Thus $\nu_2\le m-3L+1$, and
+\[2L+\mathsf D+\nu_2+1\le2m-L+1\le2m.\]
+In order three the unsafe total is six, giving $\nu_2\le m-3L+3$. This suffices for $L\ge3$. For $L=2$ use $\nu_2\le t-1$, $m=3t$, $t\ge2$, giving cost at most $4t+3\le6t$.
+
+\subsection{A safe double contact exists, but is late}
+The only remaining case is
+\[\nu_0=\infty,\quad\nu_1<\infty,\quad A+L+\nu_1+1>2m.
+\]
+Set $\ell=L-d$. Integrality implies $\nu_1\ge m-\ell$, so $1\le d\le L-1$. Apply~\eqref{eq:supportcount} with $S=L+1$ and $N\le m$ to obtain
+\begin{equation}\label{eq:mO1}m\ge2L+d.\end{equation}
+At a maximizer of $\tau$, Lemma~\ref{lem:early} places $T$ inside $[1,L+d]$, with $d-1$ vacancies.
+
+If $P$ lies in a cyclic interval of width $w\le L$, its contact support $P-T$ lies in an interval of at most $L+d+w$ positions. Equation~\eqref{eq:supportcount} gives
+\[3(L+1)\le L+d+w+\ell+3=2L+w+3.
+\]
+Thus $w\ge L$; at equality every unsafe rotation must have two contacts. Also $P$ is not of order three: periodic repetition would give $\nu_1\le m/3-1$, whereas $\nu_1\ge m-\ell>m/2$.
+
+We show that the first terminal contact $g_*\le d$ is safe. If unsafe, write $q-g_*=x$, $p-g_*\in T$. If rotation $q-p$ is safe, then $s=p-q\bmod m\le\ell$. Both $p,q$ lie in $[1,L+d]$, so $|p-q|\le L+d-1$. A wrapped representative $p-q=s-m$ would instead give
+\[|p-q|=m-s\ge m-(L-d)\ge L+2d>L+d-1,\]
+by~\eqref{eq:mO1}. Hence $p=q+s$ as integers, and $P$ lies in width $g_*+s\le d+\ell=L$. Equality is necessary: $g_*=d$, $s=\ell$.
+
+At equality $c(g_*)$ must be two. In fact it is one. For $d=1$, $T=[1,L+1]$ has no vacancies and $g_*=1$. Since $q-1=x\notin T$, the terminal $q$ must be the first point, $q=1$; the integer equality $p-q=L-d=L-1$ then gives $p=L$ and $x=0$. Hence $x-1\notin T$. For $d\ge2$, Lemma~\ref{lem:early} gives
+\[T=[1,a]\sqcup[a+d,L+d],\quad q=1,\quad p=a+d,\quad a=L-2d+1\ge1.
+\]
+The block starts are the terminals; since $p>q$, they occur as $q=1$ and $p=a+d$. Substitution into $p-q=s=L-d$ gives $a+d-1=L-d$, hence $a=L-2d+1$. Here $x=m-d+1$ and
+\[x-d=m-2d+1\ge2L-d+1=(L+d)+a>L+d.
+\]
+Again only $p-d$ is in $T$, a contradiction.
+
+If rotation $q-p$ is unsafe, then $2p-q=x$, and the opposite rotation is safe because $P$ is not of order three. Put $t=q-p\bmod m\le\ell$; a wrapped value would give $|q-p|=m-t\ge m-\ell>L+d-1$, whereas both points lie in $[1,L+d]$. Thus $q=p+t$ as integers. The congruence $g_*\equiv2t\pmod m$ is an integer equality since $0<2t\le2\ell<2L<m$ and $0<g_*<m$. Thus $P=\{p-t,p,p+t\}$ lies in width $g_*\le d<L$, another contradiction. We have proved $\nu_2\le g_*\le d$.
+
+The direct cost is at most $m+2L+d\le2m$. If $\nu_2\le d-1$, the relay cost is also at most $2m$. Otherwise $g_*=\nu_2=d$, so $T$ has at most two intervals. Equality $\mathsf J=m-2L$ would force $d=L+1$ by Lemma~\ref{lem:rigid}, contrary to $d\le L-1$. Hence $\mathsf J\le m-2L-1$, which again gives relay cost at most $2m$. Together with the two immediate cases after~\eqref{eq:transfer}, this proves Theorem~\ref{thm:r1} for $l=1$.
+
+\section{Both chains have length at least two}\label{sec:o2}
+Assume $2\le l\le L$. Now $d=m-A\ge l$, and put $\eta_*=d-l+1$. If $\nu_0=\nu_1=\infty$, the terminal-contact observation gives $\nu_2\le\eta_*$ outside order three. In order three, $T\setminus P$ is again nonempty, and the residue choice in~\eqref{eq:order3contact} gives a safe contact within $t-1=m/3-1$ rotations. This suffices if $\eta_*\ge t$; otherwise the first terminal contact has rotation less than $t$ and cannot be unsafe. Thus again $\nu_2\le\eta_*$.
+
+The total contact count is $3S$, with unsafe contribution at most six. Therefore $\nu_2\le m-3S+6$. The direct and relay costs obey
+\begin{align*}
+2L+\mathsf D+\nu_2+1&\le2m-3l-L+6\le2m,\\
+A+2L+\mathsf J+\nu_2+1&\le(m-d)+2L+(m-2S+2)+(d-l+1)+1\\
+ & =2m-3l+4\le2m-2.
+\end{align*}
+
+It remains to treat a late safe double contact. Put $\ell=L-d$ as before. Then $\nu_1\ge m-\ell$, $\ell\ge1$, and~\eqref{eq:supportcount} with $N\le m$ gives
+\begin{equation}\label{eq:mO2}m\ge3S-\ell-3=3l+2L+d-3.\end{equation}
+In particular $L+d<m$, so $T\subset[1,L+d]$. If $P$ lay in an interval of width $w\le L$, then $N\le L+d+w$ and~\eqref{eq:supportcount} would give
+\[3(l+L)\le L+d+w+\ell+3\le3L+3,
+\]
+contrary to $l\ge2$. The order-three case is likewise excluded by $\nu_1\le m/3-1$ and $\nu_1>m/2$.
+
+If the first terminal contact $g_*\le\eta_*$ were unsafe, the two orientations used in the previous section would give either $p=q+s$ with $s\le\ell$, or $q=p+t$ with $t\le\ell$ and $g_*=2t$. Here $|p-q|\le L+d-1$ because both terminals lie in $[1,L+d]$. A wrap in either orientation would give absolute difference at least $m-\ell$, which exceeds $L+d-1$ by~\eqref{eq:mO2}. This justifies the integer comparisons in both cases; $0<2t\le2\ell<2L<m$ likewise turns $g_*\equiv2t$ into equality. In the first case $P$ lies in width
+\[g_*+s\le d-l+1+L-d=L-l+1<L;
+\]
+in the second it lies in width $g_*\le d\le L-1$. Both contradict the preceding support count. Therefore $\nu_2\le\eta_*$. Formula~\eqref{eq:mO2} bounds the direct cost by $2m-4l+4$, while the relay cost is at most $2m-3l+4$. The immediate cases after~\eqref{eq:transfer} complete the proof of Theorem~\ref{thm:r1}.
+
+The reason the proof simplifies for $l\ge2$ is explicit in these last margins: the extra short-chain points both reduce the first-contact bound and increase the number of transfer candidates. The delicate two-interval equality of Section~\ref{sec:o1} is no longer needed.
+
+\section{Sufficient conditions for a longer main cycle}\label{sec:o3}
+Return to arbitrary $r\ge2$. Define $\tau(z)$ by~\eqref{eq:tau} for every $z\in C$, as a cost of inverse elimination, and, when $E$ is nonempty, set $A_E=\max_{z\in E}\tau(z)$. Rotating $z$ to a depth-$i$ chain point and applying inverse $a$ exactly $i$ times eliminates it legally. Thus $\tau(z)\le m-l$ for every $z\in C$. If $g\le G$ are the two directed root gaps, $g+G=m$, the root-only bound is $G$; put $A_0=\min(G,m-l)$.
+
+\begin{lemma}[A pair bound]\label{lem:pair}
+For $1\le j\le\min(l,r)$, any $B\subset C$ of size at most two can be eliminated at cost at most
+\[\max(m+j-1,\ 2m-j-l).\]
+Consequently $l<r$ implies $\cost_{\cA}(*)\le2m$.
+\end{lemma}
+\begin{proof}
+For $B=\{p,q\}$, either a rotation puts both into $T_j$, costing at most $m+j-1$, or $p-T_j$ and $q-T_j$ are disjoint sets of size $2j$. In each direction at most $j$ candidates put the other point in $\Dseg{j}$. At least $2j$ legal candidates remain, so one has rotation at most $m-2j$. Inverse $a^j$ eliminates one point; the other can be eliminated at cost at most $m-l$. This gives $2m-j-l$. Singletons and the empty set satisfy the same bound. If $l<r$, $(a^{l+1})^{-1}(*)$ has at most two points in $C$. Apply the bound with $j=l$ and include the initial $l+1$ letters:
+\[\cost_{\cA}(*)\le\max(m+2l,2m-l+1)\le2m.\]
+\end{proof}
+
+\begin{proposition}[A depth contact]\label{prop:depth}
+Suppose $1\le j\le\min(r,l)$ and integers $h\ge1$, $0\le k<m$ satisfy
+\[(P_j-k)\cap \Dseg{h}=\varnothing,\quad t=|(P_j-k)\cap T_h|\ge2,
+\quad j+k+h+(3-t)A_0\le2m.
+\]
+Then $\cost_{\cA}(*)\le2m$.
+\end{proposition}
+\begin{proof}
+After the initial $j$ inverse operations, rotate by $k$ and apply inverse $a^h$. Avoidance of $\Dseg{h}$ makes every intermediate operation legal, and all $t$ chain points disappear. At most one point remains; its elimination costs at most $A_0$.
+\end{proof}
+
+\begin{lemma}[An actual additional-cycle cost]\label{lem:Etail}
+Suppose $2\le r\le l\le L$, $L>r$, and $e\ge2$. Put $M=l+L-r$ and
+\[Q_E=\max(\lfloor A_E/2\rfloor,A_E-M),\qquad F_E=m-l+r+Q_E.
+\]
+Every subset of $C$ of size at most two admits legal inverse elimination of cost at most $F_E$.
+\end{lemma}
+\begin{proof}
+For two points let $t=|(p-T)\cap(q-T)|$. If $t>0$, a direct rotation and inverse $a^L$ cost at most $m+L-t$. The rotations touching $T$ while avoiding all of $D$ number at least $2M-t$. If this is positive, the least is at most $m-2M+t$; after inverse $a^L$, the remaining singleton, if any, is in $E$. Its further cost is at most $A_E$, giving $m+L-2M+t+A_E$.
+
+If $A_E\le2M$, put $c=\lfloor A_E/2\rfloor$. Use the direct construction for $t\ge\max(1,M-c)$ and the relay construction for $t\le M-c-1$. Both cost at most $m+L-M+c$. If $t=0$, $M-c=0$, use the relay cost $m+L$. If $A_E>2M$, use the direct construction for $t>0$ and the relay construction for $t=0$, obtaining $m+L-2M+A_E$. These are exactly the two alternatives in $F_E$. An initial singleton costs at most $A_0\le m-l\le F_E$.
+\end{proof}
+\begin{corollary}[An early safe root contact]\label{cor:JE}
+Under Lemma~\ref{lem:Etail}, if for some $1\le j\le r$ and $0\le k<m$,
+\[(P_j-k)\cap H\ne\varnothing,\quad x\notin P_j-k,\quad j+k+1+F_E\le2m,
+\]
+then $\cost_{\cA}(*)\le2m$.
+\end{corollary}
+\begin{proof}
+One inverse $a$ after the root contact leaves at most two points. Apply Lemma~\ref{lem:Etail} for the remaining cost $F_E$. The prefix costs $j+k+1$, giving the stated $2m$ bound for avoiding the star.
+\end{proof}
+The premise is a geometric cost condition. We do not assert that a root contact satisfying this inequality exists for every longer-cycle configuration. In particular, $A_E$ bounds singleton costs on $E$; the proof does not substitute it for the cost of an arbitrary initial singleton in $C$.
+
+\section{The compiled partial result and the open family}\label{sec:residual}
+For the remainder of the paper assume synchronization and~\eqref{eq:class}. Define
+\[\Omega=\{\cA:r\ge2,\ l\ge2,\ e\ge2\}.
+\]
+Let $\Pi_1,\ldots,\Pi_{46}$ be the full predicates of Appendix~\ref{app:catalog}, including the inherited contexts fixed by Technical Supplement~\cite{SUPP}, and let $J_E,J_{\rm BAND},J_V,J_{\rm RELAY},T_{\rm same}$ be the five further predicates there. Their union is denoted $\mathcal K$. These are overlapping sufficient conditions, not 51 independent theorems. Define
+\begin{equation}\label{eq:R}
+ \Rnew=\{\cA\in\Omega:m\ge14,\ \cA\notin\mathcal K\}.
+\end{equation}
+The lower cutoff records the finite coverage through $m=13$; it does not assert that no automaton outside $\mathcal K$ exists there.
+
+\begin{proposition}[Compiled partial result]\label{prop:compiled}
+Using the technical proof dependencies in Appendix~\ref{app:dependencies}, every automaton satisfying~\eqref{eq:class} and synchronization, outside $\Rnew$, has $\cost_{\cA}(*)\le2m$. Hence every state of such an automaton has an avoiding word of length at most $2n-2$.
+\end{proposition}
+\begin{proof}[Assembly of the partial result]
+The structural cases $r=l=L=1$, $e=0$, $e=1$, and $r\ge2,l=1$ are covered by the corresponding dependencies in Appendix~\ref{app:dependencies}. Theorem~\ref{thm:r1} covers $r=1,L\ge2,e\ge2$. These cases exhaust the complement of $\Omega$. In $\Omega$, one of the catalogue predicates supplies its stated construction, or $m\le13$ and the finite bound in Appendix~\ref{app:finite} applies. The latter enumerates a superset after the first three predicates have been removed, so it need not decide all 51 predicates separately. States in $C$ have the length-$m$ construction following Lemma~\ref{lem:structure}.
+\end{proof}
+This proposition assembles existing technical arguments. The self-contained arbitrary-size proof developed in this paper is Theorem~\ref{thm:r1}, together with the sufficient conditions in Section~\ref{sec:o3}; the complete catalogue has the dependencies listed in the appendix and the versioned source map in Technical Supplement~\cite{SUPP}.
+
+The finite core classifications in Appendix~\ref{app:finite} imply that $\Rnew$ has no members with $m=14,15$. Thus the remaining family satisfies $m\ge16$ ($n\ge17$). Its numerical subbranch, defined there by $\eta\ge0$, satisfies $m\ge29$ ($n\ge30$). These statements have different meanings from the bound through $m=13$: the first excludes residual membership, whereas the second finite bound merely excludes a violation of $2m$ in a containing set.
+
+The open question is
+\[\text{Does every }\cA\in\Rnew\text{ satisfy }\cost_{\cA}(*)\le2m?\]
+Whether $\Rnew$ is empty is a separate question. A member of the residual family could satisfy the conjectured bound by a construction not in the catalogue. No minimal residual automaton has been obtained. The unbounded feasibility of integer relaxations does not provide an actual transition map or an avoiding-word counterexample.
+
+\section[Five sufficient conditions on two families with r=2]{Five sufficient conditions on two families with \(r=2\)}
+\label{sec:five}
+Work in $\Omega$ as defined in Section~\ref{sec:residual}. For a chain
+point $u$, let $h(u)$ be its depth from its root, counting the root as one.
+With $[z]$ the representative in $\{0,\ldots,m-1\}$, put
+\[
+ A_E=\max_{y\in E}\min_{u\in T}\{h(u)+[y-u]\},\qquad w=m-A_E .
+\]
+Here $T$ is the union of the chains. Consider the disjunction
+\[
+ K4\ \lor\ K5\ \lor\ J_E\ \lor\
+ \text{\ttfamily L\_WEIGHTED\_EARLY}\ \lor\ \text{\ttfamily E\_TAIL\_P1}.
+\]
+The first four terms have their inherited premises (Appendix~\ref{app:catalog}).
+For the last term assume $2\le r\le l\le L$ and $L>r$, and take the first inverse layer ($j=1$), $P_1=a^{-1}(\{*\})$.
+For some $0\le k<m$, $P_1-k$ must avoid $D$, meet $T$ in exactly two
+points, and satisfy $1+k+L+A_E\le2m$. After $L$ inverse steps the
+two chain points disappear and the third point $z\in E$ has become $\sigma^{-L}(z)$,
+of cost $\tau(\sigma^{-L}(z))\le A_E$ for every permutation $\sigma$ of $E$.
+
+\paragraph{Theorem 8 (middle band).}
+For every actual core in $\Omega$ with $r=l=2$, integers $L\ge8$ and
+$2L+4\le m\le3L-1$, and $w\ge2$, the displayed disjunction holds
+for every permutation on $E$.
+
+\begin{proof}
+Assume all five negations. Across the $m$ rotations of $P_1$, counting
+ordered contacts gives $3(L+2)$ hits on $T$ and six on $D$.
+A rotation missing $D$ cannot hit three chain points, and its two-point
+hits must miss both the $K4$ and first-layer tail windows.
+The resulting count in the middle band gives $w\le m-2L$.
+Translate a maximizer of $\tau$ on $E$ to zero. The two
+cycle points and five marked chain points of this same core then satisfy
+the necessary depth, width, contact and counting constraints in
+\href{evidence/seven/PROOF.md}{the seven-point proof, Lemmas 2--7}.
+For the justification of each omitted alternative, see the \href{evidence/seven/REVIEW.md}{projection and omission argument}. In particular, strict containment of
+one cyclic interval of positive gaps in another precludes equality of
+their lengths. The certificate uses all $7!=5{,}040$ orders and can omit
+the vacancy inequality. A separate integer checker accepts all 8,169
+contradiction leaves. Thus the order of the proposed core has no solution.
+\end{proof}
+
+\paragraph{Chains of length at least three.}
+For all integers $m,l,L$ with $r=2$, $3\le l\le L$ and
+$e=m-2-l-L\ge2$, every actual core in $\Omega$ satisfies the same
+disjunction for every permutation on $E$.
+
+\begin{proof}
+Fix one hypothetical core satisfying all five negations, and translate
+one maximizer of $\tau$ on $E$ to zero. On each chain its root, penultimate
+point and terminal are distinct. Together with the two cycle points
+they give eight distinct positive representatives. The argument in
+\href{evidence/eight/MAPPING.md}{M1--M8} sends the core to a solution
+of one integer system. The \href{evidence/eight/REVIEW.md}{row-by-row review} checks this implication against the definitions. An independent derivation from definitions alone remains incomplete over the full domain. For the integer stage, there are three common roots and
+$8!=40{,}320$ orders in each of two width cases. A separate solver-free
+checker reconstructs the admissible rows and branches and accepts all
+80,643 roots. At each of 162,831 leaves a positive integer combination
+of inequalities cancels all variables and leaves a strictly negative
+constant. This contradicts feasibility in the root required by the mapping.
+\end{proof}
+The middle-band statement uses both endpoints of its range. These
+arguments leave open the general residual family and the original
+avoiding-word conjecture.
+
+
+\paragraph{AI assistance.}
+AI systems assisted with the mathematical exploration, code, prose, and checks described in the accompanying verification record. The named author is responsible for the manuscript. AI review is not presented as human peer review.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{thebibliography}{9}
+\bibitem{KKS} A. Kisielewicz, J. Kowalski, and M. Szyku\l a.
+\emph{Experiments with Synchronizing Automata}. CIAA 2016.
+\href{https://arxiv.org/abs/1607.04025}{arXiv:1607.04025}, version 1, Conjecture 5.
+\bibitem{Szy} M. Szyku\l a.
+\emph{Improving the upper bound on the length of the shortest reset words}.
+STACS 2018, LIPIcs 96, Article 56.
+\href{https://arxiv.org/abs/1702.05455}{arXiv:1702.05455}, version 5.
+\bibitem{BFS} M. V. Berlinkov, R. Ferens, and M. Szyku\l a.
+\emph{Preimage problems for deterministic finite automata}.
+Journal of Computer and System Sciences 115 (2021), 214--234.
+\href{https://arxiv.org/abs/1704.08233}{arXiv:1704.08233}, version 4.
+\bibitem{FSV} R. Ferens, M. Szyku\l a, and V. Vorel.
+\emph{Lower Bounds on Avoiding Thresholds}.
+MFCS 2021, LIPIcs 202, Article 46.
+\href{https://doi.org/10.4230/LIPIcs.MFCS.2021.46}{doi:10.4230/LIPIcs.MFCS.2021.46}.
+\bibitem{SUPP} T. Takimoto.
+\emph{Technical supplement to Short avoiding words for binary automata with a fixed state and a cyclic complement}, version~1.1 (distribution~1.0.0).
+Distributed with this manuscript at \href{TECHNICAL-SUPPLEMENT.md}{\texttt{TECHNICAL-SUPPLEMENT.md}};
+\href{TECHNICAL-SOURCE-MAP.json}{\texttt{TECHNICAL-SOURCE-MAP.json}} fixes the predicate-to-source correspondence.
+\end{thebibliography}
+\end{minipage}
+\appendix
+\input{catalogue.tex}
+\input{finite.tex}
+\input{dependencies.tex}
+\end{document}

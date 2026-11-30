@@ -1,0 +1,18 @@
+level: L1-statement-draft
+paper: ../paper.pdf
+paper-version: '1.1'
+statement-module: Challenge
+statement-definition: ShortAvoiding.MainTheoremStatement
+proof-module: none
+status: type-checked-only-semantic-correspondence-unreviewed
+compiled-residual: not-formalized
+origin: author-written-structural-prose-argument
+ai-role: statement-transcription-and-syntax-check
+human-proof-review: none
+responsible-author: Tatsuhiko Takimoto
+source-license: Apache-2.0
+comparator: not-run
+independent-kernel: not-run
+semantic-correspondence-reviewed: false
+L1-acceptance: false
+retention: retained-optional-statement-material

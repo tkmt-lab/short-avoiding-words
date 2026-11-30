@@ -1,0 +1,4193 @@
+{
+  "input_commit": "632dddae1fe83df6a38789f4ec00f6d426dc7b38",
+  "status": "source_catalog_complete_inclusions_not_independently_reviewed",
+  "scope_note": "Explicit whole-DFA 2m clauses in the fixed corpus; not every possible new logical corollary. Helpers, failed strengthened conjectures and unverified leads do not add sufficient domains. Unbundled sources have stable identifiers. Scope notes contribute no sufficient condition.",
+  "documents": [
+    {
+      "source": "source-id-0796d15735d405b0",
+      "title": "next-10 計画",
+      "top_level": true,
+      "sha256": "0fd22545f226cdd41e2dfd4157e33e2058f30ca898f07c284839c22a5e96358b",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next10/PROOF.md",
+      "title": "二点の距離と、三点の枝を2m以内に閉じる二つの条件",
+      "top_level": true,
+      "sha256": "d9827c83dae0585c324d3b95cc256b59cafef5056643a17cd284daf6c82c7e5c",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07"
+    },
+    {
+      "source": "source-id-ca8f94ecda13e1df",
+      "title": "next-10：二点距離から2mを示す条件を増やしたが、全配置は未達",
+      "top_level": true,
+      "sha256": "42ee7e179492196cfae037b5fc1c4af11e166a0066ea195da1307f043e24546a",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c4023851f2fd0fa3",
+      "title": "入力、方法、読み取り範囲",
+      "top_level": true,
+      "sha256": "229ec94931171d43223165fe1a2b272bb1cd040a6fd8aa5ad2ec5f6ecca8c6a5",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-9c40f568e55bb665",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "7757d8b2173fa2566db2c0599d4d28da3d8ae2adf0e5bbaec65f54a924c363c9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-855db935ca097469",
+      "title": "中立な移動を局所最短に扱っても、段別の貪欲法は2mを超える",
+      "top_level": true,
+      "sha256": "7c0850120e4196cf1c610df22fe3daecc2a35ae1f9602d1f2323c139ee1bda1a",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "aa1a31f529d720998ee6581031e08c1e8a4f62922181e3184d6be2634280e6cd"
+    },
+    {
+      "source": "source-id-2de56a3e34b38216",
+      "title": "同じ大きさの段を含む費用は、最短回避長そのものになる",
+      "top_level": true,
+      "sha256": "ed199e84e08d792f5663089329a47c31c73e55d058a80b034523495dfc4023c3",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "b905ddad06866b3d5127aae14df7945ad65ac0cd61cbc56681af22e5fcb2322a"
+    },
+    {
+      "source": "source-id-2a0843e33758fc6d",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "f851b318c8c51cd49ec0ae15f8290ea5aee8a220971c02a12271ef9a89ad4d75",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-0ea71deeb759e01f",
+      "title": "next-11 計画",
+      "top_level": true,
+      "sha256": "ba9483d8c1b54d75f67763e8b2afdeab7403ef990aaaff1b48fb1f9afa497734",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next11/PROOF.md",
+      "title": "next-11：二点の配置による十分条件と、等差三点の部分族",
+      "top_level": true,
+      "sha256": "145dc8566477bb57c7ad8ba10708f98189bdb93360a1b6002c023c7d788cbccb",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "63e72c596a82bca821a77f98765c90a928bd61e64dda30080acbeb214a809c0a"
+    },
+    {
+      "source": "source-id-43a9ca9ffea6a881",
+      "title": "next-11：固定857例は十分条件に入ったが、全配置の証明は未達",
+      "top_level": true,
+      "sha256": "252674193e12d319e3ea2a86afd4ca41ee08cde958fb964e4845bc132291fb5e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-b93460168e27c9ec",
+      "title": "点検用の入口",
+      "top_level": true,
+      "sha256": "2ab0224b4f56a2cffe2419eb6f5904e034942a70a80b6c2c871a6ca961e69330",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-0371c589ae9b0223",
+      "title": "入力と出典",
+      "top_level": true,
+      "sha256": "1c78d92c73a4eaddcbc387d6dbc1c8e257caf8daaa25a095cbd5a6813909840e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-04c05715d4de4e08",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "80c5ead68da4c8d0777d09858fbfb8e4bcc3654268c82026e052fe62a89da600",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-808c4865db24cb71",
+      "title": "check-3：三点前像の二次上界の点検",
+      "top_level": false,
+      "sha256": "d4a5d98ff0dfbb4d715cbba3a0ea7577f2c25cf9c2b209cb42ac36b292b51219",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-39f6bbd0931aa0b3",
+      "title": "check-4：三点前像の分類と3n−5の点検",
+      "top_level": false,
+      "sha256": "084cf8206116a500eee05f7d21b6e319817b97e7aa7f92a98db725b280492a7c",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-7cd794665a9969a6",
+      "title": "二点の距離と、三点の枝を2m以内に閉じる二つの条件",
+      "top_level": true,
+      "sha256": "f863ba03cf5d575b63523c0b07768072b3cf2a40d1f3dfa8eb6ca026ea45dd63",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07"
+    },
+    {
+      "source": "source-id-6eb10ce0c5ecf6f7",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "ea471ccebff9a71f8d38df61d4cb14663c7b60ac1d78a8c2c2476e21f771ad96",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-b03e495b13ac8541",
+      "title": "next-12 計画",
+      "top_level": true,
+      "sha256": "d8df32d405463d389580bae4234c6421b1252c4532424866bd1ebfb1587bdb6a",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next12/PROOF.md",
+      "title": "next-12：aの構造から作る回避語と、残る三つの型",
+      "top_level": true,
+      "sha256": "3e5c88f599ae9ff792c75f141221174410a53be4e4336d661353da1584ac9d9e",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63"
+    },
+    {
+      "source": "source-id-9c3b532f77259ba8",
+      "title": "next-12：実際の語を構成できる型を増やしたが、P≠Yの全配置は未達",
+      "top_level": true,
+      "sha256": "f47b08fe307d87456bf830e9ad4f783e49efea449803b5900c8107a5b5aeeb67",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-fce040ab541bc16f",
+      "title": "点検票",
+      "top_level": true,
+      "sha256": "5149f1ba0a9c8cc803a78f308c4c3a43fdbd457bbc65b576f66e20201b31f74c",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-130a0987581277d2",
+      "title": "出典と入力の固定",
+      "top_level": true,
+      "sha256": "3c4a57e5c9a03e20e7a02051b78575a903c3100f72d32650b79f19be575bf338",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-341351c732a8987d",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "a95739aadade265d052ec8a2f53f984cbecea310d6059a46f4d0cff379758e3e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-b4b2b873965a0470",
+      "title": "二点の距離と、三点の枝を2m以内に閉じる二つの条件",
+      "top_level": true,
+      "sha256": "f863ba03cf5d575b63523c0b07768072b3cf2a40d1f3dfa8eb6ca026ea45dd63",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07"
+    },
+    {
+      "source": "source-id-7623c52e02287000",
+      "title": "next-11：二点の配置による十分条件と、等差三点の部分族",
+      "top_level": true,
+      "sha256": "b68d64d187e57edff219132586dc04e653d9c2e34e6284be8a88a9c6f7adfbc4",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "63e72c596a82bca821a77f98765c90a928bd61e64dda30080acbeb214a809c0a"
+    },
+    {
+      "source": "source-id-aa6c8e51fcf8e676",
+      "title": "next-11：固定857例は十分条件に入ったが、全配置の証明は未達",
+      "top_level": true,
+      "sha256": "252674193e12d319e3ea2a86afd4ca41ee08cde958fb964e4845bc132291fb5e",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3."
+    },
+    {
+      "source": "source-id-0c8af69bb79865fc",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "a006fa3a48150101c0f8a4efaf9de727760d3a24cb0d61a7e1d156c5f4a0d486",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-21571c5ab9fc6568",
+      "title": "next-13 計画",
+      "top_level": true,
+      "sha256": "51d44d61aae62e0db10e19d91a7acda47e4e962320ae06a0acbb763f68bb1ed3",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next13/PROOF.md",
+      "title": "next-13：均衡型では4t+1文字以内の回避語を構成できる",
+      "top_level": true,
+      "sha256": "2752bef509a928488c42dd604dfb14478c6006759e12a1591f279db26b1f29db",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "5611e2d79ff6bb7a8d5845b16bfbc2791af14e23e269858707c5554bf82acc0e"
+    },
+    {
+      "source": "source-id-337e874cfc6fbc97",
+      "title": "next-13：均衡型に4t+1文字の構成証明案、全体のOPENは三型",
+      "top_level": true,
+      "sha256": "48670ed8d04c5865eb30ec7e759662399684b185f330e33caa157e284673c229",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-dce53aeea3ab5149",
+      "title": "点検の入口",
+      "top_level": true,
+      "sha256": "43e040549ffbaea30d22c5e34b989c5a0fe542d85ac5050871111f7332c3ea7c",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-f1b2a5f3812c89ff",
+      "title": "入力と案の由来",
+      "top_level": true,
+      "sha256": "450c838f2d4669a5451640b16d949cc3ac43c469a9d393e60d185124c5a803cb",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c63b8c086a50c9eb",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "24c1e2d9a6aa32e3a3bf9388676fd7861ecab11c73df3dbd43c036ab54fd7a06",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d3aa3298f663c479",
+      "title": "next-12：aの構造から作る回避語と、残る三つの型",
+      "top_level": true,
+      "sha256": "b1f642a0b4229cdfcd6d0c033e8fcb662f6014fec813f1f5d56ab2359791e4dc",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63"
+    },
+    {
+      "source": "source-id-c2c45ddc7668104a",
+      "title": "next-12：実際の語を構成できる型を増やしたが、P≠Yの全配置は未達",
+      "top_level": true,
+      "sha256": "f47b08fe307d87456bf830e9ad4f783e49efea449803b5900c8107a5b5aeeb67",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3."
+    },
+    {
+      "source": "source-id-8ccb249a85f71607",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "f95ccb5e2fae05d82c106e6876768bc65ea2afef9469e2bce1857512ab8223c9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-a7eee22bcdff748c",
+      "title": "next-14 計画",
+      "top_level": true,
+      "sha256": "84770cf2ee376ffa06928e21813fed6ed8b3edded19b415791d773e7b2292228",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next14/PROOF.md",
+      "title": "next-14：s=1の全三型と、任意sの欠落点構成",
+      "top_level": true,
+      "sha256": "96c9ca4f0cfb25ac9b9c693be459235d5c717c8beb444f57f9bf2f72a59abeef",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "b63423367ba642aa31d08211e8b55036baf842b5c8da77501fc7658d86bbf12e"
+    },
+    {
+      "source": "source-id-0c4ddaf79b60357e",
+      "title": "next-14：s=1全体と任意sの局所族を構成、残りはs≥2",
+      "top_level": true,
+      "sha256": "2829648ee07e8b4630c179351be0c8d3f4d512f1f708787c1b4e50c22d7a8952",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-69e18db8991451a8",
+      "title": "点検票",
+      "top_level": true,
+      "sha256": "40981e51e19e38dbaf0b50af746316d2e5d07256141f45a6dcfe3a803425e3ba",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-34f46b9f9537deda",
+      "title": "入力と検算の由来",
+      "top_level": true,
+      "sha256": "e8a3cbfa094d017510d0297f979d6223ec66b3146637d85422e1ce63aef445e9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-b3c06036f6bca6e1",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "337e128fb93a7f45fe07a90357d853fdecf081ad3f01ce4a0fa9d941669ac204",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-3703d7689fcfa3aa",
+      "title": "二点の距離と、三点の枝を2m以内に閉じる二つの条件",
+      "top_level": true,
+      "sha256": "f863ba03cf5d575b63523c0b07768072b3cf2a40d1f3dfa8eb6ca026ea45dd63",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07"
+    },
+    {
+      "source": "source-id-ac5865ac84b2a12d",
+      "title": "next-13：均衡型では4t+1文字以内の回避語を構成できる",
+      "top_level": true,
+      "sha256": "a6b43b0cfba2f62cb97ffee66ef2e6802102bccab7611e255690039ed8aaaf9d",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "5611e2d79ff6bb7a8d5845b16bfbc2791af14e23e269858707c5554bf82acc0e"
+    },
+    {
+      "source": "source-id-83fb4e9f2957464a",
+      "title": "next-12：aの構造から作る回避語と、残る三つの型",
+      "top_level": true,
+      "sha256": "b1f642a0b4229cdfcd6d0c033e8fcb662f6014fec813f1f5d56ab2359791e4dc",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63"
+    },
+    {
+      "source": "source-id-694b4a9cf79d97e0",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "f6447ba98cff9e3b5221614a5b260919427b543b72bd38acc73e2cb8b1c221c9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-7692fa871ba4dfbf",
+      "title": "next-15 計画",
+      "top_level": true,
+      "sha256": "b7fd0853b435fdd4368742f1a246c6badae91cb6a06b79ee3e06f197d4a1a30f",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next15/PROOF.md",
+      "title": "next-15：欠落点を一つ加える補題と任意の追加置換を許す族",
+      "top_level": true,
+      "sha256": "7e821eadc8ecc2ec97ac20d74b9f54a7f05bb704d7d60cb24a642d43e3023602",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "5c643d4d6988719ab8bd581291b7c0dd1a24f7a4c1151771dc36f55759befb85"
+    },
+    {
+      "source": "source-id-30dc64ad96106426",
+      "title": "next-15：最短語の全列挙と、一欠落追加による任意の置換の族",
+      "top_level": true,
+      "sha256": "7750361991fef346a04907fa4a89661be91345ab00ce61e1e586fb20cb35c7f2",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d2adbc05effc9372",
+      "title": "next-15 点検票",
+      "top_level": true,
+      "sha256": "289655a036563aaf128a0f27667549337a265578182193209c67f8997bbed637",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-f140acbe209090ab",
+      "title": "入力・出典・実行失敗",
+      "top_level": true,
+      "sha256": "0b7b840cf2c0dd93307d66d7b05afd0cf192f328440892139d86aba63fce4d0e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-b2ca7b85296cb2e0",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "3900372bed38caba09b317aae54fbe291c3c9674efa8cc96e9c1a2bdf990c991",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d0d5559582ec9244",
+      "title": "研究の補助：P≠Y における真の最短回避長 C を直接押さえる語の組み立て（2026-11-02）",
+      "top_level": false,
+      "sha256": "c15ee4387c32404356c9bad648764e00e20ec2e5b4c2cf743b89226b2c74b2c3",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-6e02dacbd545bb52",
+      "title": "next-14：s=1の全三型と、任意sの欠落点構成",
+      "top_level": true,
+      "sha256": "04b9071d129bfdf312e2de36290fbb1aecc9d526c181b2cb15d9362f38b8a31a",
+      "category": "earlier_proof_copy",
+      "conditions": [
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "Earlier proof version integrated section-by-section in next16; other closed branches are outside O3.",
+      "historical_sha256": "b63423367ba642aa31d08211e8b55036baf842b5c8da77501fc7658d86bbf12e"
+    },
+    {
+      "source": "source-id-a975ced5e1aa396a",
+      "title": "統合の点検記録",
+      "top_level": true,
+      "sha256": "61176ca25c0127edf541fc76b6f454937b399e1e3ec2e50f145370d51e802a8f",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-8c6d7fdf6120af40",
+      "title": "構造族に未所属だった260件の有限の分類",
+      "top_level": true,
+      "sha256": "293098bbe4a3c74347347b2ae97fc5fba789aed42c8f9bf3bab06bcd2f8a1fd6",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-35f038ea2f4c6f13",
+      "title": "当時の結果の要約",
+      "top_level": true,
+      "sha256": "e4c49ef148644226f28de3f3b8a72d608220a82d870282ed661cef22a866d823",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c9a3af4c88d8af91",
+      "title": "next-16 計画",
+      "top_level": true,
+      "sha256": "7b73be4c0c4ce1c092325a36748bd14de0aabf0693ef4a551739108566762ed8",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next16/PROOF.md",
+      "title": "rank n−2・三点前像の証明集約（next-9〜15、点検用）",
+      "top_level": true,
+      "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+      "category": "integrated_prior_proof",
+      "conditions": [
+        "K3",
+        "L_RHO_UP",
+        "L_M2"
+      ],
+      "reason": "The next16 theorem table integrates next9-15. Inside O3 retain P0/UP, A2 (inside K3) and M2; e=0/1,c=2,l=1 are outside O3.",
+      "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944"
+    },
+    {
+      "source": "source-id-092b958c9ccf7986",
+      "title": "next-16：証明候補20項目の集約と、260件の七つの型",
+      "top_level": true,
+      "sha256": "ce41ca325274c05df6da763f01badd1b5f91058dd07b72862aafc03fe57b130c",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-eee7e227308e1cef",
+      "title": "入力と経緯",
+      "top_level": true,
+      "sha256": "60013559d0d447f7aa660a4464ae8077e54cd6403836ed539579012a5d4dc856",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-35e4ab7aa1a125a7",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "a4779175710901224cf2595212975d427e5eba7e5f59fba0e863421ef27e5141",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d181dc34d3d2db21",
+      "title": "check-4：三点前像の分類と3n−5の点検",
+      "top_level": false,
+      "sha256": "084cf8206116a500eee05f7d21b6e319817b97e7aa7f92a98db725b280492a7c",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-d84761c2675f09c8",
+      "title": "二点の距離と、三点の枝を2m以内に閉じる二つの条件",
+      "top_level": false,
+      "sha256": "f863ba03cf5d575b63523c0b07768072b3cf2a40d1f3dfa8eb6ca026ea45dd63",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next10/PROOF.md"
+      ],
+      "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07"
+    },
+    {
+      "source": "source-id-260b0d7555be80c8",
+      "title": "next-11：二点の配置による十分条件と、等差三点の部分族",
+      "top_level": false,
+      "sha256": "b68d64d187e57edff219132586dc04e653d9c2e34e6284be8a88a9c6f7adfbc4",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next11/PROOF.md"
+      ],
+      "historical_sha256": "63e72c596a82bca821a77f98765c90a928bd61e64dda30080acbeb214a809c0a"
+    },
+    {
+      "source": "source-id-a6228f7c943900a1",
+      "title": "next-12：aの構造から作る回避語と、残る三つの型",
+      "top_level": false,
+      "sha256": "b1f642a0b4229cdfcd6d0c033e8fcb662f6014fec813f1f5d56ab2359791e4dc",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next12/PROOF.md"
+      ],
+      "historical_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63"
+    },
+    {
+      "source": "source-id-4813d0e24f12303a",
+      "title": "next-13：均衡型では4t+1文字以内の回避語を構成できる",
+      "top_level": false,
+      "sha256": "a6b43b0cfba2f62cb97ffee66ef2e6802102bccab7611e255690039ed8aaaf9d",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next13/PROOF.md"
+      ],
+      "historical_sha256": "5611e2d79ff6bb7a8d5845b16bfbc2791af14e23e269858707c5554bf82acc0e"
+    },
+    {
+      "source": "source-id-0d382348c6112363",
+      "title": "next-14：s=1の全三型と、任意sの欠落点構成",
+      "top_level": false,
+      "sha256": "04b9071d129bfdf312e2de36290fbb1aecc9d526c181b2cb15d9362f38b8a31a",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next14/PROOF.md"
+      ],
+      "historical_sha256": "b63423367ba642aa31d08211e8b55036baf842b5c8da77501fc7658d86bbf12e"
+    },
+    {
+      "source": "source-id-eccc7f6b45ba6f1a",
+      "title": "next-15：欠落点を一つ加える補題と任意の追加置換を許す族",
+      "top_level": false,
+      "sha256": "a098c82673307e52afec7797383b0714038361b2fb80cc808e0c12d803bda238",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next15/PROOF.md"
+      ],
+      "historical_sha256": "5c643d4d6988719ab8bd581291b7c0dd1a24f7a4c1151771dc36f55759befb85"
+    },
+    {
+      "source": "source-id-f35c7c8ef0bdf8b1",
+      "title": "中立な移動を局所最短に扱っても、段別の貪欲法は2mを超える",
+      "top_level": false,
+      "sha256": "7c0850120e4196cf1c610df22fe3daecc2a35ae1f9602d1f2323c139ee1bda1a",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next9/FAMILY.md"
+      ],
+      "historical_sha256": "aa1a31f529d720998ee6581031e08c1e8a4f62922181e3184d6be2634280e6cd"
+    },
+    {
+      "source": "source-id-8ce461631335565e",
+      "title": "同じ大きさの段を含む費用は、最短回避長そのものになる",
+      "top_level": false,
+      "sha256": "ed199e84e08d792f5663089329a47c31c73e55d058a80b034523495dfc4023c3",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next9/REDUCTION.md"
+      ],
+      "historical_sha256": "b905ddad06866b3d5127aae14df7945ad65ac0cd61cbc56681af22e5fcb2322a"
+    },
+    {
+      "source": "source-id-6970c83d224be2a7",
+      "title": "next-17 途中経過：安全な二点接触がない枝を構成、O1全体は継続中",
+      "top_level": true,
+      "sha256": "4ec2b03ae4e5e7725d0ead3427ade1f894921fa4f15e300771beec3ef97d1486",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "NEXT_PROBLEM.md",
+        "NO_DOUBLE_CONTACT.md",
+        "O1_GENERAL.md",
+        "PROOF.md",
+        "REPORT.md"
+      ]
+    },
+    {
+      "source": "source-id-e335c74763149148",
+      "title": "O1の巡回集合の不等式：作業対象と到達点",
+      "top_level": true,
+      "sha256": "349f9db7aa3e9b65b5537d7d12cbe16eafa8cb3d20a8475fe6608528bc65705e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-722f98abdd596d0b",
+      "title": "N：鎖の欠落点Tに隣接点がないO1",
+      "top_level": true,
+      "sha256": "74e5974a7d9fe8908253453b2a7094ae6a68265bc8068511923f823d7a2ed9cd",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "O1/O2 and their auxiliary clauses explicitly assume c=2 (r=1), outside O3."
+    },
+    {
+      "source": "inputs/frozen/next17/NO_DOUBLE_CONTACT.md",
+      "title": "ND：安全にTへ二点以上当てる回転がないO1",
+      "top_level": true,
+      "sha256": "2d57922e1f7a8afb7f187f5dfd2f346d9c542368cc4e0684f035c25ac397b691",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "O1/O2 and their auxiliary clauses explicitly assume c=2 (r=1), outside O3.",
+      "historical_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653"
+    },
+    {
+      "source": "inputs/frozen/next17/O1_GENERAL.md",
+      "title": "O1：二本の鎖の一方が長さ1である全配置の2m上界",
+      "top_level": true,
+      "sha256": "0b076cf5d1eaea69c7dbd5ccb1370230b716ff6d4ef533b88ced656c25cd2d6b",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "O1/O2 and their auxiliary clauses explicitly assume c=2 (r=1), outside O3.",
+      "historical_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e"
+    },
+    {
+      "source": "source-id-d59ced307d4352d5",
+      "title": "next-17：O1の一般の枝",
+      "top_level": true,
+      "sha256": "93569781613c86cf21023b14b86bec4d4b007e2fcb75bf6bf6edfc845b74796c",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d1c09262e181cc0b",
+      "title": "next-17：O1全体の証明候補",
+      "top_level": true,
+      "sha256": "5754557ecc4587174ad2fb2fde56d7ddded757ba0691199bfcb9658be3c03fb4",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next17/PROOF.md",
+      "title": "O1の構成に使う補題：接頭費用、二点欠落追加、接触の条件",
+      "top_level": true,
+      "sha256": "b650c0442fb995cba5fdfb76bcae5e0670bfe5f9bf0056cf0c7db5d0ef56e5f4",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "O1/O2 and their auxiliary clauses explicitly assume c=2 (r=1), outside O3.",
+      "historical_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316"
+    },
+    {
+      "source": "source-id-6fffae1b0edd3038",
+      "title": "next-17：一般のO1を覆う2m上界の証明候補",
+      "top_level": true,
+      "sha256": "2cce641ad0d6c6070e6c07df1c861a9bddc21240a40bcfd692aef3ef7fd98ca0",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-e70994e7c809983d",
+      "title": "next-17の入力と到達範囲",
+      "top_level": true,
+      "sha256": "6cd0e1e5dcfaff3f4431bed45a40e7116f72fe22238a57c58358cf2e2f198223",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-18616e152663589f",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "092e6af2367acc0ef328495cc837f62317fdf1e901258ad54ad44ebc9643e876",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-10a98af90fa80da9",
+      "title": "構造族に未所属だった260件の有限の分類",
+      "top_level": false,
+      "sha256": "293098bbe4a3c74347347b2ae97fc5fba789aed42c8f9bf3bab06bcd2f8a1fd6",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-8c6d7fdf6120af40"
+      ]
+    },
+    {
+      "source": "source-id-ef44ea9ab3cc416e",
+      "title": "rank n−2・三点前像の証明集約（next-9〜15、点検用）",
+      "top_level": false,
+      "sha256": "6ce2c9b644902ccd708165bb65fa9cf885eba53fb8cca9e6344e981e43f1241a",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-d70dfd8738287f0f",
+      "title": "研究の補助：s≧2 で退避に頼らない語の組み立て方と 2n−2 を超える候補族の形",
+      "top_level": false,
+      "sha256": "bfc53a708ac06e582c3b1d9ed21191136159cb758ce1386a8caf4403105c145b",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-465c66c3c1006577",
+      "title": "next-18：O2の二本の長い鎖",
+      "top_level": true,
+      "sha256": "4d926547ff3e6157d8ed92351182cbeaeacfdfc1cbb887abdcd71c7c97617fb0",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-7dc4c0ccf4859fbc",
+      "title": "next-18の記録",
+      "top_level": true,
+      "sha256": "e510f830ba525b70168b1da5abbd5a4e91d680d79fe9e1f10ddd0e558491b181",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next18/PROOF.md",
+      "title": "O2：二本の鎖がともに長さ2以上の場合",
+      "top_level": true,
+      "sha256": "4b58c34fd693d475d65cf45b85ada1481f559ccbe32a2f8a34ddc9913a352501",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "O1/O2 and their auxiliary clauses explicitly assume c=2 (r=1), outside O3.",
+      "historical_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39"
+    },
+    {
+      "source": "source-id-18b4ea779828c081",
+      "title": "next-18：一般のO2を覆う2m上界の証明候補",
+      "top_level": true,
+      "sha256": "d970e905dbbd7cb822675a22d76156d000f8792e36cf6ba46c7604adf0bc41df",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c1221500bb8c0b0d",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "a528f22f4659ecb1b1472dbe1c355f6fd44d95262646ad6c590df1705dceb2bd",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-d2a3316b251fbafc",
+      "title": "O1：二本の鎖の一方が長さ1である全配置の2m上界",
+      "top_level": false,
+      "sha256": "58ef422bfadea1f98fe6f8ed786d4bc7d4dd898594505f74ece04185621c8254",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next17/O1_GENERAL.md"
+      ],
+      "historical_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e"
+    },
+    {
+      "source": "source-id-b3cce67917cd035b",
+      "title": "ND：安全にTへ二点以上当てる回転がないO1",
+      "top_level": false,
+      "sha256": "6b1a6dc844f8ad254830f88c1fdd4df8ae3eb11b0b582c9f64164ec865e2a6d2",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next17/NO_DOUBLE_CONTACT.md"
+      ],
+      "historical_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653"
+    },
+    {
+      "source": "source-id-e0c47ffe7d86b132",
+      "title": "O1の構成に使う補題：接頭費用、二点欠落追加、接触の条件",
+      "top_level": false,
+      "sha256": "4e73071dc77dfac29693d3db18d1f31e1112760a98e196368a23f29d1297d850",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next17/PROOF.md"
+      ],
+      "historical_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316"
+    },
+    {
+      "source": "source-id-9678997ebf0bb6e1",
+      "title": "rank n−2・三点前像の証明集約（next-9〜15、点検用）",
+      "top_level": false,
+      "sha256": "836a4661b03570b49a3de383968fe0873932b00cb6ef12bd7ed7384ed0489b15",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next16/PROOF.md"
+      ],
+      "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944"
+    },
+    {
+      "source": "source-id-ebf1096fe691a3e6",
+      "title": "隣接した二つの r 点の組：任意 r の二つの等号配置",
+      "top_level": true,
+      "sha256": "401ea40e62cec9b325b82d4c37f0160222be94fc2de0f9f1856dbf58a463e8dd",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-fedd382349fd7146",
+      "title": "三本の道が巡回順に並ぶO3の全追加置換",
+      "top_level": true,
+      "sha256": "94554c3fbb9d65251f0bb0abc0da28dbc82bb6da867594735ade3fa05d061c61",
+      "category": "subsumed",
+      "conditions": [
+        "K1",
+        "K2",
+        "K8"
+      ],
+      "reason": "Its P_1 is a coset of the order-three subgroup; l<r and balanced cases are already covered."
+    },
+    {
+      "source": "inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+      "title": "全ての巡回長で、真の区間の整数原像を分類する",
+      "top_level": true,
+      "sha256": "80290793d4f2c3ee810bcc4028b5947e0085fb4bb129df72202376bfca8ee9e1",
+      "category": "condition",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Whole-DFA applications use the corrected beta+sigma contact bound or the common density threshold; retain the generic count predicate including its premises.",
+      "historical_sha256": "79f8ad41b068d604dbc82e67b5beb580689d2e6b649f7a6656955667ccdf2e9c"
+    },
+    {
+      "source": "source-id-4f698c60455c8ea6",
+      "title": "全て長さ3の符号付きの道：任意rの均衡配置",
+      "top_level": true,
+      "sha256": "b01ef1517cdce8157c9ecd2ec1a4051f0cc423175afb43d18988a22e88ed4547",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-87701ede25448c27",
+      "title": "等差の三点では、接触数と順序の余裕が同時にゼロにならない",
+      "top_level": true,
+      "sha256": "c7b8620d9f61eb8d007e6d2a2f7ab262a027d18797ea9e5063d4b445bd520514",
+      "category": "condition",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Whole-DFA applications use the corrected beta+sigma contact bound or the common density threshold; retain the generic count predicate including its premises."
+    },
+    {
+      "source": "inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md",
+      "title": "等差根A/B型の残りを任意rで覆う計数",
+      "top_level": true,
+      "sha256": "7e595473ecf7248e8ca8a658e66c9c392076b9cbc257c2c884012dc4d2af617f",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT",
+        "S_ARC"
+      ],
+      "reason": "Normalized x=d, roots 0,2d, P_r={d,2d,3d}, 3d<m<5d: m>=4d has short-root orientation, m<4d lies in the opposite short arc.",
+      "historical_sha256": "18a2307a191b934a903dd84fac52e5e09711875e7e0174954b0d48abadfa511d"
+    },
+    {
+      "source": "source-id-79375082a3fee2a2",
+      "title": "等差根のB型：一点中継の超過を、互いに素な三点の計数で補う",
+      "top_level": true,
+      "sha256": "1bb0505eb3ae8fae2bef2315acc79f7e48bb4fdc12e3c5eff0f4e5af5a10de1d",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT",
+        "S_ARC"
+      ],
+      "reason": "Normalized x=d, roots 0,2d, P_r={d,2d,3d}, 3d<m<5d: m>=4d has short-root orientation, m<4d lies in the opposite short arc."
+    },
+    {
+      "source": "source-id-eca57a508e53ca52",
+      "title": "二つの等差根配置：Aを覆い、Bの方法の残りを線形範囲へ絞る",
+      "top_level": true,
+      "sha256": "7d11737db153422e37b182ba145b57beab2686dbb47d80fb41d88c4730199f21",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT",
+        "S_ARC"
+      ],
+      "reason": "Normalized x=d, roots 0,2d, P_r={d,2d,3d}, 3d<m<5d: m>=4d has short-root orientation, m<4d lies in the opposite short arc."
+    },
+    {
+      "source": "source-id-0e96e59848248265",
+      "title": "任意のrで、全ての純粋なa接尾語の接触が失敗するO3の族",
+      "top_level": true,
+      "sha256": "e79ec8ab92d8f135af5e952bc82b9794306d3082de089abb9e3f51391f64c4e6",
+      "category": "method_limit",
+      "conditions": [
+        "K2",
+        "K8"
+      ],
+      "reason": "Counterexamples to a restricted construction; the positive avoidance clauses lie in the balanced/order-three-P branch."
+    },
+    {
+      "source": "source-id-56d04610faec7b81",
+      "title": "二鎖全体の接触数から、任意のC二点の消去費用を抑える",
+      "top_level": true,
+      "sha256": "f6d35858e7a00053698dfedb8646f7109a3ec2f7696329de2f89b6fe2c327bea",
+      "category": "helper",
+      "conditions": [
+        "K5",
+        "L_RHO_UP"
+      ],
+      "reason": "Uniform bounds for subsets of size<=2. They alone do not assert the 2m whole-DFA bound."
+    },
+    {
+      "source": "source-id-817b8a220582d8b9",
+      "title": "長鎖の点数も使って、根への遅い回転を払う",
+      "top_level": true,
+      "sha256": "5b4f8579f26c296956768b5825a1aff33240284b87dca2a4b5db0652f4376ffa",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "K6",
+        "K8",
+        "K9",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28"
+      ],
+      "reason": "The scalar root conditions imply eta>=0. The numeric branch reductions cover them; R2-A residual contradicts the stronger eta/window bounds. Details to be recorded in INCLUSIONS.md."
+    },
+    {
+      "source": "inputs/frozen/next19/BALANCED_GENERAL.md",
+      "title": "任意の均衡したO3の2m以内の候補",
+      "top_level": true,
+      "sha256": "142dea12baf168c12b7b489db73f15e875b7ef9fc3a17712f3e9e984c033a3a8",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch.",
+      "historical_sha256": "f19e73b4ab82d70564017e47e117bc59af3f6d4e05baa951be385cdc3e59a813"
+    },
+    {
+      "source": "source-id-944134890148cafc",
+      "title": "均衡したO3の2m+1上界と、2mで終わる範囲",
+      "top_level": true,
+      "sha256": "118b3feff0658bab5d22e9c10cb71d4d41aa0733ddd28c35644d74214902e8b8",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-eefa6d57bbfafba2",
+      "title": "均衡した r=2 の O3：最後の一文字を除く",
+      "top_level": true,
+      "sha256": "de63d90e78b7565d40d9c8f80c6c7639f9c0b9c662a6da89f3828cccd7b57aaa",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-be39643099d72c84",
+      "title": "均衡した r=3 の O3：等号配置の分類と2m以内の候補",
+      "top_level": true,
+      "sha256": "ee379e8012d792fa1965cf9011bea4a96b6b96a1b8c20b4fcbdbc1e2e2f95e50",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-eec21e06f063b812",
+      "title": "連続する長い隙間を、前像の層を選んで回避する",
+      "top_level": true,
+      "sha256": "371c26b66fe69761f12e66d668eb2e1f605763c96d52e6b5f0000e3a2a42471f",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-f643867875b45e26",
+      "title": "r=2の境界の一族：二つの中継の同時等号を除く",
+      "top_level": true,
+      "sha256": "4964c5a1294d5c9b37ed70b79641281c86d07de24748d623a045d013f80b0123",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-5db853ec250af7f3",
+      "title": "反対向きの等差型C1：密度、一括消去、一点中継で全体を覆う",
+      "top_level": true,
+      "sha256": "29568e2e9d3d3b1e9d2bf7cdd9ad1cbaae3a446f9a0dd2fab06e9192111155ac",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1."
+    },
+    {
+      "source": "inputs/frozen/next19/C2_BOUNDARY.md",
+      "title": "C2の十分範囲と、周期中継が実際に2mを超える境界",
+      "top_level": true,
+      "sha256": "4db4d2319643dfb64d29d01ddd090f4077ef9567f7510eff18374ef892d5202e",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1.",
+      "historical_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd"
+    },
+    {
+      "source": "source-id-67c4cb925e1ad82f",
+      "title": "接触数へ最後の一点費用を残す：C2の3L>mと等号境界の一部",
+      "top_level": true,
+      "sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "category": "condition",
+      "conditions": [
+        "K7",
+        "S_ARC"
+      ],
+      "reason": "General direct contact-count clause is K7; its C2-specific and equality addenda are inside the now closed opposite short arc."
+    },
+    {
+      "source": "source-id-384f9e0335d3aa6a",
+      "title": "C2のD残点：禁止される周期順位と、既知の二点への戻り",
+      "top_level": true,
+      "sha256": "89f92e1eb3fe4b308751bd59549356dbc8fb0fd7ac2c6d1cf9477266c3cb8961",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1."
+    },
+    {
+      "source": "source-id-e5b651e61eda8f60",
+      "title": "C2のE残点：長鎖点の深さを使い、E周期から既知の像へ戻る",
+      "top_level": true,
+      "sha256": "c3dd90570bbd370a9088c5b121c85e93f97ab61b05f74c4bd42100885e3f4616",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1."
+    },
+    {
+      "source": "inputs/frozen/next19/C2_MINIMAL_LONG.md",
+      "title": "C2のL=r+1全体：一般の根中継と、一つのm=16の幾何certificate",
+      "top_level": true,
+      "sha256": "c8616a4f0952dfec990659c50786560316ba0343dec1de1ed96b3d0e73bf19c6",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1.",
+      "historical_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40"
+    },
+    {
+      "source": "source-id-3b1b6e5b4179f2f4",
+      "title": "C2の長鎖根まで戻る中継：別の根の順序と、E周期からの一点消去",
+      "top_level": true,
+      "sha256": "9746c3a2addc866e0a668ba9c6a6e02ebbb77478a16d4b6508b60fa25414371b",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1."
+    },
+    {
+      "source": "inputs/frozen/next19/C2_R2_COMPLETE.md",
+      "title": "C2のr=2全体：m=11だけの有限の例外を二点接触で覆う",
+      "top_level": true,
+      "sha256": "f28df22de1837514316f9cad88706c8a0c2d0a3f3a1082240bd73af0caa4a297",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1.",
+      "historical_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838"
+    },
+    {
+      "source": "inputs/frozen/next19/C2_R3_COMPLETE.md",
+      "title": "C2のr=3全体：二つの有限セルのE非依存接触certificate",
+      "top_level": true,
+      "sha256": "f208173c57bd07e336891d57bde468de9cd922774e0563f7628ab1cdf672c341",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1.",
+      "historical_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2"
+    },
+    {
+      "source": "source-id-46a00e7093e3c786",
+      "title": "根間隔の差が短鎖の余裕の二倍以内なら2m",
+      "top_level": true,
+      "sha256": "d0612bb2abe3bd47c192e848417e4be50657dc92bd341fcb2fd346f114e563c7",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "K6",
+        "K8",
+        "K9",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28"
+      ],
+      "reason": "The scalar root conditions imply eta>=0. The numeric branch reductions cover them; R2-A residual contradicts the stronger eta/window bounds. Details to be recorded in INCLUSIONS.md."
+    },
+    {
+      "source": "source-id-d88bb62087852046",
+      "title": "隣接する長い隙間：P₁の二点接触の不存在とP₂の回避語",
+      "top_level": true,
+      "sha256": "9336de8f65070d416d4a30ae36e4c752ab010dc0c04701315567f86337a236ed",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md",
+      "title": "Dの妨げの補正と、一文字だけ余る境界",
+      "top_level": true,
+      "sha256": "b83b6d271752cb10d6437ade960c214ab24061a8842cbe856bcb085024364943",
+      "category": "condition",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Whole-DFA applications use the corrected beta+sigma contact bound or the common density threshold; retain the generic count predicate including its premises.",
+      "historical_sha256": "15a3187c043c2f9b5dc331e33ebe14f446cb1acde6192e6298e2611ecd42cab4"
+    },
+    {
+      "source": "source-id-667363503dc4b999",
+      "title": "一点費用と接触回数で、最初の接触の存在を保証する",
+      "top_level": true,
+      "sha256": "d318d4d5d0bcb4cc39c8050225e7d452e5c842253b629e80709a10b0501fa5ec",
+      "category": "condition",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Whole-DFA applications use the corrected beta+sigma contact bound or the common density threshold; retain the generic count predicate including its premises."
+    },
+    {
+      "source": "source-id-d1036a5394d1fcd1",
+      "title": "コアを保つ回転と、剰余類ごとのD点数",
+      "top_level": true,
+      "sha256": "13202bccf54298a698ce377c032ec7a89a684f982c9c827bd4d27e60535b814b",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-91272d154c54d846",
+      "title": "一空きの末尾D：全層の走査と、接触し続けない場合の剛性",
+      "top_level": true,
+      "sha256": "f6ebb497b8ee5f17f144764d7d12617cfbf0d15c8d7b85546338dc5fcd466756",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits."
+    },
+    {
+      "source": "inputs/frozen/next19/CYCLOTOMIC_RIGIDITY.md",
+      "title": "3が巡回長を割らない場合の三項単数と区間整数性",
+      "top_level": true,
+      "sha256": "be2f5653d5f749adcac30805b12522283046353ba4f04c273ddbcfef64c1fde5",
+      "category": "condition",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Whole-DFA applications use the corrected beta+sigma contact bound or the common density threshold; retain the generic count predicate including its premises.",
+      "historical_sha256": "e0d0dd782238ff46ca83f132d5e91663530a22113af3ac83df74f1cc3e57e9a8"
+    },
+    {
+      "source": "inputs/frozen/next19/DEFECT_EXIT.md",
+      "title": "支持区間の空きと、Dを抜ける層の数",
+      "top_level": true,
+      "sha256": "2ab220065da6055d8859ddadbdc6926731dda6303c4bdaa32ab529b9ac51725c",
+      "category": "condition",
+      "conditions": [
+        "L_DEFECT"
+      ],
+      "reason": "Keep the support interval and D/E-hole count and D-component inequality.",
+      "historical_sha256": "7d2f661a95cc06c1a8f44ad8a9d654af68378f48902ef6ae542eed792961c03b"
+    },
+    {
+      "source": "inputs/frozen/next19/DEFICIT_WINDOW.md",
+      "title": "最大点を含まないEEE：到達費用と一点費用の差を合わせる",
+      "top_level": true,
+      "sha256": "15e86f3025548b4c9b4a77acd66f0176fc015568b6163b156d9798434cefe3ff",
+      "category": "condition",
+      "conditions": [
+        "L_DEFICIT"
+      ],
+      "reason": "ORIGIN and MULTI satisfy DEFICIT with delta=0 and prefix cost<=r+1; its two L=l / L>l fee windows include them in the unbalanced domain.",
+      "historical_sha256": "e34ab03ab6330619b81ae3d6e5dba612a058757a638d80ba313f53880ac5cb14"
+    },
+    {
+      "source": "source-id-8a37370a0f2d4760",
+      "title": "共通因子を除き、特異な問題を正則な整数問題へ移す",
+      "top_level": true,
+      "sha256": "db516256de7e35718cf9a971ed7ce7a2b2c248dda5629d75744ac31c498010e1",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-2823fe351eeb5948",
+      "title": "数値関門の等号と、鎖点が連続しない場合の一文字の節約",
+      "top_level": true,
+      "sha256": "6142d2db69d0b9b5b379519d955dd51615b49d925f14dffc08a97c5bc3d19ef7",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "source-id-8ec10f7f6b4339bf",
+      "title": "長さの異なる二鎖では、数値関門の等号も2m以内",
+      "top_level": true,
+      "sha256": "f0d9dc67576b5a8b2015ab3f7263b20f046ee1e1d9988e2bfb798aab23b78aa6",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "source-id-bf15c24fb507163e",
+      "title": "同長二鎖の等号：三点の定数和から早い一点接触へ",
+      "top_level": true,
+      "sha256": "8f16a6000fb5dea1bfbc8311d309abcb87bbcb9ac64664107926386d0fba879b",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "inputs/frozen/next19/DEPTH_CONTACT.md",
+      "title": "使う深さに応じて主周期の禁止点を減らす",
+      "top_level": true,
+      "sha256": "9a86035a7521486763211c605662cef003fa61bd30341c68ae01d41403f989db",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail.",
+      "historical_sha256": "e4397adbd51e0b7a8088075cb9e8a3852111b8bfac8b939f610c2b0588eed89d"
+    },
+    {
+      "source": "source-id-ff7969444b61b3a8",
+      "title": "均等に分散した長い隙間と、二値の回転補正",
+      "top_level": true,
+      "sha256": "49aa671764feba5015f78185364a2e0a578ca6a581af4f6adeaba8e61a9ac1bd",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-97266bc2e34bccda",
+      "title": "一点だけの鎖接触が早いO3の十分条件",
+      "top_level": true,
+      "sha256": "6af3d88353278771c3f4804ca65ed13460d8c203b3386071126a30f78c87345c",
+      "category": "condition",
+      "conditions": [
+        "L_WEIGHTED_EARLY"
+      ],
+      "reason": "Preserve the explicit one-T contact, actual E radius and direct-density alternative."
+    },
+    {
+      "source": "source-id-2ea07f02364be994",
+      "title": "区間数が等しい境界：層の占有と区間長",
+      "top_level": true,
+      "sha256": "a55be46832caf83fb6f3284207776c63fc4b3f81b8eb6df927e8b69e0d4ffc77",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-19a03934acee2b2c",
+      "title": "同長の一文字先：等差の除外と行列式3への帰着（経緯）",
+      "top_level": true,
+      "sha256": "3815b31a31ef1a5c6daced8bbd12e65f61803b5938a1be6daa666e340ead51d7",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "source-id-3ec82f3235e7926c",
+      "title": "O3へ移らない段：Eだけへの一・二点欠落追加",
+      "top_level": true,
+      "sha256": "42daddd72efd597d7145d288a5c34b7f555901fb2e0506c20256b60ee75573ce",
+      "category": "method_limit",
+      "conditions": [
+        "K2",
+        "K8"
+      ],
+      "reason": "Counterexamples to a restricted construction; the positive avoidance clauses lie in the balanced/order-three-P branch."
+    },
+    {
+      "source": "inputs/frozen/next19/F1_COMPLETE.md",
+      "title": "F1全体：一点費用の等号は三点の同時接触へ切り替える",
+      "top_level": true,
+      "sha256": "5c6ded5021167fe46ab9f2af605e32270b8b531ce5a83fa18db9de0ec1f41f18",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs.",
+      "historical_sha256": "36c4fd515e6e2a9455272d27079fa4b25f81caca0aa9fa5b6120a1eade2e99b2"
+    },
+    {
+      "source": "inputs/frozen/next19/F2_COMPLETE.md",
+      "title": "F2全体：中継が足りないとき、二点の同時T接触が間に合う",
+      "top_level": true,
+      "sha256": "a9af3c945036c30375165378af3df44eeaf2f057c1391e0129d91a6cb650996b",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs.",
+      "historical_sha256": "c88a410e4403fd1c068702c377d3b16a811164c85a20cd18113e5bc27262c5fd"
+    },
+    {
+      "source": "source-id-8525940b42f45880",
+      "title": "F2の最初のq1境界：従来語が2m+1となる明示族と、短い直接語",
+      "top_level": true,
+      "sha256": "f9d9f8cc39bf939c2695cb11d2e47d524da4a9b5dfe630309b905ad5469a02de",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-5e21dca95c50d445",
+      "title": "F2の最初のq1境界の全配置を、三つの固定点から覆う",
+      "top_level": true,
+      "sha256": "be160626366fbe8edd3e18c94d7f88658e2e3f366d8551479b848a45ee7e045e",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-857f5e9755c6e095",
+      "title": "巡回等差の根障害F2：g≥rの全配置を覆う",
+      "top_level": true,
+      "sha256": "df46d926602272c323eff64160cba5a62794bc1ec8a93b40fc16b3895c10630a",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-5f41f4952ba9efa9",
+      "title": "F2の三固定点と旧中継の切替：r≤5g+1",
+      "top_level": true,
+      "sha256": "0e24dc21f9747aaf664679903b546d52ea58a5153be8242a4d358d0301f4a2f5",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-c7e738bc4aeb184f",
+      "title": "F2のq≥2の中継：r≤5g+3までの費用窓",
+      "top_level": true,
+      "sha256": "4a90fd60afd9666a5b34de911acd93822faac76a8ea5e3d640c575739f8cfdd3",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-af66d902f43a7630",
+      "title": "F2の小さい根間隔：r≤3g+3と、最小長鎖の全r",
+      "top_level": true,
+      "sha256": "549f81315502eaefd01c0062a0c19477d6946d1f9a9bf7716354f045e5e9aebf",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "source-id-b9dfadad9a18bab6",
+      "title": "前のEEE層が最初の接触深さを抑える",
+      "top_level": true,
+      "sha256": "eba08e8b3fee69b0208fa46f0f02e1c57905304c5682b7b67fd4c66810d20b68",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits."
+    },
+    {
+      "source": "source-id-b5c6c58705592358",
+      "title": "均衡した一般 r の一文字の境界：符号付きの道への帰着",
+      "top_level": true,
+      "sha256": "258b724034ef5e00fb7ec3a9bfd695118724fdf8b825f41ccbaf5103b12d1c9d",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "inputs/frozen/next19/GENERAL_EXTRA.md",
+      "title": "任意の異なる鎖長で、数値関門の次の一文字を処理する",
+      "top_level": true,
+      "sha256": "a18b580ab478d14667febd976f996b0d9785b6e3f22e9e228a2d4b00c335b063",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims.",
+      "historical_sha256": "c6d2345f25cdfbbb14fb2cde6d207cd605fb0d668d7d3be0ff4162b260dd22c0"
+    },
+    {
+      "source": "source-id-5716cea187d5bf71",
+      "title": "半周をずらした反射の非等差も、区間整数性から除く",
+      "top_level": true,
+      "sha256": "e1b7183ebcb9a91062c0729da5c2c9f38ee60a6cd8a54244a968a0f66a6e35e4",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-0dcc7020e3e045dd",
+      "title": "next-19 中間報告：O1/O2の最後の接触が移らない同期可能な族",
+      "top_level": true,
+      "sha256": "c402edc575a67be813a1333ac4e0aa4db67fd28b37f1b80eafbebcda416bb101",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "E_ONLY_FAILURE.md",
+        "NEXT_PROBLEM.md"
+      ]
+    },
+    {
+      "source": "source-id-67691334cb19a66c",
+      "title": "next-19：不均衡の二点接触を保証する数値条件",
+      "top_level": true,
+      "sha256": "13b953dba310336a9cd1e6339825230275e9ddfb0672c67d90228fb955282620",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "EARLY_CONTACT.md",
+        "UNBALANCED_DENSITY.md"
+      ]
+    },
+    {
+      "source": "source-id-8c8c33b1167b0558",
+      "title": "next-19：不均衡の等号境界で鎖点が連続しない場合",
+      "top_level": true,
+      "sha256": "da9ba817debff6065971b826bba4cc86f6d5bdc0b40b0e00f8f86a9e51dafa80",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DENSITY_BOUNDARY.md"
+      ]
+    },
+    {
+      "source": "source-id-b5a6e1e88029b5be",
+      "title": "next-19：長さの異なる二鎖の数値関門を等号まで閉じる",
+      "top_level": true,
+      "sha256": "92441d32f798795b46c21dd9220a275466c31bea5de34480c1dba50f0cca3f74",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DENSITY_EQUALITY.md"
+      ]
+    },
+    {
+      "source": "source-id-080f0fa9ecd5ae8e",
+      "title": "next-19：同長二鎖の等号を周期性と早い接触で閉じる",
+      "top_level": true,
+      "sha256": "ae1fabf8f942672ffaef7259af55cd34924272dc1e8c81ca82afd601879259fe",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DENSITY_EQUAL_CHAINS.md"
+      ]
+    },
+    {
+      "source": "source-id-fd04566396e83d9b",
+      "title": "next-19：鎖長差一で数値関門の次の一文字を処理",
+      "top_level": true,
+      "sha256": "21b0a9e4682f682a1b78505b8d5e39e5aa5e12b5f4b2aa6809a19a47c7349636",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ONE_GAP_EXTRA.md"
+      ]
+    },
+    {
+      "source": "source-id-197c1ab023ecb8ab",
+      "title": "next-19：鎖長差二の追加境界を一余裕の区間で処理",
+      "top_level": true,
+      "sha256": "841864ee11e841ac2cc5088e7d9c3eef265508692e349c2a63b20d0076d381b3",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "TWO_GAP_EXTRA.md"
+      ]
+    },
+    {
+      "source": "source-id-425dd1042366e707",
+      "title": "next-19：任意の異なる鎖長へ追加境界を一般化",
+      "top_level": true,
+      "sha256": "84f44ec7a372950c94905342c84760639ae37dc05a318497d89601a24143d502",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "GENERAL_EXTRA.md"
+      ]
+    },
+    {
+      "source": "source-id-7293cbc90575fe1a",
+      "title": "next-19：同長の一文字先の等差部分と、非等差の行列式条件",
+      "top_level": true,
+      "sha256": "21d3272a7fa16fd13f47a9bb247e26853c36b390f964007f088c3bab99667651",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "EQUAL_EXTRA_REDUCTION.md"
+      ]
+    },
+    {
+      "source": "source-id-7e2ff97ea415dc9e",
+      "title": "next-19：行列式分類は保留し、E上の実費用を残す条件を追加",
+      "top_level": true,
+      "sha256": "cf4cf1783191879986c1c74ace9fdf068f196bd12deda709399a64bab4c583cf",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "WEIGHTED_EARLY.md"
+      ]
+    },
+    {
+      "source": "source-id-9b695b6a1cb8067b",
+      "title": "next-19：区間T・直前Eを処理し、一点費用の最大等号を除く",
+      "top_level": true,
+      "sha256": "e1c14544a562857448542ebefc71617aa7d7803c3b9c825f8825311c4fac901a",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "INTERVAL_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-2dee893ab163e859",
+      "title": "next-19：O3のl<c−1の部分と、安全な二点接触",
+      "top_level": true,
+      "sha256": "19eccc08083f4078b675d0fca77abf85f368b57c5b8f28edb49e1e192a39cd5f",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "E_ONLY_FAILURE.md",
+        "PY_NONAP.md",
+        "TWO_CONTACT.md",
+        "WEIGHTED_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-a4f2bb1f1d9f4302",
+      "title": "next-19：支持区間の空きとDの脱出層を一般化する",
+      "top_level": true,
+      "sha256": "a7cab1cb83e336c3e0ba0a56878ded5497f83df70df83aa5f64b1180f8490aea",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DEFECT_EXIT.md",
+        "VACANCY_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-b88da3a153daba09",
+      "title": "next-19：一空きの中継を一文字縮め、前回の例外族を処理する",
+      "top_level": true,
+      "sha256": "c358dd3ca21eda2c2ca005fe1e7d656871328ba946c3260b855eaf988ed5fb8b",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "VACANCY_ESCAPE.md",
+        "VACANCY_RELAY.md"
+      ]
+    },
+    {
+      "source": "source-id-9b211931b286c1c0",
+      "title": "next-19：全D層を走査し、持続EEEの上部構造を決める",
+      "top_level": true,
+      "sha256": "3c3de51b50319fd35c41f99b866707e78716d7f4488543bdba9b828b1797062b",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CYCLE_SCAN.md"
+      ]
+    },
+    {
+      "source": "source-id-bf763546a7a118c2",
+      "title": "next-19：前のEEE層が最初の接触深さを抑える",
+      "top_level": true,
+      "sha256": "edc6ad3b7ab7ec26111e5988cf85d21e9bac7d024df20f2169f907b889b91454",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "FIRST_CONTACT_DEPTH.md"
+      ]
+    },
+    {
+      "source": "source-id-29e7a2e0b485417e",
+      "title": "next-19：一空きの不均衡全体の候補がそろう",
+      "top_level": true,
+      "sha256": "88024893948d8adc12b92dc15527a3fd2b12ee2042e3296efb517e4816e4cb75",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ONE_VACANCY_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-e3d9815814026b49",
+      "title": "next-19：多穴の窓と、完全被覆の一文字の補償",
+      "top_level": true,
+      "sha256": "4db4da1d62b211a9aefbc56688509e1cafaf6320f07defa48c806582c58d9b9d",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "MULTI_WINDOW.md"
+      ]
+    },
+    {
+      "source": "source-id-8c569c63dcd03543",
+      "title": "next-19：Dの位置を固定しない多穴の窓",
+      "top_level": true,
+      "sha256": "17770e8b68279d3babe316a1022e4ffdcfb30845fa0638e8c0bb0d353e22b10e",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ORIGIN_WINDOW.md"
+      ]
+    },
+    {
+      "source": "source-id-e96c35dce0017465",
+      "title": "next-19：最大点がないEEEの費用を合わせる",
+      "top_level": true,
+      "sha256": "42c821f932ed146e30ed54bf6e08a1a9740201a1bb156987927c9f058ab9c9e9",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DEFICIT_WINDOW.md"
+      ]
+    },
+    {
+      "source": "source-id-bc4246ab0de694d0",
+      "title": "next-19：禁止候補の重なりを費用へ戻す",
+      "top_level": true,
+      "sha256": "5f36e1973ed1e823fbc21128058f1880220a17299bae7cc99a4a6e4a07569e8a",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "OVERLAP_WINDOW.md"
+      ]
+    },
+    {
+      "source": "source-id-b9eb7466802f123b",
+      "title": "next-19：接触の存在まで保証する一点費用の関門",
+      "top_level": true,
+      "sha256": "d1451c78da19504813f3557775ef1b3485a9650e66bdc0ea82f18e20993a6f39",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CONTACT_COUNT_RADIUS.md"
+      ]
+    },
+    {
+      "source": "source-id-ac4c0f9edc256a05",
+      "title": "next-19：剰余類からの脱出と、整列した三本の道",
+      "top_level": true,
+      "sha256": "c0bc521da04b134ef8a886dde84d3e471c2d5b11fab018c046a480ae721b333e",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ALIGNED_O3.md",
+        "ARBITRARY_R_OBSTRUCTION.md",
+        "EARLY_CONTACT.md",
+        "TWO_ONE_ESCAPE.md"
+      ]
+    },
+    {
+      "source": "source-id-9ad762f09463d3bc",
+      "title": "next-19：接触数の補正と、一文字の境界",
+      "top_level": true,
+      "sha256": "c4f2091201fd84d91c8b95eb0afa4335df3437785acbf75c0f2cd7cc5cc03705",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CONTACT_COUNT_CORRECTED.md"
+      ]
+    },
+    {
+      "source": "source-id-76ea4427b9e6e595",
+      "title": "next-19：等差三点の一文字を全mで補う",
+      "top_level": true,
+      "sha256": "3849db56cbdff8b080a09a522ab59c607796ed5b9816ea97e4359564de10f5be",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "AP_CONTACT_COUNT.md"
+      ]
+    },
+    {
+      "source": "source-id-7d057ec6c299fb53",
+      "title": "next-19：非等差にも使う巡回整数格子の条件",
+      "top_level": true,
+      "sha256": "18352cdf8aac8c223f0e9dae1d42095e5604fa89a6f93a917d9de133d5df1e9f",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "INTERVAL_LATTICE.md"
+      ]
+    },
+    {
+      "source": "source-id-d9b7f648214b45f7",
+      "title": "next-19：特異な場合の核と整数性を判定する",
+      "top_level": true,
+      "sha256": "b9daaa4dad53836dbe1a0a40c635b6597eeddbed0df477f4e770a414b110d245",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "SINGULAR_INTERVAL.md"
+      ]
+    },
+    {
+      "source": "source-id-94f46bf329f69cbd",
+      "title": "next-19：特異な式を共通因子で割る",
+      "top_level": true,
+      "sha256": "31c6b884076410c3538c73deb21fa07e116840a2a846532826edf1dcb673c221",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DEFLATED_INTERVAL.md"
+      ]
+    },
+    {
+      "source": "source-id-04ceff79d3d4e0da",
+      "title": "next-19：同長の追加境界を全Pで閉じる",
+      "top_level": true,
+      "sha256": "4c0b24d49c5531e016eab2ae837f3cb5c66e5dc726bba8213bc1496defcc4d3a",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CYCLOTOMIC_RIGIDITY.md"
+      ]
+    },
+    {
+      "source": "source-id-b71fdcdc4dfc1ea0",
+      "title": "next-19：特異な区間整数性も二つの指数で判定する",
+      "top_level": true,
+      "sha256": "c15641a50b9989bc15cbb751954c52bb69c42c5428c2f06dc26326d499fe8298",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "SINGULAR_COKERNEL.md"
+      ]
+    },
+    {
+      "source": "source-id-2792d23f521086e3",
+      "title": "next-19：位数3の差を含む非等差を、区間整数性から除く",
+      "top_level": true,
+      "sha256": "7031a807ba92974125c9ebce84f5cf3259d272dd4d08c55345cf3d00b4ef1def",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ORDER_THREE_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-43f201e64cf86f94",
+      "title": "next-19：半周反射の非等差を、長い区間も含めて除く",
+      "top_level": true,
+      "sha256": "266ad4d60850f7248bdb104b1594238ac313f7519ee19e65c648c7218cbf045a",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "HALF_REFLECTION.md"
+      ]
+    },
+    {
+      "source": "source-id-67f3a2edef43dab2",
+      "title": "next-19：奇数の正規化長の区間整数性を分類する",
+      "top_level": true,
+      "sha256": "c7b132ead9385c40cc7c68615a4241cc5b233077fb535350ccabaf6edc5e1d6b",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ODD_INTERVAL_RIGIDITY.md"
+      ]
+    },
+    {
+      "source": "source-id-41991cb3c8b4aa06",
+      "title": "next-19：Yが周期三の全配置と、P=Yの残り",
+      "top_level": true,
+      "sha256": "7a2526128db9e689405cdc67c2557a86f792eb39cb007bf75adf14a5c261debd",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DEPTH_CONTACT.md",
+        "NO_FIRST_ROTATION.md",
+        "NO_SAFE_T_CONTACT.md",
+        "PERIODIC_CORE.md",
+        "PERIODIC_PY.md",
+        "PERIODIC_Y.md",
+        "PY_COMPLETE.md",
+        "PY_NONAP.md",
+        "ROTATION_FIRST_FAILURE.md"
+      ]
+    },
+    {
+      "source": "source-id-615f8df7e7714ac7",
+      "title": "next-19：全巡回長の区間整数性と、一文字の改善",
+      "top_level": true,
+      "sha256": "66f2bebeeeabcbf32fae47c4f05bcd607583a7cfd4c4e3710e4979cc63b2b95e",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ALL_INTERVAL_RIGIDITY.md"
+      ]
+    },
+    {
+      "source": "source-id-5e4af06b33759986",
+      "title": "r=2の小半径",
+      "top_level": true,
+      "sha256": "9d531cd9865d47c85204436b535a3bf60e1c93c448c7cd20ce1def39f5d871fb",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "R2_SMALL_RADIUS.md",
+        "STORAGE_POLICY.md"
+      ]
+    },
+    {
+      "source": "source-id-2bb007e4355794e9",
+      "title": "next-19：r=3の小さい一点費用と、E二点の幾何の上界",
+      "top_level": true,
+      "sha256": "2ebfa26ced28d66074df6dfc2769ed212cf592105a5581a66fdc90982ae27557",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "R3_SMALL_RADIUS.md"
+      ]
+    },
+    {
+      "source": "source-id-38ceade1050706d3",
+      "title": "next-19：E二点の順位の費用と、初めの層を残す必要",
+      "top_level": true,
+      "sha256": "a8042ed5ba9f1472e473409d52094b9d5a3e9747ce97a479c733d2705d38d964",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "RANKED_PAIR_ENVELOPE.md"
+      ]
+    },
+    {
+      "source": "source-id-8b1f9d7c241afe22",
+      "title": "next-19：Pが周期三の不均衡O3",
+      "top_level": true,
+      "sha256": "227281aa1da9638012d82df189fa5ebe0206d1b1b365b25b4fd8d17bd7603b3f",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "PERIODIC_P.md"
+      ]
+    },
+    {
+      "source": "source-id-5c5a55e967643b2a",
+      "title": "next-19：コアを保つ回転による接触",
+      "top_level": true,
+      "sha256": "f54f1d1835035108688fc31ee5b8a24c8296cfdf814b8191eafe07494152aa38",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CORE_ORBIT_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-ef4025f245626eed",
+      "title": "next-19：非周期コアにも使える剰余類の密度",
+      "top_level": true,
+      "sha256": "41a5b7c6dff58ad28639fb86b7646943a05eb71ba33375de1fa5b89b0a6f385e",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ORBIT_DENSITY_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-29eb928e2ad9b909",
+      "title": "next-19：巡回長で割り切れないコアの回転",
+      "top_level": true,
+      "sha256": "b028d0dff3fcac9a82ccdbe5ddb015225300f548f2305ed2dea124703d80a0d8",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "PROGRESSION_CORE_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-816babaf42b56dec",
+      "title": "next-19：複数の長い隙間の二値補正",
+      "top_level": true,
+      "sha256": "b94e50881574b2b7863f9ed3dbeda8f1d19af2af76ffdbb884d51b95455eda70",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DISTRIBUTED_GAP_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-4f721391aca66a23",
+      "title": "next-19：P₁の全回転で二点接触がなくてもP₂で回避できる",
+      "top_level": true,
+      "sha256": "299078cf2b73a135ffa68c8f1811ca41c1659fc6b78edd1ce0044827d95edeb7",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CLUSTERED_GAP_LAYERS.md"
+      ]
+    },
+    {
+      "source": "source-id-13e74a2b306a5ed8",
+      "title": "next-19：初回の縮小回転が二つとなる配置の剛性",
+      "top_level": true,
+      "sha256": "83c14e01db34e963efd48ccd8435de23f2f25b7931e4b39779a4487d2402eb03",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "REMAINING_SPLIT.md",
+        "TWO_INITIAL_ROTATIONS.md"
+      ]
+    },
+    {
+      "source": "source-id-7ee57f5f4a7a56d9",
+      "title": "next-19：連続長隙間の内部を避ける前像層",
+      "top_level": true,
+      "sha256": "c1a20e46b58f77d9cd757fa18c16ebe8d2f51365a983ea5310a94fed46e8d7d2",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "BLOCK_GAP_LAYER_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-42ae9aac56c38d47",
+      "title": "next-19：Dの区間数がTより多い配置と連続長隙間の境界",
+      "top_level": true,
+      "sha256": "3ca78197e6cf2c37760458304220085fe4bd6c29d485fd2a18e84d1d18263c92",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "TRANSLATION_BOUNDARY_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-079bd0f9db060452",
+      "title": "next-19：区間数の等号を、層の占有と区間長で扱う",
+      "top_level": true,
+      "sha256": "58b8f0fdeae8e28e6fe2e217270138d76c93af88c859d548f7212f3cfea16954",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "EQUAL_COMPONENT_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-40941dfbd319f70a",
+      "title": "next-19：逆回転の実費用を、接触深さとE一点費用で吸収する",
+      "top_level": true,
+      "sha256": "664c34f4b8888780c14391e0f3eaa51e36bc6605351c69d3baa3981c5892cd52",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "REVERSE_CHAIN_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-331f4e7fe8057350",
+      "title": "next-19：短鎖全順と長鎖中間順を自由にした逆回転",
+      "top_level": true,
+      "sha256": "2b69d1a122f881fcebad34e6e1497b906d606796dbc9925d2b3c0b1990315ee2",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "REVERSE_LONG_TAIL_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-bf6bde7bda302e38",
+      "title": "next-19：二つの根でE一点の一文字を節約する",
+      "top_level": true,
+      "sha256": "202f0de784c9cdd0f9b60261f5599096dbc80b80304490967045b68fcdb136de",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "TWO_ROOT_REVERSE_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-09a24519ad87d2b3",
+      "title": "next-19：E一点の等号分類と、逆構成の限界",
+      "top_level": true,
+      "sha256": "790c5ae23b76b18642a7afc8752b34e432c07ce39f2c7f54c5ed0800dcfb252c",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "SINGLETON_EQUALITY_REVERSE.md"
+      ]
+    },
+    {
+      "source": "source-id-b6fcfce5c195c6c6",
+      "title": "next-19：位置の余裕がある場合の等号と、一文字の改善",
+      "top_level": true,
+      "sha256": "93045f56c980383f5c2fe8d17d22fb61d885f15c21d23042e3ef0c3b793b9c20",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "MARGIN_EQUALITY_REVERSE.md"
+      ]
+    },
+    {
+      "source": "source-id-f1aa8afec985e9cc",
+      "title": "next-19：逆構成の費用超過を、小さい根への回転で回避",
+      "top_level": true,
+      "sha256": "1fba26f4dfbb54e8a3e0689f3ede956ba13aeaa508feeef339485fa37db0555c",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "DEPTH_CONTACT.md",
+        "PREFIX_ROOT_CONTACT.md"
+      ]
+    },
+    {
+      "source": "source-id-908b16c38f28c511",
+      "title": "next-19：一つの根を消して二点補題へつなぐ",
+      "top_level": true,
+      "sha256": "55ea878916e5a58cca360f518e36d3c0c8841e1922829faa69af0ab8b0d93dfe",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "LAST_LAYER_ROOT_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-fff3fbe51a82ade5",
+      "title": "next-19：均衡した二周期点の型を2m以内へ収める",
+      "top_level": true,
+      "sha256": "f6cf88292f078ea902c0f75837861b5adae452adebab2f90a15eaf60ea0a4167",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "BALANCED_ONE_EXTRA.md",
+        "BALANCED_R2.md",
+        "GENERAL_BOUNDARY.md",
+        "ROOT_GAP_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-2d36ec7bb263f537",
+      "title": "next-19：不均衡の二点上界を改善し、半周期根型をまとめる",
+      "top_level": true,
+      "sha256": "10e82bc5c8b4ac89202755bb77147a590fb48a4232c6d8a87b0f94c3af7619a6",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "OPPOSITE_ROOTS.md",
+        "UNBALANCED_PAIR_STRICT.md"
+      ]
+    },
+    {
+      "source": "source-id-f2ad244768d18be6",
+      "title": "next-19：短鎖の余裕で根間隔の差を払う",
+      "top_level": true,
+      "sha256": "b1826a1e47106e7b7cd78960f92226e5f88c6f62e7972ddc27c6b15336791d43",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "CHAIN_SLACK_ROOTS.md",
+        "ROOT_LONG_WINDOW.md",
+        "SHORT_SLACK_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-28fad732b0d45318",
+      "title": "next-19：等差根型Aを覆い、Bの方法の残りを絞る",
+      "top_level": true,
+      "sha256": "1239fd99631845ca4e884dc3cb2df4649b8d11d69ddd6eb414de673f720be04a",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "AP_ROOT_RELAY.md"
+      ]
+    },
+    {
+      "source": "source-id-0e0ccb1070672805",
+      "title": "next-19：r4の等差根阻害を有限例外込みで覆う",
+      "top_level": true,
+      "sha256": "d48e72d8e3dce1b2556ed27bd595ec3cd979f7a74d145aecb063cd6b9e8d4e59",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "R4_AP_CRITICAL_FINITE.md"
+      ]
+    },
+    {
+      "source": "source-id-c0d047a78c210d23",
+      "title": "next-19：既存の数値関門を合わせ、等差根A/Bをr≤8へ",
+      "top_level": true,
+      "sha256": "d6adf7c57a98769e95c26ed645d5a12a28c1e58146b2c1468c5e5eef81559039",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "AP_GATE_PAIR_COUNT.md"
+      ]
+    },
+    {
+      "source": "source-id-9787c404e1165da5",
+      "title": "next-19：等差根A/B型を任意rで覆う計数候補",
+      "top_level": true,
+      "sha256": "6d92b15070a2f39767788753f780e774bdd5a017817e7e0cf3eae055de82a03f",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "AP_GATE_DEFICIT_COUNT.md"
+      ]
+    },
+    {
+      "source": "source-id-7ce9529ee92c345c",
+      "title": "next-19：長鎖全体の計数で、遅い根接触へ使う費用窓を広げる",
+      "top_level": true,
+      "sha256": "957f26459d6d603b72b5d68037748af21924ea8a69e583cc9a2f9285850710d6",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ASYMMETRIC_PAIR_COUNT.md",
+        "ASYMMETRIC_ROOT_GATE.md"
+      ]
+    },
+    {
+      "source": "source-id-cae9a218f51cb0e3",
+      "title": "next-19：短い根間隔の向きの障害を二族へ分類し、長鎖の等差族を補う",
+      "top_level": true,
+      "sha256": "2d474478e78915ebec46c7e81a391da2a44b69f297ce458cec1d2223f4effdad",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "SHORT_GAP_ROOT_SPLIT.md"
+      ]
+    },
+    {
+      "source": "source-id-bb90406300e95211",
+      "title": "next-19：F2のg≥rを全配置で覆う候補",
+      "top_level": true,
+      "sha256": "f0f54f02c5251918279ceacac78b426cc1b04ed5a55b817e2e28d4b8d2db0471",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_G_GE_R.md"
+      ]
+    },
+    {
+      "source": "source-id-17b099463c4b2605",
+      "title": "next-19：F2をr≤3g+3へ広げ、最小長鎖は全rで覆う",
+      "top_level": true,
+      "sha256": "dcf7a96e15a5e6f4306e714a98357528a2ccade148c4b8d1270fa51efb1a09fb",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_RATIO.md"
+      ]
+    },
+    {
+      "source": "source-id-f06644d724b5ad2f",
+      "title": "next-19：均衡r=3と、任意rの隣接した組の境界",
+      "top_level": true,
+      "sha256": "f5f1da06b9f3b9017148414f923ee613aadf10a0d1a03efa4676aa13730583a4",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ADJACENT_BOUNDARY.md",
+        "BALANCED_R3.md",
+        "GENERAL_BOUNDARY.md"
+      ]
+    },
+    {
+      "source": "source-id-9437899c0929de23",
+      "title": "next-19：q≥2の費用窓を広げ、q1の最初の方法限界を明示族で確認",
+      "top_level": true,
+      "sha256": "5386c314c8193496c7f34b554054126939635727e946ebb88d36317f78972ad0",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_FIRST_BOUNDARY.md",
+        "F2_Q2_WINDOW.md"
+      ]
+    },
+    {
+      "source": "source-id-9aac61149f329c8b",
+      "title": "next-19：F2の巡回等差を訂正し、最初のq1境界を全配置で覆う",
+      "top_level": true,
+      "sha256": "c3927e8c71ee842264c014b48181dff66fe694699764aa6b1d93d8d3cb929c94",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_FIRST_BOUNDARY_GENERAL.md"
+      ]
+    },
+    {
+      "source": "source-id-ac4f708109fc2423",
+      "title": "next-19：三固定点の上界を一般化し、F2をr≤5g+1へ",
+      "top_level": true,
+      "sha256": "f1dac1532cc9a67d474f8fadb1269b8394592529bcc7187c40d8778908756bdd",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_LANDMARK_GATE.md"
+      ]
+    },
+    {
+      "source": "source-id-d96f1b65d6c64fe4",
+      "title": "next-19：密度による二点の同時接触でF2全体を覆う",
+      "top_level": true,
+      "sha256": "889055126256ba34e7ebfb386bf000d5e6c48ad341bc66911e64bca2199d69bc",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F2_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-b7b4382b5b9c0b01",
+      "title": "next-19：F1全体と、短鎖根が短い間隔だけ先の型",
+      "top_level": true,
+      "sha256": "ca4d2b7db6d4d056d73a59a8d2204bfe40987f78e0075e03056d487e468dfc57",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "F1_COMPLETE.md",
+        "SHORT_ROOT_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-15b4e8f99017ffd9",
+      "title": "next-19：反対向きの短い弧の局所分類",
+      "top_level": true,
+      "sha256": "91356aee7578ea77b7e1dfe675f3cf7a6dba2eef5da1038da8c2b8cb4c3fa70f",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "OPPOSITE_SHORT_ARC.md"
+      ]
+    },
+    {
+      "source": "source-id-16b30eca8d40b56b",
+      "title": "next-19：反対向きのC1全体",
+      "top_level": true,
+      "sha256": "85cda24926827b92497ab6f75734cf374fd7cb53d221bfe7de6b6e9b8b7770cb",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C1_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-7b564044dd0cb535",
+      "title": "next-19：C2の一様な十分範囲と、実際に超過する中継",
+      "top_level": true,
+      "sha256": "f06c9505eb791ca1a92bc1e894192f0ad982f819b4a8edee8e2e680a735b8808",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_BOUNDARY.md",
+        "INTERIM_78.md"
+      ]
+    },
+    {
+      "source": "source-id-dae9ec11151e121d",
+      "title": "next-19：C2のr=2全体",
+      "top_level": true,
+      "sha256": "f937c71e75d564746c647eb1459a7017b88f9ebcd70eaff8526084b254c64a4d",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_R2_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-ea04ca4cb5079633",
+      "title": "next-19：C2の最小長鎖L=r+1全体",
+      "top_level": true,
+      "sha256": "ca506780d6ae1873603336c18abccd3e662705112ae62858df9568887d6d8f85",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_MINIMAL_LONG.md",
+        "C2_Q1.md"
+      ]
+    },
+    {
+      "source": "source-id-2f121bb04fcb3fe7",
+      "title": "next-19：任意の均衡したO3を2m以内へ収める候補",
+      "top_level": true,
+      "sha256": "7ef3fcb06250aae1a4c38a258984ee2d5c8a56171e81ee4a9b6636c167fe3e20",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "ALL_THREE_PATHS.md",
+        "BALANCED_GENERAL.md",
+        "NONTHREE_ROOTS.md",
+        "ROOT_GAP_PAIR.md"
+      ]
+    },
+    {
+      "source": "source-id-7da6ee4a0e6f1165",
+      "title": "next-19：C2のE残点を、任意の長鎖深さqで扱う",
+      "top_level": true,
+      "sha256": "3fc0b35d6ad9ce46c4d2d9c09ce36e68486dde36f8b4df5dffde51899a169f50",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_E_IMAGE.md"
+      ]
+    },
+    {
+      "source": "source-id-934219f99d7860e7",
+      "title": "next-19：任意qのD残点と周期順位",
+      "top_level": true,
+      "sha256": "60efefba4bd73ed748cf424aff45532a6f32bb0125b64dc163ef742fdbdf25ad",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_D_RANK.md",
+        "INTERIM_82.md"
+      ]
+    },
+    {
+      "source": "source-id-d0362d2873de8bff",
+      "title": "next-19：C2の3L>m全体と、等号境界の一部",
+      "top_level": true,
+      "sha256": "6c541e5da7a688a56a52e170b8e4a6ac0672aa17dde967cc54b905328f7be66d",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_CONTACT_COUNT.md"
+      ]
+    },
+    {
+      "source": "source-id-974a122932781993",
+      "title": "next-19：C2のr=3全体",
+      "top_level": true,
+      "sha256": "c9bb95f9cbdd202726a661d0f9ad59c0ae6ab5b988874d25910b301696f59a08",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "C2_R3_COMPLETE.md"
+      ]
+    },
+    {
+      "source": "source-id-45cc3dbefe2aaa54",
+      "title": "next-19：不均衡での初回縮小の一律評価を採用しない",
+      "top_level": true,
+      "sha256": "d49c0ad2fc0a84cf494bc9baa2e1ce93f5a925f33031c202471bfefb3eeadfbf",
+      "category": "milestone_restatement",
+      "conditions": [],
+      "reason": "Milestone restatement, not a theorem separate from its canonical proof.",
+      "references": [
+        "UNBALANCED_RADIUS_FAILURE.md"
+      ]
+    },
+    {
+      "source": "inputs/frozen/next19/INTERVAL_CONTACT.md",
+      "title": "鎖点が一区間を占め、その直前がEである配置",
+      "top_level": true,
+      "sha256": "60a1f9883529452ffbf46fb528bca3408aee1336ad2e57aff3a8883ee13a2ac7",
+      "category": "condition",
+      "conditions": [
+        "L_INTERVAL"
+      ],
+      "reason": "T one cyclic interval with an E predecessor, plus stated support equality consequence.",
+      "historical_sha256": "0a35af5664b36c5999b2b4a954f287e960b25eff34cca6560753366e8bd3fc64"
+    },
+    {
+      "source": "source-id-4d3cb65b299da4ec",
+      "title": "連続区間の三項巡回畳込み：正則な場合の整数性の条件",
+      "top_level": true,
+      "sha256": "f89fa8bc732640fef8fb8ddefd904a765f4161c072f2313e323dcc763f71783f",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-56018db67edd571f",
+      "title": "最後の前像層から一つの根を消し、残りを二点補題へ渡す",
+      "top_level": true,
+      "sha256": "f682bcb5d6c919fa5c0483b39baa15be98989b1d73dec3ff88ad702cffa110a5",
+      "category": "subsumed",
+      "conditions": [
+        "K5"
+      ],
+      "reason": "The older pair bound 2m-r-l is >= the strict bound m-r+A0-1, since A0<=m-l."
+    },
+    {
+      "source": "source-id-2232fc1b6522afff",
+      "title": "O3の全前像層を最後の接尾語にする",
+      "top_level": true,
+      "sha256": "41195824bf0d35dc974c497b988aa019110dcd00ea11a90f5eae6cb3150eed41",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "inputs/frozen/next19/MARGIN_EQUALITY_REVERSE.md",
+      "title": "短鎖位置の余裕があるときのE一点の等号",
+      "top_level": true,
+      "sha256": "3130100c3116fd8057b78cdfae7cfb4a29cffdac1c2b12e08c4b0475bb56d5b0",
+      "category": "condition",
+      "conditions": [
+        "L_REVERSE_TAIL",
+        "K4"
+      ],
+      "reason": "Keep the root/tail geometry and component counts. Later margin/equality clauses contain earlier numeric margins; eta=0 adjacency case can also use translation contacts.",
+      "historical_sha256": "d871390bad0473301c949775189b1a6ebca50fe1e2a0e8858a435cb6b6f9677f"
+    },
+    {
+      "source": "source-id-8bb7e995755447d2",
+      "title": "多穴のB0窓：完全被覆なら隣の窓へ進む",
+      "top_level": true,
+      "sha256": "09cf83a75a50d91f6ee7358addf49cafc84abe22517b14765843871b1312778d",
+      "category": "condition",
+      "conditions": [
+        "L_DEFICIT"
+      ],
+      "reason": "ORIGIN and MULTI satisfy DEFICIT with delta=0 and prefix cost<=r+1; its two L=l / L>l fee windows include them in the unbalanced domain."
+    },
+    {
+      "source": "source-id-aeaa58412bd19af4",
+      "title": "継続する問い：O3の剰余類からの脱出と、その後の消去費用",
+      "top_level": true,
+      "sha256": "e38a4798ad5c848462c7241614da1a86e7a79aa523d3b6a50e8daa0f828af6f5",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-6b334825b91a1411",
+      "title": "三以外の長さの道：浅い根の中継による除外",
+      "top_level": true,
+      "sha256": "7411a34bf99b6ec906f192d14efccb8fbed2eaedc0032de32d2014e49134bd46",
+      "category": "subsumed",
+      "conditions": [
+        "K2"
+      ],
+      "reason": "The whole-DFA 2m clauses assume r=l=L; BALANCED_GENERAL covers that entire synchronized branch."
+    },
+    {
+      "source": "source-id-606f2c4a89d93759",
+      "title": "初めの回転だけでは縮まない場合の正確な分類",
+      "top_level": true,
+      "sha256": "ab4e2524c805205623581de4ea102b9c4d007d6e87673265d3d18e9edaadcbb1",
+      "category": "classification",
+      "conditions": [
+        "L_Y_PERIODIC",
+        "K4"
+      ],
+      "reason": "Local classification and reductions; no new uncovered domain beyond the periodic-Y or simultaneous-root contact predicates."
+    },
+    {
+      "source": "source-id-42898aea8582b995",
+      "title": "主周期を避ける鎖接触がない配置は、均衡した場合に限る",
+      "top_level": true,
+      "sha256": "e0aa0d854427251c37daa85f6d09fc03bbebd1030bc413d8b760a67423a487b0",
+      "category": "helper",
+      "conditions": [
+        "K2",
+        "K4",
+        "K5"
+      ],
+      "reason": "Local root/contact classifications. The whole-DFA positive corollaries are balanced or explicit root/depth contacts."
+    },
+    {
+      "source": "source-id-b0c3b7101e530c15",
+      "title": "奇数の正規化長では、区間整数性は等差とgcd条件に限る",
+      "top_level": true,
+      "sha256": "f700d9462e76a37b463502367f937752330eb070f48d9b295c45a6f64892e072",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-7c64c3b6abd566c4",
+      "title": "鎖長差が一のとき、数値関門の次の一文字も閉じる",
+      "top_level": true,
+      "sha256": "6d73183a6c12ddbc963ae63e8029eddf74e25a3e902c68de99b76f0187d664b7",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "inputs/frozen/next19/ONE_VACANCY_COMPLETE.md",
+      "title": "一空き全体の候補：共通のEEEを安い二点接触へ送る",
+      "top_level": true,
+      "sha256": "e4269db656cf112d69b70c331971a1b7d16bbb00cbf53fc5446da0e2e9a97a9e",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits.",
+      "historical_sha256": "7cc0bd412bd9dd2e9d6ddc512a7647c83a091bf52da366588aaa42e49cf460da"
+    },
+    {
+      "source": "source-id-4811094be2da2db7",
+      "title": "二つの根が半周期離れるO3の2m上界",
+      "top_level": true,
+      "sha256": "16d3f6d7c693e0492e43e3aeb66676af2fd98cc2cb8d529b6982e1dfc07a47f0",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "K6",
+        "K8",
+        "K9",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28"
+      ],
+      "reason": "The scalar root conditions imply eta>=0. The numeric branch reductions cover them; R2-A residual contradicts the stronger eta/window bounds. Details to be recorded in INCLUSIONS.md."
+    },
+    {
+      "source": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md",
+      "title": "反対向き：最後の三点が短い根間隔の二倍以内にある場合",
+      "top_level": true,
+      "sha256": "034dd41008b4ecaa50292a93c454a706975289b7ede0f79ba1ee69f5770aadcf",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Opposite short arc branches reduce to root contacts, AP, C1 and C2. next20 C2_COMPLETE closes all C2; next20 C1_EXTENDED includes previous C1.",
+      "historical_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810"
+    },
+    {
+      "source": "inputs/frozen/next19/ORBIT_DENSITY_CONTACT.md",
+      "title": "コアの不変性を仮定しない剰余類の接触数",
+      "top_level": true,
+      "sha256": "9b91d46fa638bd6ec7bfa33c706f075d4a58afd33f6be96614f68e8816297621",
+      "category": "condition",
+      "conditions": [
+        "L_ORBIT"
+      ],
+      "reason": "Keep divisor, layer and residue-count premises with the actual E radius.",
+      "historical_sha256": "16f70c50dd65bd8e2e01e72b8418f42718ef15019b30928e776e6ba279f18fae"
+    },
+    {
+      "source": "source-id-9d58f293ae0b38de",
+      "title": "位数3の差を含む非等差三点は、真の区間の整数原像を持たない",
+      "top_level": true,
+      "sha256": "887c3412e5ee3fc6b1486329a124f5f875bb6fd2fd4299a6b37df7874d76529a",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-d4ae38f85eaa1900",
+      "title": "最大費用の点を含むEEE：Dの位置を固定しない窓",
+      "top_level": true,
+      "sha256": "c1e9f511083e766de8db9e86f2768bd6f4725db1496bd31738661eaf7cc8dd64",
+      "category": "condition",
+      "conditions": [
+        "L_DEFICIT"
+      ],
+      "reason": "ORIGIN and MULTI satisfy DEFICIT with delta=0 and prefix cost<=r+1; its two L=l / L>l fee windows include them in the unbalanced domain."
+    },
+    {
+      "source": "inputs/frozen/next19/OVERLAP_WINDOW.md",
+      "title": "EEEの窓を塞ぐ実際の和集合を数える",
+      "top_level": true,
+      "sha256": "40fbc32f19adef3fc3db69f203672d4c49a451a6d6b55bc1de6294ce357a4230",
+      "category": "condition",
+      "conditions": [
+        "L_OVERLAP"
+      ],
+      "reason": "Keep actual forbidden union, q, reach prefix and both inequalities.",
+      "historical_sha256": "1561e1b9bb9e6c2724bebce17f8f96273351291523e39a8a2248e18bbebb5152"
+    },
+    {
+      "source": "source-id-b095fe8a20864290",
+      "title": "均衡した主周期と二鎖の全点が、一つの等間隔集合に入る場合",
+      "top_level": true,
+      "sha256": "9e39cbb7141168a255af92a875e2d0a0ce33e6bc1643909d0ac2f9cd746725f4",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "K4"
+      ],
+      "reason": "Balanced core theorem is in K2; the unbalanced core-coset addendum produces a full-T contact (CORE_ORBIT_CONTACT)."
+    },
+    {
+      "source": "source-id-3cc3c553978b1ee7",
+      "title": "Pが周期三の剰余類である不均衡O3",
+      "top_level": true,
+      "sha256": "fa99032b332d39f3f33c0cc8a44946949532fe0819d2bac4dfd778fbf4373620",
+      "category": "condition",
+      "conditions": [
+        "K8"
+      ],
+      "reason": "Arbitrary unbalanced order-three P coset. Balanced and l<r parts are K2/K1."
+    },
+    {
+      "source": "inputs/frozen/next19/PERIODIC_PY.md",
+      "title": "PとYがともに周期三の剰余類である全配置",
+      "top_level": true,
+      "sha256": "cf13e2ce9ad852cf36e9261da50ff025403699624d578f97ad48d0a634bcf132",
+      "category": "condition",
+      "conditions": [
+        "L_Y_PERIODIC"
+      ],
+      "reason": "Y=H union {x} is an order-three coset; synchronization is used only as stated by the original proof.",
+      "historical_sha256": "7f26f6d4965db724731c04abb920aae147fcc35cf8de0307efa60d8c84e9bb70"
+    },
+    {
+      "source": "inputs/frozen/next19/PERIODIC_Y.md",
+      "title": "二穴とa(0)が周期三なら、三点前像の配置は任意でよい",
+      "top_level": true,
+      "sha256": "969c5ec6bb15725fdfe7a9b5d4341d6dfc9a138f02cc1ace2e1491ad326b5c3b",
+      "category": "condition",
+      "conditions": [
+        "L_Y_PERIODIC"
+      ],
+      "reason": "Y=H union {x} is an order-three coset; synchronization is used only as stated by the original proof.",
+      "historical_sha256": "848f98abdc924b348f05cbbbd5a8a552d790c9bc6c988abedb77ed3e29b8c138"
+    },
+    {
+      "source": "source-id-8ae72b881c395877",
+      "title": "next-19：O3の周期点が増えるとき",
+      "top_level": true,
+      "sha256": "25997b9a3c2337c79080aca4d6ad0819599043d568f3acb87b717ab14417a325",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-8309d4e59ce668ea",
+      "title": "補区間の先頭から長鎖の根へ、小さい回転で二点を運ぶ",
+      "top_level": true,
+      "sha256": "7226fb419d6fb5eaa5b3a7215e74788ec5eaf300a83aeff8ac52b1fb9adef6eb",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-12284555aabe5eab",
+      "title": "next-19 進行中",
+      "top_level": true,
+      "sha256": "45c8d3e6405cb8f0495125821fb2b3f3743a260f3b77264cdac7b96ca3e9bd06",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-4d92b55e43619f5d",
+      "title": "閉じ目一か所だけが長い等間隔コア",
+      "top_level": true,
+      "sha256": "87b1eb5a4c4dc55ef29e681304a131003dba68a38fcdc41a9ad6031b1bb34c17",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "inputs/frozen/next19/PY_COMPLETE.md",
+      "title": "P=Yの三点前像の枝：証明候補の全体",
+      "top_level": true,
+      "sha256": "b8350c819d31ffb1148a39012c5caeeb54ea3c537ee7e9c1fbf28d0118c11ac9",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "P=Y forces r=1 and l=L=1, disjoint from the O3 universe r>=2,l>=2.",
+      "historical_sha256": "265e518a05fe45f3c48aab1de0d6fdced29c2fc8bc6dd9e7e163ab4a9cd97e0a"
+    },
+    {
+      "source": "inputs/frozen/next19/PY_NONAP.md",
+      "title": "P=Yの非等差三点：二点中継の等号を除く補助証明候補",
+      "top_level": true,
+      "sha256": "44a93199eca85c9eeab762aa006de1bce6818d770cec32b100384565800e0884",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "P=Y forces r=1 and l=L=1, disjoint from the O3 universe r>=2,l>=2.",
+      "historical_sha256": "abbac9e4d86c85cb1f6817c74adb75a3b6acd06ec40ae3afd4f1b382e05c23fe"
+    },
+    {
+      "source": "inputs/frozen/next19/R2_SMALL_RADIUS.md",
+      "title": "小さい一点費用のr=2を、体積上界と有限の配置で閉じる",
+      "top_level": true,
+      "sha256": "1cc61394ac23c823444d5598978eb5421bf86dc4020d807cec01a725884f87ec",
+      "category": "condition",
+      "conditions": [
+        "L_SMALL_RADIUS",
+        "L_GEOMETRY"
+      ],
+      "reason": "r in {2,3}, A_E<=L; general geometry envelope G<=2m is retained separately.",
+      "historical_sha256": "e499ff3174a315c76c59cb89a83121d25a89dc3d83b9de6a06cff858af984fee"
+    },
+    {
+      "source": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+      "title": "r=3の小さい一点費用を、遅い接触の有限分類で処理する",
+      "top_level": true,
+      "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+      "category": "condition",
+      "conditions": [
+        "L_SMALL_RADIUS",
+        "L_GEOMETRY"
+      ],
+      "reason": "r in {2,3}, A_E<=L; general geometry envelope G<=2m is retained separately.",
+      "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851"
+    },
+    {
+      "source": "source-id-339546a814cb2307",
+      "title": "r=4の等差根阻害B：単点等号の有限例外を全数確認",
+      "top_level": true,
+      "sha256": "9257471d7f1a2fdbc9dd8694134090f58d1ae424beba1142d51ca9c53ddf794e",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT",
+        "S_ARC"
+      ],
+      "reason": "Normalized x=d, roots 0,2d, P_r={d,2d,3d}, 3d<m<5d: m>=4d has short-root orientation, m<4d lies in the opposite short arc."
+    },
+    {
+      "source": "inputs/frozen/next19/RANKED_PAIR_ENVELOPE.md",
+      "title": "E残点の単射性を使う費用と、一層だけの評価の限界",
+      "top_level": true,
+      "sha256": "c5ab99e62f74299d080d8839de56a7bda63330afb002f6266d18003ab74ae5bd",
+      "category": "condition",
+      "conditions": [
+        "L_RANKED",
+        "K4"
+      ],
+      "reason": "The ranked E-pair envelope is a generic sufficient cost predicate; its displayed method-limit family has a P_2 depth certificate.",
+      "historical_sha256": "43c41777f06c560637d2e5c0c769ae29b363c1067d5d452b322f31f6dc7121a7"
+    },
+    {
+      "source": "source-id-72a062f5a41e8b98",
+      "title": "残る一般O3を、初回の回転の配置から二つへ分ける",
+      "top_level": true,
+      "sha256": "12861a311e2254b894b73b6b3557065b78570bbffd2b9ea4a198e9fd798aaabd",
+      "category": "classification",
+      "conditions": [
+        "L_Y_PERIODIC",
+        "K4"
+      ],
+      "reason": "Local classification and reductions; no new uncovered domain beyond the periodic-Y or simultaneous-root contact predicates."
+    },
+    {
+      "source": "source-id-c444958ba9c80c06",
+      "title": "next-19：O3の未完報告",
+      "top_level": true,
+      "sha256": "5263abc5bdec2cd1abc4a6533a03e5d458d3dd52c9d5970e9d59274fe625eb9e",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next19/REVERSE_CHAIN_CONTACT.md",
+      "title": "巡回順に逆向きに進む二鎖と、逆回転の実費用",
+      "top_level": true,
+      "sha256": "ebad5f5750bb1d8429fb7c5108845440e06f588b790f3a479d987012408f64a4",
+      "category": "condition",
+      "conditions": [
+        "L_REVERSE"
+      ],
+      "reason": "Both chains cyclic-decreasing; l>r or at least two D intervals.",
+      "historical_sha256": "9968fd08f8d780a9591a684781ef6fa019b81a582f29b510f4e77041dcc0ffd0"
+    },
+    {
+      "source": "source-id-02cccf8d4b4f108d",
+      "title": "短鎖順を任意にし、長鎖の根と末尾だけで逆回転の費用を抑える",
+      "top_level": true,
+      "sha256": "7c7a7b5273277bed3ecba19dba37bbf9228eac5ac6f2de674a0d41268e335005",
+      "category": "condition",
+      "conditions": [
+        "L_REVERSE_TAIL",
+        "K4"
+      ],
+      "reason": "Keep the root/tail geometry and component counts. Later margin/equality clauses contain earlier numeric margins; eta=0 adjacency case can also use translation contacts."
+    },
+    {
+      "source": "source-id-00b0798f8ef0864c",
+      "title": "二点消去に穴の間隔を残す上界",
+      "top_level": true,
+      "sha256": "6c0ca692e480a9faf5fb35a2072b47ac747333dcc907af8978ea49b6c3ca53a0",
+      "category": "helper",
+      "conditions": [
+        "K5",
+        "L_RHO_UP"
+      ],
+      "reason": "Uniform bounds for subsets of size<=2. They alone do not assert the 2m whole-DFA bound."
+    },
+    {
+      "source": "source-id-f3a4941c86b1a3b6",
+      "title": "長い根間隔G以内の接触が全て塞がる三点の分類",
+      "top_level": true,
+      "sha256": "e409db66d6319565849cec002d61de8b4a5445bb89e076f7a62c570c1f4e11c9",
+      "category": "helper",
+      "conditions": [
+        "K2",
+        "K4",
+        "K5"
+      ],
+      "reason": "Local root/contact classifications. The whole-DFA positive corollaries are balanced or explicit root/depth contacts."
+    },
+    {
+      "source": "source-id-1267ec92e3090314",
+      "title": "Yが非周期三でも、最初を回転だけで縮める方法は失敗する",
+      "top_level": true,
+      "sha256": "374b91e6e0742e0f008de587d7260ad9a554d68963890a7465db93280fd8cb0f",
+      "category": "method_limit",
+      "conditions": [
+        "K2",
+        "K8"
+      ],
+      "reason": "Counterexamples to a restricted construction; the positive avoidance clauses lie in the balanced/order-three-P branch."
+    },
+    {
+      "source": "source-id-80f43c35d35617f0",
+      "title": "短鎖根が短い間隔だけ先にある型：早い根又は二根同時接触の二つの障害",
+      "top_level": true,
+      "sha256": "7e3b7346c5486e44328c52adb897c0b01ad170ff4a72905f2fd15bea7251312f",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs."
+    },
+    {
+      "source": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+      "title": "短鎖根が短い間隔だけ先にあるl=r<Lの全体",
+      "top_level": true,
+      "sha256": "0485823457cee0afd7fb0af48fbc29c8f0b7f2f2148098064255caeae41b6f3f",
+      "category": "subsumed",
+      "conditions": [
+        "S_SHORT"
+      ],
+      "reason": "F1/F2 occur in the short-root orientation l=r<L; SHORT_ROOT_COMPLETE joins their complete proofs.",
+      "historical_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688"
+    },
+    {
+      "source": "source-id-047ac3563c4a447a",
+      "title": "短鎖の余裕に応じた二点消去の上界",
+      "top_level": true,
+      "sha256": "6f5f380e0a5b6c76559c026d092a02547eda3b1b218d374d563507827add0cf5",
+      "category": "helper",
+      "conditions": [
+        "K5",
+        "L_RHO_UP"
+      ],
+      "reason": "Uniform bounds for subsets of size<=2. They alone do not assert the 2m whole-DFA bound."
+    },
+    {
+      "source": "inputs/frozen/next19/SINGLETON_EQUALITY_REVERSE.md",
+      "title": "E一点費用の等号を分類し、鎖長差をr−2へ下げる",
+      "top_level": true,
+      "sha256": "899ef696b18835e67262f29a7bb6aecde0b750cf026d0b95e316f45cdad202a0",
+      "category": "condition",
+      "conditions": [
+        "L_REVERSE_TAIL",
+        "K4"
+      ],
+      "reason": "Keep the root/tail geometry and component counts. Later margin/equality clauses contain earlier numeric margins; eta=0 adjacency case can also use translation contacts.",
+      "historical_sha256": "fc0ed4836749c2badee5029b31aaa92d66d84986f560451d75e001fb875db883"
+    },
+    {
+      "source": "source-id-491d515b5f3a3de3",
+      "title": "特異な区間整数性を二つの有限指数の比較へ移す",
+      "top_level": true,
+      "sha256": "0e14e45e417a9fea6179f113f23b86085093bf99aa3fae99da6b5be8b3dec421",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-938f3797914ae224",
+      "title": "特異な三項巡回畳込み：周期位相と整数性",
+      "top_level": true,
+      "sha256": "94f6a800b5df2675ec877ebb66c26390f3e611c09c7d736f1b0b85670117af0a",
+      "category": "helper",
+      "conditions": [
+        "K3",
+        "L_COUNT"
+      ],
+      "reason": "Integer convolution/rigidity results; their 2m applications are the density/count predicates, not an independent DFA domain."
+    },
+    {
+      "source": "source-id-e8a7252a19f469f5",
+      "title": "歴史資料の所在",
+      "top_level": true,
+      "sha256": "12f7713705c2e154a1523bf659f4a560839d58b958679ecd6bb94394597838a1",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-0b69dcf5c3007a8c",
+      "title": "平行移動で失敗する点を数え、前像の層を選ぶ",
+      "top_level": true,
+      "sha256": "082a1a2f48e359c965eb5890d95543c98ca0ac26f5bbac38be2339f4252b8e77",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-6dc3d7e9f3f87d6d",
+      "title": "O3で短い鎖の深さ以内に二点を消せる配置",
+      "top_level": true,
+      "sha256": "642954346c1c60bf9376491c13f10f8d80f7e1534749b0f41d4505cc33fe60a8",
+      "category": "subsumed",
+      "conditions": [
+        "K4"
+      ],
+      "reason": "Each positive proof produces a true layer P_j, a safe depth contact of >=2 T points and j+k+h+(3-t)(m-l)<=2m; all-3-T needs no singleton tail."
+    },
+    {
+      "source": "source-id-01d8cc60206ceafc",
+      "title": "鎖長差二の追加境界：一点費用の余裕と一つの空き",
+      "top_level": true,
+      "sha256": "35bc1baa28bc9087ea0440c1db0bab474cca7ce759f1737c53ba7408b1107b61",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "source-id-0d303b7be8aacc8b",
+      "title": "初回の合法な縮小回転が二つだけとなる配置",
+      "top_level": true,
+      "sha256": "3a44c94d2823b6cb3e79472c5d234d9e2b79ac29718491ca5cc0cb935b549244",
+      "category": "helper",
+      "conditions": [
+        "K2",
+        "K4",
+        "K5"
+      ],
+      "reason": "Local root/contact classifications. The whole-DFA positive corollaries are balanced or explicit root/depth contacts."
+    },
+    {
+      "source": "source-id-20c882bcdad66353",
+      "title": "整列したO3：剰余類からの脱出と消去の総費用",
+      "top_level": true,
+      "sha256": "bcd5e60df2e93e427a476125371ddab2715fa620db885db279a2b3c19f94c2b0",
+      "category": "method_limit",
+      "conditions": [
+        "K2",
+        "K8"
+      ],
+      "reason": "Counterexamples to a restricted construction; the positive avoidance clauses lie in the balanced/order-three-P branch."
+    },
+    {
+      "source": "inputs/frozen/next19/TWO_ROOT_REVERSE_CONTACT.md",
+      "title": "二つの根でE一点の費用を抑え、鎖長差を一つ下げる",
+      "top_level": true,
+      "sha256": "9588c36dfdec05317890149ec3a949f8fddbdebc62dc8b2717773fcbe3ff569c",
+      "category": "condition",
+      "conditions": [
+        "L_REVERSE_TAIL",
+        "K4"
+      ],
+      "reason": "Keep the root/tail geometry and component counts. Later margin/equality clauses contain earlier numeric margins; eta=0 adjacency case can also use translation contacts.",
+      "historical_sha256": "20083b084ac549840602d1394771a318a2c537fff4a9004380423bd6a960c17f"
+    },
+    {
+      "source": "source-id-4582c3f9f554c4f0",
+      "title": "不均衡O3の接触数から得る一様な十分条件",
+      "top_level": true,
+      "sha256": "0b60c0b4ef9d048224364e514104f65c024d792c31014e7bb4dc1987f56f8eb7",
+      "category": "subsumed",
+      "conditions": [
+        "K3"
+      ],
+      "reason": "The 2m conclusions are inside e<=3l+L-4r+1. Algebraic reductions alone are helpers, not extra whole-DFA claims."
+    },
+    {
+      "source": "source-id-28b70940dd0c2cfb",
+      "title": "L>rでは、任意の二点の消去上界を一文字小さくする",
+      "top_level": true,
+      "sha256": "5fec1c62d972a935ffa7b8c55dd6e75b8a59d490f9dc91cb11591a784bd8e4d0",
+      "category": "helper",
+      "conditions": [
+        "K5",
+        "L_RHO_UP"
+      ],
+      "reason": "Uniform bounds for subsets of size<=2. They alone do not assert the 2m whole-DFA bound."
+    },
+    {
+      "source": "source-id-c72ad73c72c3d5ad",
+      "title": "不均衡では、初回縮小をrと一点半径だけで抑えられない",
+      "top_level": true,
+      "sha256": "49788029eaad89418f7047bc42023c5a77a7fbbc7c3216778f22af5d346ca8c1",
+      "category": "method_limit",
+      "conditions": [
+        "L_INTERVAL",
+        "K4",
+        "L_WEIGHTED_EARLY"
+      ],
+      "reason": "Its general counter-family has a contiguous T with an E predecessor; the displayed shorter-word subfamilies also use existing contact criteria."
+    },
+    {
+      "source": "source-id-a2b5e8c62cd620cc",
+      "title": "一点費用の一余裕：Dの空きを処理し、Eの例外を特定する",
+      "top_level": true,
+      "sha256": "2b98ee1889a9824bcca4594e61d5854e29fbe7c15e28a0cbc94f9c4d97ac3dad",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits."
+    },
+    {
+      "source": "source-id-affb8ca5f16b5caf",
+      "title": "一空きの一回転例外：二回転と、三列が並ぶ族の長い回転",
+      "top_level": true,
+      "sha256": "2e24d0cbcafc8aa5076f26bb5b12b5e1e543dcceb2676d19f69376e3afd837d0",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits."
+    },
+    {
+      "source": "source-id-13a17436f841eac0",
+      "title": "一空きのTに対するE二点の中継を一文字縮める",
+      "top_level": true,
+      "sha256": "26e395d25e2602eff1f2d2d9efc9b71b0b5d5e7bf999dd7854ac3b89080be4ec",
+      "category": "subsumed",
+      "conditions": [
+        "K2",
+        "L_ONE_VACANCY"
+      ],
+      "reason": "The full one-vacancy theorem A_E=m-l-1 contains all earlier one-vacancy stages and method limits."
+    },
+    {
+      "source": "inputs/frozen/next19/WEIGHTED_EARLY.md",
+      "title": "実際のE上の一点費用を残す早い一点接触",
+      "top_level": true,
+      "sha256": "4ae0ae0f60fe31a037a298db1334c341a7ec464a8e39564c28632e012bcca391",
+      "category": "condition",
+      "conditions": [
+        "L_WEIGHTED_EARLY"
+      ],
+      "reason": "Preserve the explicit one-T contact, actual E radius and direct-density alternative.",
+      "historical_sha256": "2a47c1f378aa6b522edc167dfb5bc28ba24ddd0f97b6dc84dcaec6cc6cc457bc"
+    },
+    {
+      "source": "inputs/frozen/next19/WEIGHTED_PAIR.md",
+      "title": "O3の重み付き一点・二点消去：l<c−1を閉じる補助証明候補",
+      "top_level": true,
+      "sha256": "b2b08d971fdc907222d0a5cc3172bd8ba3b237862a73ccbe54c33062c73c52bb",
+      "category": "condition",
+      "conditions": [
+        "K1",
+        "L_RHO_UP"
+      ],
+      "reason": "Keep l<r, early first shrink rho<=r+l-1 and distance-to-singleton<=m+l-1; point/pair formulas themselves are helpers.",
+      "historical_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835"
+    },
+    {
+      "source": "source-id-a545d27d07a72a86",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "b1ece5a37bea2bc2d751800c1a7cad0abe44a831861561c8696216f522e118f0",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-5da0d0b103b5284d",
+      "title": "O1：二本の鎖の一方が長さ1である全配置の2m上界",
+      "top_level": false,
+      "sha256": "58ef422bfadea1f98fe6f8ed786d4bc7d4dd898594505f74ece04185621c8254",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next17/O1_GENERAL.md"
+      ],
+      "historical_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e"
+    },
+    {
+      "source": "source-id-82e726d6490c7192",
+      "title": "O2：二本の鎖がともに長さ2以上の場合",
+      "top_level": false,
+      "sha256": "5bfdcf39eec73ae5ff87b379c76788bc8127e91528c0db470e931053d624327e",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next18/PROOF.md"
+      ],
+      "historical_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39"
+    },
+    {
+      "source": "source-id-53d64cb504dd9329",
+      "title": "研究の補助ノート：末尾 D の二回転 EEE と一般の空き t・小半径領域の切り分け案",
+      "top_level": false,
+      "sha256": "07baa4b814ee660e8cb7fa281a53a8cbc08f6533715f3a9f6b3a6c873a5a97f0",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-dfa3fdbfa25136fd",
+      "title": "研究の補助：O3 の等号境界と高密度追加周期領域における語の組み立て方・数え方",
+      "top_level": false,
+      "sha256": "f42b9fd4f2a2cc9557da8afa2eb26c5afc7ff91575da7f2b01ff79a329e1d259",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-42e0c1c0c389521e",
+      "title": "研究の補助：同長一文字先の非等差三点における一例外畳込み方程式の解非存在への道筋",
+      "top_level": false,
+      "sha256": "aef663f899468ab473626730e3b88a85ce1bc4af0c90c6928b7f49b45d15c224",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-d33bb58f3540a959",
+      "title": "check-4：三点前像の分類と3n−5の点検",
+      "top_level": false,
+      "sha256": "084cf8206116a500eee05f7d21b6e319817b97e7aa7f92a98db725b280492a7c",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-fdcb010b3e31f60a",
+      "title": "rank n−2・三点前像の証明集約（next-9〜15、点検用）",
+      "top_level": false,
+      "sha256": "836a4661b03570b49a3de383968fe0873932b00cb6ef12bd7ed7384ed0489b15",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next16/PROOF.md"
+      ],
+      "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944"
+    },
+    {
+      "source": "inputs/frozen/next20/B_NUMERIC_COMPLETE.md",
+      "title": "数値条件内のR2-B全体：同じE周期を一周し、小さい点へ中継する",
+      "top_level": true,
+      "sha256": "d897fdffea8102ed5133b23ea32074cffdfc2ad3f684b86357bdcba35cca6166",
+      "category": "condition",
+      "conditions": [
+        "K23"
+      ],
+      "reason": "Numeric R2-B complete composition.",
+      "historical_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353"
+    },
+    {
+      "source": "inputs/frozen/next20/C1_EXTENDED.md",
+      "title": "C1の根接触を短く選び、R2のC巻戻りを覆う",
+      "top_level": true,
+      "sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC",
+        "K13"
+      ],
+      "reason": "The range 4d<m<5d is R2-C after root normalization; 5d<=m<6d is in the opposite short arc.",
+      "historical_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842"
+    },
+    {
+      "source": "inputs/frozen/next20/C2_COMPLETE.md",
+      "title": "一般C2全体：早い前像層から一度だけ根へ触れる",
+      "top_level": true,
+      "sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "All whole-DFA claims are inside the C2 branch now completely covered.",
+      "historical_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a"
+    },
+    {
+      "source": "source-id-9862fa40544fdaab",
+      "title": "深さr+sまで使う二点消去",
+      "top_level": true,
+      "sha256": "b827cd07db7afc89716576a2103c7e676c347c8e21d44e1913b26c0d2054cd3b",
+      "category": "helper",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "Conditional bound for size<=2 sets; its whole-DFA application is in C2."
+    },
+    {
+      "source": "inputs/frozen/next20/EE_PHASE.md",
+      "title": "E二点の周期と位相：異なる周期を除き、同じ周期の三点鎖へ",
+      "top_level": true,
+      "sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+      "category": "condition",
+      "conditions": [
+        "K21",
+        "K22"
+      ],
+      "reason": "Numeric R2-B phase alternatives; later whole-B theorem includes them.",
+      "historical_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede"
+    },
+    {
+      "source": "source-id-12b5fb8d0f54f77e",
+      "title": "E残点の長鎖点へ先に触れる、一般rの条件付き帰着",
+      "top_level": true,
+      "sha256": "2e01f64409b7708300f6ef0cdb34377d149a2b99069b87ad64c167a72fd7daf7",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "All whole-DFA claims are inside the C2 branch now completely covered."
+    },
+    {
+      "source": "source-id-694122d5673b19c5",
+      "title": "E残点の小さい主周期順位：i≤ε+2全体と、その次の境界",
+      "top_level": true,
+      "sha256": "6f846692768edf0ed5374b86c8aceca0e8cb889b4f536b87112e5cd8a40ba52a",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "All whole-DFA claims are inside the C2 branch now completely covered."
+    },
+    {
+      "source": "source-id-325e00450a0910af",
+      "title": "C2のE残点でv<3dとなる枝全体",
+      "top_level": true,
+      "sha256": "6fcf663edb6cb3b38e3da26457d252f43ca92cec0223e64026716d0175727aba",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "All whole-DFA claims are inside the C2 branch now completely covered."
+    },
+    {
+      "source": "inputs/frozen/next20/JOINT_B_CONTACT.md",
+      "title": "P_1の等差配置と接頭の節約で、数値条件内のR2-Bのd∈P_rを覆う",
+      "top_level": true,
+      "sha256": "a22d9698ef47a7041a0932bfa4e7b159370a9e646ec0122e42f5980486f00565",
+      "category": "condition",
+      "conditions": [
+        "K17"
+      ],
+      "reason": "Numeric R2-B with d in the true P_r.",
+      "historical_sha256": "33a06f1cf10dc257b91084930b90063ca6eb715e71b4a11f0ed2c2c8cc032a01"
+    },
+    {
+      "source": "inputs/frozen/next20/LATE_P1_CONTACT.md",
+      "title": "巻戻り三型の、最初の合法な根接触",
+      "top_level": true,
+      "sha256": "87a178fa886db995460fbcc22e4336a8f455064bd225fe4cc0ac01e7a3e039dc",
+      "category": "condition",
+      "conditions": [
+        "K11"
+      ],
+      "reason": "The six complete root differences and the two stated fee windows.",
+      "historical_sha256": "dfe661265c25ae1641321209089c0df61ef78a5220eec7ecc010ace4e075d50b"
+    },
+    {
+      "source": "inputs/frozen/next20/LOW_C2_COMPLEMENT.md",
+      "title": "低いC2形のD外・遅いDを覆い、d≥3Δの帯を閉じる",
+      "top_level": true,
+      "sha256": "2b02f7f64382d76247c74bff60ecde856caf4e04fb32ca6d9bf5f2b6fde831e6",
+      "category": "condition",
+      "conditions": [
+        "K16",
+        "K15"
+      ],
+      "reason": "Generic low-C2 independent of P1/eta; keep density and the complementary/band theorem.",
+      "historical_sha256": "1a973f914d71ca4f904f8784516279a3447a0371cd3d417e0f804effb7e3ca43"
+    },
+    {
+      "source": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+      "title": "R2-Bの低いC2形：早い層と、阻害点のランドマーク",
+      "top_level": true,
+      "sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+      "category": "condition",
+      "conditions": [
+        "K14",
+        "K15"
+      ],
+      "reason": "Generic low-C2 early-D landmark; rho=r is kept as well as the P1 saving.",
+      "historical_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b"
+    },
+    {
+      "source": "source-id-0ece67e5732a8f43",
+      "title": "next20から残す問い：数値条件内R2-AのE二点と、η<0",
+      "top_level": true,
+      "sha256": "5d52936224ef47cc70ee1e4349db96ffb1d33bc9b6dfc1fbdf3b0243178652d5",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-5dca2cd89e62d78b",
+      "title": "最初の前像層が非等差なら、根の接触で数値関門を緩める",
+      "top_level": true,
+      "sha256": "9723ec292db9c0800877fb8f7696b676d01c8a7cb90fbbac3593283388fd1a7a",
+      "category": "condition",
+      "conditions": [
+        "K6"
+      ],
+      "reason": "General root-free P1 contact under the eta numeric gate."
+    },
+    {
+      "source": "source-id-135ee05e995937c4",
+      "title": "最初の局所確認",
+      "top_level": true,
+      "sha256": "3758079ca2081896f43dba02a099ebd1635ecbd1ca6e0f73b1e7e8e099cf28a0",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-10582a58003b349e",
+      "title": "next20の経過",
+      "top_level": true,
+      "sha256": "9fae35ee4373e8e1815aa8127995b21a31b77a9d4325bd8e2b29ed884e521db9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next20/R2_A_COMPONENTS.md",
+      "title": "数値条件内R2-Aを、dと2dのE二点へ絞る",
+      "top_level": true,
+      "sha256": "db78fac29db2370ea51f4333b857a1e742d31b941c86e54900aebd13adf85cd1",
+      "category": "condition",
+      "conditions": [
+        "K26",
+        "K27",
+        "K28"
+      ],
+      "reason": "Numeric R2-A component and explicit E-cycle fee windows; not all E permutations.",
+      "historical_sha256": "26eca23a4bbdcddc98b65799011e204946e29bde10b88d72d92366e865c7a83b"
+    },
+    {
+      "source": "inputs/frozen/next20/R3_B_NUMERIC.md",
+      "title": "数値条件内R3-B：不等長の二鎖でも仮想三点から消す",
+      "top_level": true,
+      "sha256": "2328d051edc2d7083c8eeb16ac387665350e635f01b856bdfd6ecbcc831818b0",
+      "category": "condition",
+      "conditions": [
+        "K24"
+      ],
+      "reason": "Numeric R3-B unequal-chain contacts and periods.",
+      "historical_sha256": "d9e1fac7c2caaebbb56097af6ac07ffac165005c38f82049a039f897682127dc"
+    },
+    {
+      "source": "inputs/frozen/next20/R3_C_NUMERIC.md",
+      "title": "数値条件内R3-C：最後の層の2d点で、早い層とEの阻害を除く",
+      "top_level": true,
+      "sha256": "120aee77523c1c007d46fc90c3222d6616b52eedaa58827ad8f5c24a6256e04f",
+      "category": "condition",
+      "conditions": [
+        "K25"
+      ],
+      "reason": "Numeric R3-C with the true last-layer 2d point.",
+      "historical_sha256": "2ac9dbc1a6cd7eb211bf26a192b554a7d506d0e16bec4de2f1032f45159e207d"
+    },
+    {
+      "source": "source-id-d471cb9060667b69",
+      "title": "next20：一般C2の候補と、O3に残す二つの入口",
+      "top_level": true,
+      "sha256": "de53569a250b9ecaf625c354db09cd9350261a8a896d1bb232c6931a2983ae6c",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "title": "next20の残りの集合：互いに素な入口と、未整理の差集合",
+      "top_level": true,
+      "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files.",
+      "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+    },
+    {
+      "source": "inputs/frozen/next20/ROOT_OBSTRUCTIONS.md",
+      "title": "最初の三点の根接触が塞がる配置の完全な局所分類",
+      "top_level": true,
+      "sha256": "dc9be2195984abb5861cf8276b03adbb910ec299434638fa4db5607e9272d277",
+      "category": "classification",
+      "conditions": [
+        "K6",
+        "K8",
+        "K9"
+      ],
+      "reason": "Local root-obstruction table; its DFA application needs the stated numeric fee gate.",
+      "historical_sha256": "7bb77310bc225c50f529173927d74458c2d3dc638d884aaa813297eefdb88a84"
+    },
+    {
+      "source": "inputs/frozen/next20/ROOT_OBSTRUCTION_REDUCTION.md",
+      "title": "三つの局所障害から、既存の根接触で除ける部分",
+      "top_level": true,
+      "sha256": "8a1b4edfd3f8462001ef60ed5fe6923413ecc6e8d487e83d79155f442afce5d3",
+      "category": "condition",
+      "conditions": [
+        "K9",
+        "K10",
+        "K12",
+        "K13"
+      ],
+      "reason": "Documented structural A/B/C reductions and fee windows.",
+      "historical_sha256": "0130ca6300efba9d679ad1d4ecd5b873a07ea1c98be4e335c46820ddce23c5e1"
+    },
+    {
+      "source": "source-id-5a4cff31425b3888",
+      "title": "C2で長鎖点を短鎖根へ送る：三つの成分ごとの消去",
+      "top_level": true,
+      "sha256": "454b786ff6e4fdcdf22d523f44353729423690c1285bab7f2f38ccbc05e0a6ad",
+      "category": "subsumed",
+      "conditions": [
+        "S_ARC"
+      ],
+      "reason": "All whole-DFA claims are inside the C2 branch now completely covered."
+    },
+    {
+      "source": "inputs/frozen/next20/VIRTUAL_B_COMPONENTS.md",
+      "title": "真のP_rを仮定せず、R2-Bの成分で帰着する",
+      "top_level": true,
+      "sha256": "5116df4133137e56ca44999e78bda254124c47903ae54203e592386bc7c81a18",
+      "category": "condition",
+      "conditions": [
+        "K18",
+        "K19",
+        "K20"
+      ],
+      "reason": "Numeric R2-B true layer/virtual triple, components and period gate.",
+      "historical_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c"
+    },
+    {
+      "source": "source-id-dbd0e81f9c1f02fe",
+      "title": "next-20（計算チーム）進行中：O3 の残りを一般の r の議論で",
+      "top_level": false,
+      "sha256": "8369154671edfe6b798cdfe7ce152c98ac33da4d533d4c4282af4bafad9e8f39",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": []
+    },
+    {
+      "source": "source-id-37f83f8db6cdb0b2",
+      "title": "二鎖全体の接触数から、任意のC二点の消去費用を抑える",
+      "top_level": false,
+      "sha256": "f6d35858e7a00053698dfedb8646f7109a3ec2f7696329de2f89b6fe2c327bea",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-56d04610faec7b81"
+      ]
+    },
+    {
+      "source": "source-id-80ebb5d7ff739e2e",
+      "title": "長鎖の点数も使って、根への遅い回転を払う",
+      "top_level": false,
+      "sha256": "5b4f8579f26c296956768b5825a1aff33240284b87dca2a4b5db0652f4376ffa",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-817b8a220582d8b9"
+      ]
+    },
+    {
+      "source": "source-id-4d01735c8de79d1a",
+      "title": "任意の均衡したO3の2m以内の候補",
+      "top_level": false,
+      "sha256": "678792b08f0f1626e07635942812bfebff2da45810a59d35fb26251a09b02302",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/BALANCED_GENERAL.md"
+      ],
+      "historical_sha256": "f19e73b4ab82d70564017e47e117bc59af3f6d4e05baa951be385cdc3e59a813"
+    },
+    {
+      "source": "source-id-1e2a8b964cb13f74",
+      "title": "反対向きの等差型C1：密度、一括消去、一点中継で全体を覆う",
+      "top_level": false,
+      "sha256": "29568e2e9d3d3b1e9d2bf7cdd9ad1cbaae3a446f9a0dd2fab06e9192111155ac",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-5db853ec250af7f3"
+      ]
+    },
+    {
+      "source": "source-id-878081ea8b7a13bc",
+      "title": "C2の十分範囲と、周期中継が実際に2mを超える境界",
+      "top_level": false,
+      "sha256": "fc7399f526fda35136a3847e58fca31dd1e70c15a793592679e603d364103a6d",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/C2_BOUNDARY.md"
+      ],
+      "historical_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd"
+    },
+    {
+      "source": "source-id-f70ec832411d50ab",
+      "title": "接触数へ最後の一点費用を残す：C2の3L>mと等号境界の一部",
+      "top_level": false,
+      "sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-67c4cb925e1ad82f"
+      ]
+    },
+    {
+      "source": "source-id-50507051659eb756",
+      "title": "C2のD残点：禁止される周期順位と、既知の二点への戻り",
+      "top_level": false,
+      "sha256": "89f92e1eb3fe4b308751bd59549356dbc8fb0fd7ac2c6d1cf9477266c3cb8961",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-384f9e0335d3aa6a"
+      ]
+    },
+    {
+      "source": "source-id-4fafd08f1cf457f5",
+      "title": "C2のE残点：長鎖点の深さを使い、E周期から既知の像へ戻る",
+      "top_level": false,
+      "sha256": "c3dd90570bbd370a9088c5b121c85e93f97ab61b05f74c4bd42100885e3f4616",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-e5b651e61eda8f60"
+      ]
+    },
+    {
+      "source": "source-id-6b6bb7708c8add0e",
+      "title": "C2のL=r+1全体：一般の根中継と、一つのm=16の幾何certificate",
+      "top_level": false,
+      "sha256": "a714e2a50a884b0366b2e37c45544280e5cf75c44767b8055bc74d8afb766a7b",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/C2_MINIMAL_LONG.md"
+      ],
+      "historical_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40"
+    },
+    {
+      "source": "source-id-f95ce12219d5f571",
+      "title": "C2の長鎖根まで戻る中継：別の根の順序と、E周期からの一点消去",
+      "top_level": false,
+      "sha256": "9746c3a2addc866e0a668ba9c6a6e02ebbb77478a16d4b6508b60fa25414371b",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-3b1b6e5b4179f2f4"
+      ]
+    },
+    {
+      "source": "source-id-74201c23feb2097b",
+      "title": "C2のr=2全体：m=11だけの有限の例外を二点接触で覆う",
+      "top_level": false,
+      "sha256": "1166a40229d860a9bbfe6b956b7e228c54daf41770f86976f20f3b355e78a5bd",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/C2_R2_COMPLETE.md"
+      ],
+      "historical_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838"
+    },
+    {
+      "source": "source-id-49c042f65283529d",
+      "title": "C2のr=3全体：二つの有限セルのE非依存接触certificate",
+      "top_level": false,
+      "sha256": "68329310b4c885e50beeb312d3e7e5d84417bd2890bc3cee23fcecfd4360b824",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/C2_R3_COMPLETE.md"
+      ],
+      "historical_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2"
+    },
+    {
+      "source": "source-id-7ac969ea3596f805",
+      "title": "根間隔の差が短鎖の余裕の二倍以内なら2m",
+      "top_level": false,
+      "sha256": "d0612bb2abe3bd47c192e848417e4be50657dc92bd341fcb2fd346f114e563c7",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-46a00e7093e3c786"
+      ]
+    },
+    {
+      "source": "source-id-a49fd3862b9806e3",
+      "title": "3が巡回長を割らない場合の三項単数と区間整数性",
+      "top_level": false,
+      "sha256": "5944508b23760e0b10f3b07f425525afc87a2b5516ee59d694d9db5e46418e04",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/CYCLOTOMIC_RIGIDITY.md"
+      ],
+      "historical_sha256": "e0d0dd782238ff46ca83f132d5e91663530a22113af3ac83df74f1cc3e57e9a8"
+    },
+    {
+      "source": "source-id-594a623926de3e27",
+      "title": "使う深さに応じて主周期の禁止点を減らす",
+      "top_level": false,
+      "sha256": "978be84e1b305b36cde2197259884efcb8e05d59d04012c33cc057df0f402f0c",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/DEPTH_CONTACT.md"
+      ],
+      "historical_sha256": "e4397adbd51e0b7a8088075cb9e8a3852111b8bfac8b939f610c2b0588eed89d"
+    },
+    {
+      "source": "source-id-56c813ce0633aef1",
+      "title": "任意の異なる鎖長で、数値関門の次の一文字を処理する",
+      "top_level": false,
+      "sha256": "c2f8a74de15eaa6052cbf6761b131662880d554bae2a36d406710b81f283c366",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/GENERAL_EXTRA.md"
+      ],
+      "historical_sha256": "c6d2345f25cdfbbb14fb2cde6d207cd605fb0d668d7d3be0ff4162b260dd22c0"
+    },
+    {
+      "source": "source-id-d0bb03872ec8b857",
+      "title": "反対向き：最後の三点が短い根間隔の二倍以内にある場合",
+      "top_level": false,
+      "sha256": "d63d0e09f18c1ba613cee2f62d5e84f28304dd5d8a5c40bee20ac3a875ad6e53",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md"
+      ],
+      "historical_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810"
+    },
+    {
+      "source": "source-id-53903c7f7fe17895",
+      "title": "Pが周期三の剰余類である不均衡O3",
+      "top_level": false,
+      "sha256": "fa99032b332d39f3f33c0cc8a44946949532fe0819d2bac4dfd778fbf4373620",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-3cc3c553978b1ee7"
+      ]
+    },
+    {
+      "source": "source-id-afb5f8c3b2bff18d",
+      "title": "next-19：O3の未完報告",
+      "top_level": false,
+      "sha256": "5263abc5bdec2cd1abc4a6533a03e5d458d3dd52c9d5970e9d59274fe625eb9e",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-c444958ba9c80c06"
+      ]
+    },
+    {
+      "source": "source-id-d0ee71e3499b1899",
+      "title": "長い根間隔G以内の接触が全て塞がる三点の分類",
+      "top_level": false,
+      "sha256": "e409db66d6319565849cec002d61de8b4a5445bb89e076f7a62c570c1f4e11c9",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-f3a4941c86b1a3b6"
+      ]
+    },
+    {
+      "source": "source-id-6fe8c73f3d881cb4",
+      "title": "短鎖根が短い間隔だけ先にあるl=r<Lの全体",
+      "top_level": false,
+      "sha256": "6217e0d13195ee1d13063eeca7e9728a569bd9f865ac87641d9f9a34997a34c3",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md"
+      ],
+      "historical_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688"
+    },
+    {
+      "source": "source-id-bf7af96c9ae3664a",
+      "title": "L>rでは、任意の二点の消去上界を一文字小さくする",
+      "top_level": false,
+      "sha256": "5fec1c62d972a935ffa7b8c55dd6e75b8a59d490f9dc91cb11591a784bd8e4d0",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "source-id-28b70940dd0c2cfb"
+      ]
+    },
+    {
+      "source": "source-id-5893b8fa78787fb3",
+      "title": "O3の重み付き一点・二点消去：l<c−1を閉じる補助証明候補",
+      "top_level": false,
+      "sha256": "6f4e42a223873ce5ef3fc37947b1817073f5e929acc683c3885e49f9cf7c6a66",
+      "category": "snapshot_or_validation",
+      "conditions": [],
+      "reason": "Prior input or validation snapshot, not an additional new theorem.",
+      "canonical_duplicates": [
+        "inputs/frozen/next19/WEIGHTED_PAIR.md"
+      ],
+      "historical_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835"
+    },
+    {
+      "source": "inputs/frozen/next9/FAMILY.md",
+      "title": "中立な移動を局所最短に扱っても、段別の貪欲法は2mを超える",
+      "top_level": true,
+      "sha256": "ca820e4edfcc0d658726fe230529502bcfb8ac38abcfeca76859d0559b2dff74",
+      "category": "outside_O3",
+      "conditions": [],
+      "reason": "The positive family has P=Y, r=1,l=L=1, outside O3.",
+      "historical_sha256": "aa1a31f529d720998ee6581031e08c1e8a4f62922181e3184d6be2634280e6cd"
+    },
+    {
+      "source": "source-id-8d45ef6381464c66",
+      "title": "next-9 計画",
+      "top_level": true,
+      "sha256": "aab74b14370e4531f6da42d13405ed142cf05bdda86bfec91181a584a380d43b",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "inputs/frozen/next9/REDUCTION.md",
+      "title": "同じ大きさの段を含む費用は、最短回避長そのものになる",
+      "top_level": true,
+      "sha256": "9dcb43074f2f4cf4b4e7fede8460463610e03aad3c759009b47f7b77f4df299a",
+      "category": "helper",
+      "conditions": [
+        "L_RHO_UP"
+      ],
+      "reason": "Inverse-preimage reduction/older 3n-5 proof; canonical forms are integrated in next16.",
+      "historical_sha256": "b905ddad06866b3d5127aae14df7945ad65ac0cd61cbc56681af22e5fcb2322a"
+    },
+    {
+      "source": "source-id-262d8844afc8e86c",
+      "title": "next-9：全体の最短費用への正確な縮約と、段別貪欲法の無限族での限界",
+      "top_level": true,
+      "sha256": "8afeab5e1ab19f31b51ba11a94f68c360c924f6b1492d37cdaa8cceb9ddebf2f",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c11f039e6223d71d",
+      "title": "入力と方法の来歴",
+      "top_level": true,
+      "sha256": "415f77edad2c361509d2793992d120552c3e76b4d8c3b8ef6b1877984c65c3e0",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-0de8cd490924a0be",
+      "title": "研究の補助：rank n−2 の二次上界を線形へ下げる別の攻め方（2026-11-02）",
+      "top_level": true,
+      "sha256": "cea3c776e273f0b8cfeb0f69b9e4d6899418e46f5cc99c4846aa9b79b88dbeef",
+      "category": "unverified_lead",
+      "conditions": [],
+      "reason": "AI-generated suggestions are leads, not adopted sufficient conditions; accepted claims have canonical proof files."
+    },
+    {
+      "source": "source-id-03add230b5080203",
+      "title": "Historical scope note",
+      "top_level": true,
+      "sha256": "5a1e4a2d476ca04fede5b02e3cdec90f707851b27e0b863f25248674d3edb15d",
+      "category": "record",
+      "conditions": [],
+      "reason": "Operational/review/milestone record; scientific clauses route to canonical proof files."
+    },
+    {
+      "source": "source-id-c1e72d6ea7c26398",
+      "title": "三点の前像の枝の回避可能性の分類と、3n−5 の線形上界",
+      "top_level": true,
+      "sha256": "165449b51b31b58b858f313019c71263a96935f1cdb3625094e96415cf5f42ae",
+      "category": "helper",
+      "conditions": [
+        "L_RHO_UP"
+      ],
+      "reason": "Inverse-preimage reduction/older 3n-5 proof; canonical forms are integrated in next16."
+    }
+  ]
+}

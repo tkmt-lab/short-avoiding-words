@@ -1,0 +1,575 @@
+{
+  "verdict": "PASS",
+  "coverage": "m<=13, all actual O3 maps outside whole-parameter K1/K2/K3 up to cyclic rotation; R_new subset",
+  "units": 60,
+  "maps": 1520830080,
+  "control_maps": 40320,
+  "parameters": [
+    {
+      "m": 10,
+      "r": 2,
+      "l": 2,
+      "L": 3,
+      "e": 3,
+      "maps": 362880,
+      "maximum": 14,
+      "bound": 20,
+      "histogram": {
+        "4": 12960,
+        "5": 33456,
+        "6": 88694,
+        "7": 117214,
+        "8": 83439,
+        "9": 22350,
+        "10": 3936,
+        "11": 732,
+        "12": 93,
+        "13": 5,
+        "14": 1
+      },
+      "maximum_a": [
+        5,
+        0,
+        3,
+        4,
+        0,
+        6,
+        0,
+        8,
+        9,
+        7,
+        1
+      ],
+      "maximum_word": "abbbbbbbabbbba",
+      "fingerprint_sum": "9368211522682768832",
+      "fingerprint_xor": "2395837373449927984"
+    },
+    {
+      "m": 11,
+      "r": 2,
+      "l": 2,
+      "L": 3,
+      "e": 4,
+      "maps": 3628800,
+      "maximum": 14,
+      "bound": 22,
+      "histogram": {
+        "4": 90720,
+        "5": 235776,
+        "6": 702800,
+        "7": 1142062,
+        "8": 1049932,
+        "9": 330919,
+        "10": 64039,
+        "11": 10475,
+        "12": 1818,
+        "13": 250,
+        "14": 9
+      },
+      "maximum_a": [
+        8,
+        0,
+        2,
+        4,
+        0,
+        3,
+        7,
+        6,
+        9,
+        0,
+        10,
+        1
+      ],
+      "maximum_word": "abaabbbbbbbbba",
+      "fingerprint_sum": "7737947807471068736",
+      "fingerprint_xor": "17164868804867249696"
+    },
+    {
+      "m": 12,
+      "r": 2,
+      "l": 2,
+      "L": 3,
+      "e": 5,
+      "maps": 39916800,
+      "maximum": 16,
+      "bound": 24,
+      "histogram": {
+        "4": 725760,
+        "5": 1894560,
+        "6": 6138096,
+        "7": 11558168,
+        "8": 13147274,
+        "9": 5201602,
+        "10": 1072245,
+        "11": 149076,
+        "12": 25245,
+        "13": 4266,
+        "14": 475,
+        "15": 31,
+        "16": 2
+      },
+      "maximum_a": [
+        6,
+        0,
+        3,
+        4,
+        0,
+        5,
+        7,
+        0,
+        9,
+        10,
+        8,
+        11,
+        1
+      ],
+      "maximum_word": "abbbbbbbbaabbbba",
+      "fingerprint_sum": "4808111146283447008",
+      "fingerprint_xor": "16107279760670511680"
+    },
+    {
+      "m": 12,
+      "r": 2,
+      "l": 2,
+      "L": 4,
+      "e": 4,
+      "maps": 39916800,
+      "maximum": 17,
+      "bound": 24,
+      "histogram": {
+        "4": 725760,
+        "5": 2638848,
+        "6": 7359074,
+        "7": 12253659,
+        "8": 11788649,
+        "9": 4243249,
+        "10": 779360,
+        "11": 111069,
+        "12": 14353,
+        "13": 2370,
+        "14": 257,
+        "15": 128,
+        "16": 12,
+        "17": 12
+      },
+      "maximum_a": [
+        6,
+        0,
+        3,
+        4,
+        5,
+        0,
+        7,
+        0,
+        9,
+        10,
+        11,
+        8,
+        1
+      ],
+      "maximum_word": "abbbbbbbbbabbbbba",
+      "fingerprint_sum": "16603715915071510144",
+      "fingerprint_xor": "4004227278818778816"
+    },
+    {
+      "m": 13,
+      "r": 2,
+      "l": 2,
+      "L": 3,
+      "e": 6,
+      "maps": 479001600,
+      "maximum": 17,
+      "bound": 26,
+      "histogram": {
+        "4": 6531840,
+        "5": 17104320,
+        "6": 58882720,
+        "7": 122985634,
+        "8": 168821328,
+        "9": 83104714,
+        "10": 18546549,
+        "11": 2586241,
+        "12": 364507,
+        "13": 62413,
+        "14": 10084,
+        "15": 1182,
+        "16": 66,
+        "17": 2
+      },
+      "maximum_a": [
+        8,
+        0,
+        3,
+        4,
+        0,
+        6,
+        12,
+        5,
+        9,
+        0,
+        11,
+        7,
+        10,
+        1
+      ],
+      "maximum_word": "aabbbabbbbabbbbba",
+      "fingerprint_sum": "5730636402465448128",
+      "fingerprint_xor": "2439877430304360064"
+    },
+    {
+      "m": 13,
+      "r": 2,
+      "l": 2,
+      "L": 4,
+      "e": 5,
+      "maps": 479001600,
+      "maximum": 18,
+      "bound": 26,
+      "histogram": {
+        "4": 6531840,
+        "5": 23806080,
+        "6": 70782310,
+        "7": 132848782,
+        "8": 157582315,
+        "9": 71278752,
+        "10": 14020926,
+        "11": 1874718,
+        "12": 234708,
+        "13": 36056,
+        "14": 4531,
+        "15": 431,
+        "16": 129,
+        "17": 17,
+        "18": 5
+      },
+      "maximum_a": [
+        11,
+        0,
+        3,
+        0,
+        4,
+        5,
+        6,
+        8,
+        7,
+        10,
+        2,
+        12,
+        0,
+        1
+      ],
+      "maximum_word": "aababbbbabbbbbbbba",
+      "fingerprint_sum": "7050834632180519424",
+      "fingerprint_xor": "10262892696606075232"
+    },
+    {
+      "m": 13,
+      "r": 3,
+      "l": 3,
+      "L": 4,
+      "e": 3,
+      "maps": 479001600,
+      "maximum": 17,
+      "bound": 26,
+      "histogram": {
+        "4": 8709120,
+        "5": 42163200,
+        "6": 105582600,
+        "7": 157664531,
+        "8": 126964453,
+        "9": 33812899,
+        "10": 3748447,
+        "11": 320516,
+        "12": 31297,
+        "13": 4051,
+        "14": 450,
+        "15": 29,
+        "16": 6,
+        "17": 1
+      },
+      "maximum_a": [
+        10,
+        2,
+        0,
+        0,
+        5,
+        6,
+        4,
+        8,
+        9,
+        3,
+        11,
+        12,
+        0,
+        1
+      ],
+      "maximum_word": "abbabbabbbbbbbbba",
+      "fingerprint_sum": "17801963607225775072",
+      "fingerprint_xor": "16079224127138829344"
+    }
+  ],
+  "global_histogram": {
+    "4": 23328000,
+    "5": 87876240,
+    "6": 249536294,
+    "7": 438570050,
+    "8": 479437390,
+    "9": 197994485,
+    "10": 38235502,
+    "11": 5052827,
+    "12": 672021,
+    "13": 109411,
+    "14": 15807,
+    "15": 1801,
+    "16": 215,
+    "17": 32,
+    "18": 5
+  },
+  "over_2m": 0,
+  "maximum": 18,
+  "unit_result_pins": {
+    "exhaust-m10-r2-l2-L3-first0": {
+      "bytes": 880,
+      "sha256": "ddd6c46d1915cb785ad84e1c5ea9fc03d9a4c148aceaac68ff8dd541ead3a73c"
+    },
+    "exhaust-m11-r2-l2-L3-first0": {
+      "bytes": 905,
+      "sha256": "89cf9a0ba43ed18acc21e291f7d97aae89217763606c035bf8243d424d328cf1"
+    },
+    "exhaust-m12-r2-l2-L3-first1": {
+      "bytes": 946,
+      "sha256": "0af2d7a61723768271254f9a9c75ebe525d6815927528343b3b01bedd2e86964"
+    },
+    "exhaust-m12-r2-l2-L3-first2": {
+      "bytes": 913,
+      "sha256": "d151916184fb2e6225e4073b711da20dababaaae1b670f7a6e3013f5e3643c7b"
+    },
+    "exhaust-m12-r2-l2-L3-first3": {
+      "bytes": 913,
+      "sha256": "4b42585e7fcd870394d2fd9b9650e015604881d9c0c85735948c66af1a90fe93"
+    },
+    "exhaust-m12-r2-l2-L3-first4": {
+      "bytes": 912,
+      "sha256": "9d6833ca31b455331261885637d0ac9dee228e47b90e6712ab73bc5d19d83ee2"
+    },
+    "exhaust-m12-r2-l2-L3-first5": {
+      "bytes": 911,
+      "sha256": "b8b446b63ea9192027a61a1e3308105ec6685abcf3e8edc967a6a49ae5ebb93d"
+    },
+    "exhaust-m12-r2-l2-L3-first6": {
+      "bytes": 910,
+      "sha256": "ea2a416d88e2f533f86973a2c3c3b3cccb3e4cc345c3fdec2b3b6e8fe962971f"
+    },
+    "exhaust-m12-r2-l2-L3-first7": {
+      "bytes": 911,
+      "sha256": "71372fc2fc546ad4e32a175289bd59d323ea51e81b0d71941145bee4319fd2d9"
+    },
+    "exhaust-m12-r2-l2-L3-first8": {
+      "bytes": 910,
+      "sha256": "7d8bd223a6b3dce97430fcde1901166aa211aa8ab92a0922f3a3c500ae235fdc"
+    },
+    "exhaust-m12-r2-l2-L3-first9": {
+      "bytes": 914,
+      "sha256": "0a1bd6eb13232cae3487605ebe309aefee6cf08f01ab0f857480044791ae3eb6"
+    },
+    "exhaust-m12-r2-l2-L3-first10": {
+      "bytes": 916,
+      "sha256": "38799f5d35eabd4ae878200610b2b8ffc7480333ae4255e589fdda1f0d6bfa8b"
+    },
+    "exhaust-m12-r2-l2-L3-first11": {
+      "bytes": 932,
+      "sha256": "fc65935c10ce9a28cb1d933d1c15d3c6dd546c8c2b0b512ba323203ed483164e"
+    },
+    "exhaust-m12-r2-l2-L4-first1": {
+      "bytes": 959,
+      "sha256": "ea97cf366b84bfafafce848e87bf95e5ed531161997c2b7afc14009b948f52d2"
+    },
+    "exhaust-m12-r2-l2-L4-first2": {
+      "bytes": 908,
+      "sha256": "3be850236886ac45be975c81f36bf5091c43323b01070c42d83c4bfe3c1d838a"
+    },
+    "exhaust-m12-r2-l2-L4-first3": {
+      "bytes": 927,
+      "sha256": "f17ded4062f72d8b36737e1083c0cd670d0ab2728c0792a1a87dff874dc99eeb"
+    },
+    "exhaust-m12-r2-l2-L4-first4": {
+      "bytes": 910,
+      "sha256": "592e312e93ed853cdcd36afb7721db85542ecceb22aae41e650cd3f2619e728a"
+    },
+    "exhaust-m12-r2-l2-L4-first5": {
+      "bytes": 925,
+      "sha256": "7e9bfd5aab2a02fe4fd8f2f36658a75519de1e345b85912d94d7459e689a27cc"
+    },
+    "exhaust-m12-r2-l2-L4-first6": {
+      "bytes": 908,
+      "sha256": "e954068cfc8c6b72232da745731e15b3ca06d8b6e94866f2f3750845e8faff9c"
+    },
+    "exhaust-m12-r2-l2-L4-first7": {
+      "bytes": 924,
+      "sha256": "754c34c41a52da28402017a1e080f6132aa7c365b3d8b51c407179efdb3968d3"
+    },
+    "exhaust-m12-r2-l2-L4-first8": {
+      "bytes": 895,
+      "sha256": "4fc1981fe8e2ef1010cfadf5126b9a7a0e978379648880f6e661d1deb08f6064"
+    },
+    "exhaust-m12-r2-l2-L4-first9": {
+      "bytes": 928,
+      "sha256": "f84c3d373b744df59855b2dc9d7a5eac962ec3df440175c888c372ddde8b3704"
+    },
+    "exhaust-m12-r2-l2-L4-first10": {
+      "bytes": 916,
+      "sha256": "5fc5d13fb76282c916863c7289cf196126a07b7003f175f9437c619592aa8035"
+    },
+    "exhaust-m12-r2-l2-L4-first11": {
+      "bytes": 944,
+      "sha256": "1c152284c5cf407a566ab5242ff80365371628463d4d9ea99701e9d65805a5d7"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first1": {
+      "bytes": 977,
+      "sha256": "8d956c2649b17e42805e73254d9e0b243671a1ee7f0f9f6f4adc91f3d53389e2"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first2": {
+      "bytes": 931,
+      "sha256": "a798f142ecf63ce6d2b85d900e819f582fed589caceb1e1692d32d3e6cae729c"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first3": {
+      "bytes": 930,
+      "sha256": "fdb7ba5f97c3dbd4c7c78d50dddf36769e51787d5b8b58d05ed13496db7d148c"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first4": {
+      "bytes": 930,
+      "sha256": "a132aef36fc1acb89bff9bbc936eb4045153a79bda7c1438e5459d5fc5d7e020"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first5": {
+      "bytes": 930,
+      "sha256": "d43429e4845c6a21aa7920b6b42953d7085bc54f55bb91d1a0c0a231fd95ff8e"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first6": {
+      "bytes": 928,
+      "sha256": "b7671c40250772b38fa1437fb9785a0b51af020e80e43d3b8c0a0f56a08c1c58"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first7": {
+      "bytes": 928,
+      "sha256": "fa7a743b101c97e2f7a5fa97ba9a2ced28567b793cf1eb792572163c7f6c5ddc"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first8": {
+      "bytes": 946,
+      "sha256": "cb1ca8cda82c9e0a6c72046007645824fa3faccc17aff807f3216cbe234f114b"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first9": {
+      "bytes": 931,
+      "sha256": "74f2819c56d5db2dbc9d7d5b19a363f3abd65ea57bc804f4b40d8c2d80643acd"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first10": {
+      "bytes": 932,
+      "sha256": "7019e80afba185eb0e535161e816bc9cbef2e71bffa6fd0005aff64769a05c91"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first11": {
+      "bytes": 948,
+      "sha256": "7dcb81facc0881e6abedba648074ed57277d75055c5c94cf4b95d70fa3738f2c"
+    },
+    "exhaust-v2-m13-r3-l3-L4-first12": {
+      "bytes": 961,
+      "sha256": "fad2e9b81fd9dac76bca59e998247512f1f04cfd6756ff044396efbf61804e0f"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first1": {
+      "bytes": 984,
+      "sha256": "a24a81e9c4a23c5d838eb37ebfe41ba1f1283bff7ec70801b1708600a6db354a"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first2": {
+      "bytes": 952,
+      "sha256": "c7fb9b0b138558e80079587efd24b341ee0cbbd183a350376d2b51c22e3fd03f"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first3": {
+      "bytes": 950,
+      "sha256": "0588a124ff55f462d94e3a232ca373feafcff1549cdfdde0832ec0fb912ca7f5"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first4": {
+      "bytes": 965,
+      "sha256": "ed0ff0aa37d60e1a7329a476528d8cb74b772a489c425b532e09ce2753543ec1"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first5": {
+      "bytes": 934,
+      "sha256": "58d943369373ff311be70632b79431bf0905abead3ab9ce60e0cb72c2c009210"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first6": {
+      "bytes": 949,
+      "sha256": "3c6a7bc5d70d34fa5c99ed67385509a295c3b09d19748dc40ae52922c6f14750"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first7": {
+      "bytes": 947,
+      "sha256": "880900c0e991612946c018db7be593b671d5ea95869db84307621f3f38a65a7f"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first8": {
+      "bytes": 947,
+      "sha256": "5137a332e868eecff109370978d2247a8ecc16e43c7e6cc215b4bb38d0614886"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first9": {
+      "bytes": 966,
+      "sha256": "8a420e0b5ae704710333d68cd239713294d1b3a2932d1343ebe2307706be4ebb"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first10": {
+      "bytes": 967,
+      "sha256": "3262bfe9d760b51c436b35d62b35ce5a66291b9232c62084e79f1b1960e4076b"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first11": {
+      "bytes": 968,
+      "sha256": "d83a9009eb32c90df853e5619e6f84e2cc71d8a59c9d0e05157dcd7c2fc16be4"
+    },
+    "exhaust-v2-m13-r2-l2-L3-first12": {
+      "bytes": 971,
+      "sha256": "069cc4080b81c968243f606efa2891d4df1a8966e6fec3055a16be8309a8cd0d"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first1": {
+      "bytes": 999,
+      "sha256": "2cc5a7fe371fe007d9cf65e25fdcd0251d262a3c578c9e0b4305b11e3663bd16"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first2": {
+      "bytes": 950,
+      "sha256": "d7feb7f8efbcac004ef731b3bcb55b420392d7152f5a15e77bf394880d433cdd"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first3": {
+      "bytes": 965,
+      "sha256": "b76affd5924f23563fdcb711e0d1806d0dd2681ffee20f556930162eeb07da6a"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first4": {
+      "bytes": 932,
+      "sha256": "a9d4b669a487a5cb162e5bb685777063f3e5205b104eedcb3e5bd2057092c21d"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first5": {
+      "bytes": 932,
+      "sha256": "0533f2f03553e920c3d7598309ffbd006e914b6f5331594245e7bbfa91489001"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first6": {
+      "bytes": 947,
+      "sha256": "c1eec49b5542d6aa76c7a803044c65cb33a03d063e6cdbab5d0a826526784956"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first7": {
+      "bytes": 933,
+      "sha256": "e194f5adb36cb4dd354cb75af27c177819045dc1b0331b95cd977be4e9111898"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first8": {
+      "bytes": 933,
+      "sha256": "80c90758d2384d03077ddc3cbb2a163fb37eedcff6facec0180eeda18f56bdba"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first9": {
+      "bytes": 936,
+      "sha256": "7719888205b69e63b51cafb8e166e0ecfaac1e1a7898569a458e33fa640397f6"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first10": {
+      "bytes": 952,
+      "sha256": "bd2a2894dff0906f699a6301cb612da221984d66ef3d401bf9d24176448b6e18"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first11": {
+      "bytes": 950,
+      "sha256": "2606aa916ddae67db587dcd06b5dfab71f3969275950caac43830082d99f2c46"
+    },
+    "exhaust-v2-m13-r2-l2-L4-first12": {
+      "bytes": 970,
+      "sha256": "1010d19d1eb919685d4f0d208323d6c558306fb80197634c98f8f2d1784773cf"
+    }
+  },
+  "general_O3": "UNRESOLVED",
+  "general_OPEN_count": 1,
+  "independent_agent_review": false
+}

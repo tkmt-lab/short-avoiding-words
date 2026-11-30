@@ -1,0 +1,466 @@
+{
+  "input_commit": "632dddae1fe83df6a38789f4ec00f6d426dc7b38",
+  "scope": "whole-DFA 2m sufficient clauses explicitly stated in the fixed next9-next20 corpus; not every possible logical corollary",
+  "predicates": [
+    {
+      "id": "K1",
+      "title": "K1",
+      "formula": "l<r",
+      "provenance": "WEIGHTED_PAIR",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K2",
+      "title": "K2",
+      "formula": "l=r=L",
+      "provenance": "BALANCED_GENERAL",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K3",
+      "title": "K3",
+      "formula": "r≤l≤L かつ e≤3l+L−4r+1",
+      "provenance": "GENERAL_EXTRA、CYCLOTOMIC_RIGIDITY",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K4",
+      "title": "K4",
+      "formula": "あるj,k,hで(P_j−k)∩D_h=∅、t=|(P_j−k)∩T_h|≥2、j+k+h+(3−t)A≤2m。ただしA=min(m−l,G)、Gは二根の長い間隔",
+      "provenance": "DEPTH_CONTACTと二根/WEIGHTED_PAIRの一点上界。t=3なら残点費用は0",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K5",
+      "title": "K5（継続2で適用範囲を明示）",
+      "formula": "r≤l、L>r、ある1≤j≤r、0≤k<mで(P_j−k)∩H≠∅、D_1∉P_j−k、j+k+1+(m−r+A−1)≤2m",
+      "provenance": "UNBALANCED_PAIR_STRICTの任意二点上界へ、一点以上の根接触をつなぐ。全てのP_jを対象にする",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K6",
+      "title": "K6（継続3/4）",
+      "formula": "r≤l、L>r、g+l−r−2≥Q、P_1がROOT_OBSTRUCTIONSの局所障害表の外。ただしg=m−G、Q=max(floor(A/2),A−(l+L−r))",
+      "provenance": "任意三点の局所補題と、既存の任意二点の非対称上界。以前の非等差又は位置条件(X)外は、この十分条件の一部",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K7",
+      "title": "K7（既存条件の明示、継続4）",
+      "formula": "r≤l、L>r、N=3(l+L)−m−3r>0、3l+2L≥3r+1+A",
+      "provenance": "C2_CONTACT_COUNT §1の一般の接触数と、根を使う一点費用A。C2に限定しない",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K8",
+      "title": "K8（既存条件の明示、継続4）",
+      "formula": "r≤l、L>r、m=3t、P_1={p,p+t,p+2t}",
+      "provenance": "PERIODIC_Pの一般の不均衡候補。同期性は使わない",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "K9",
+      "title": "K9（継続4）",
+      "formula": "P_1の局所障害A/B/Cのうち、R3のA、R2のAで2x=g、Bで3x=g、Cで3x=2gを整数として満たすもの、巻戻りB/CでG=3dかつg>2d",
+      "provenance": "ROOT_OBSTRUCTION_REDUCTIONの短い根接触、又は既存C1/今回C2への原点の変更",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Exact local A/B/C table and wrapped normalization in CONDITION_CATALOG.md; R2 includes short root0, R3 contains no root in Pr. Do not classify general eta<0 P1 as A/B/C."
+    },
+    {
+      "id": "K10",
+      "title": "K10（継続4）",
+      "formula": "R3の巻戻りB/C、G=3d、d<g<2d、r≤d+η+1",
+      "provenance": "P_rで2d以内の合法な接触を保証し、既存の非対称二点上界へ接続。η=g+l−r−Q−2",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Exact local A/B/C table and wrapped normalization in CONDITION_CATALOG.md; R2 includes short root0, R3 contains no root in Pr. Do not classify general eta<0 P1 as A/B/C."
+    },
+    {
+      "id": "K11",
+      "title": "K11（継続5）",
+      "formula": "残る巻戻りA/B/C、最小合法接触k_*=G+κでη≥κ、又はk_*≤r−1+max(g,l)",
+      "provenance": "LATE_P1_CONTACT。前者はP_1からの非対称二点上界、後者は既存K5そのものの明示",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Exact local A/B/C table and wrapped normalization in CONDITION_CATALOG.md; R2 includes short root0, R3 contains no root in Pr. Do not classify general eta<0 P1 as A/B/C."
+    },
+    {
+      "id": "K12",
+      "title": "K12（継続5）",
+      "formula": "R3巻戻りB/Cでl≥2d、又はBでd∈P_r、又はCでm−d∉P_r",
+      "provenance": "既存K5。前者はk≤2dの費用を払い、後二者はk=d<gの合法な接触を使う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Exact local A/B/C table and wrapped normalization in CONDITION_CATALOG.md; R2 includes short root0, R3 contains no root in Pr. Do not classify general eta<0 P1 as A/B/C."
+    },
+    {
+      "id": "K13",
+      "title": "K13（継続6）",
+      "formula": "R2のC巻戻り、G=3d、d<g<2d、x=m−2d、P_r={0,x,t}",
+      "provenance": "C1_EXTENDED。m−d∉P_rならk=dの短い根接触、含むなら長鎖根原点でC1の4d<m<5d。η/P_1に依存しない",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Exact local A/B/C table and wrapped normalization in CONDITION_CATALOG.md; R2 includes short root0, R3 contains no root in Pr. Do not classify general eta<0 P1 as A/B/C."
+    },
+    {
+      "id": "K14",
+      "title": "K14（継続7）",
+      "formula": "低いC2形でΔ=D_i、i≥Δ+1又はw∉P_(r−i+1)、又は同層の鎖点wによるQ_A≤3d−Δ−r+i−2",
+      "provenance": "LOW_C2_ROOT_GATEの早い層。短い根接触/既存strict/実際の一点上界による非対称二点を使い分ける",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "LOW: r=l<L, 4d<m<5d, long root0/short root3d, D1=2d, Pr={2d,3d,4d}, h=L-r+1, Delta=5d-m, g=m-3d."
+    },
+    {
+      "id": "K15",
+      "title": "K15（継続7）",
+      "formula": "低いC2形でrho=r。原文§4のP1等式もあればrho=min(r,p-d+1)。[L>e and 2r+L-rho>=3d+1] or [Delta not in D_min(h,r) and L<=g+d+r-rho-1]。",
+      "provenance": "LOW_C2_ROOT_GATE §4。P1の短い接頭がなくてもrho=rの一般形を含む。",
+      "source": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "LOW: r=l<L, 4d<m<5d, long root0/short root3d, D1=2d, Pr={2d,3d,4d}, h=L-r+1, Delta=5d-m, g=m-3d."
+    },
+    {
+      "id": "K16",
+      "title": "K16（継続8）",
+      "formula": "低いC2形でΔ∉D_min(h,r)、又はd≥3Δ（同値に3m≥14d）",
+      "provenance": "LOW_C2_COMPLEMENT。Δ∈Tは三点接触、Eは周期cに合わせた帰還、遅いDは密度/一括。帯では早いDの全てのランドマーク費用も払える",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "LOW: r=l<L, 4d<m<5d, long root0/short root3d, D1=2d, Pr={2d,3d,4d}, h=L-r+1, Delta=5d-m, g=m-3d."
+    },
+    {
+      "id": "K17",
+      "title": "K17（継続9）",
+      "formula": "R2-Bの巻戻りのP_1、η≥0、d∈P_r",
+      "provenance": "JOINT_B_CONTACT。P_1からのρの密度又は早いDのランドマークへ帰着し、現在のこの行全体を覆う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K18",
+      "title": "K18（継続10）",
+      "formula": "R2-Bのd∉P_rでr≤d+η+1、又はr+L≥3d+1",
+      "provenance": "真のP_rの回転2dから、非対称二点又は密度二点へ。既存費用窓の適用",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K19",
+      "title": "K19（継続10）",
+      "formula": "R2-Bのd∉P_rで、元のd又は2dがD∪T",
+      "provenance": "VIRTUAL_B_COMPONENTSの仮想S。早い層の根接触、密度/ランドマーク、T/Eの周期帰還、又は小さいrで真のP_rへ戻す",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K20",
+      "title": "K20（継続10）",
+      "formula": "R2-Bで元のd,2d∈E、c=p−d+1、dの実周期s_dがc+s_d+1+A_0≤m",
+      "provenance": "E二点を周期で戻し、根回転dで一点以下へ。c+e+1+A_0≤mなら任意E置換で通る",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K21",
+      "title": "K21（継続11）",
+      "formula": "前段のK18/K20等を外れたR2-BのE二点が異なる周期、又は同じ周期でs−b≤g−c−1、又はφ^b(2d)≠4d",
+      "provenance": "EE_PHASE。異なる周期はvの一回/二回帰還、同じ周期はu/v位相のいずれかを使い、残余の上限で費用が通る",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K22",
+      "title": "K22（継続11）",
+      "formula": "同じ残余のR2-Bの同周期三点鎖でc+2b≤2d−2Δ−1。d≤3Δ+11なら残余の上限から自動で成立",
+      "provenance": "別の根を使って一度一点へ落とし、b−1文字のE中継後に既知点4dを根へ送る。元の原点でφ^b(d)=2d、φ^b(2d)=4d",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K23",
+      "title": "K23（継続12）",
+      "formula": "R2-B巻戻り、η≥0",
+      "provenance": "B_NUMERIC_COMPLETE。前段の成分/費用関門の後、異周期はEE_PHASE、同周期は一周sとu→vの位相βで全費用≤2m−3Δ−12。現在の数値条件内のBの行全体を覆う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-B: r=l<L, eta>=0, G=3d, d<g<2d, x=m-d, P1={p,p-d,p-2d}, d<p<g. Any stated remaining-domain restrictions are retained, not dropped."
+    },
+    {
+      "id": "K24",
+      "title": "K24（継続13）",
+      "formula": "R3-B巻戻り、η≥0",
+      "provenance": "R3_B_NUMERIC。不等長の二鎖で、最後の層/密度/早いDランドマーク/T帰還/E周期を尽くし、現在のBの行全体を覆う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R3 wrapped B/C from ROOT_OBSTRUCTIONS: r<l<=L, eta>=0, G=3d,d<g<2d, with its full P1 congruence/interval premises. Root length assignment is immaterial as ROOT_LABELS.md."
+    },
+    {
+      "id": "K25",
+      "title": "K25（継続14）",
+      "formula": "R3-C巻戻り、η≥0",
+      "provenance": "R3_C_NUMERIC。真のP_rの2dはT点。早い層/密度/ランドマーク/T帰還/E一周で全体を覆う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R3 wrapped B/C from ROOT_OBSTRUCTIONS: r<l<=L, eta>=0, G=3d,d<g<2d, with its full P1 congruence/interval premises. Root length assignment is immaterial as ROOT_LABELS.md."
+    },
+    {
+      "id": "K26",
+      "title": "K26（継続15）",
+      "formula": "数値条件内R2-Aで元のd又は2dがD∪T",
+      "provenance": "R2_A_COMPONENTS。P_1/真のP_rの費用窓と密度を外れた残りはr<d。早い層/主周期中継/T一括で覆う",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-A: r=l<L, eta>=0,G=2d,d<g<2d,x=m-d,P1={p,p-d,p+g},Delta=2d-g<p<g,p!=d; Pr={0,x,m-theta},1<=theta<Delta. K28 is on the R2_A_COMPONENTS section4 residual after its earlier fee/component gates."
+    },
+    {
+      "id": "K27",
+      "title": "K27（継続15）",
+      "formula": "数値条件内R2-Aでr≥g又はp≤r−1、又はr≤η+θ+1、又はL>eかつr+L≥2d−θ+1",
+      "provenance": "P_1 strict、真のP_rのtへの根接触と非対称/密度二点。θ=m−t",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-A: r=l<L, eta>=0,G=2d,d<g<2d,x=m-d,P1={p,p-d,p+g},Delta=2d-g<p<g,p!=d; Pr={0,x,m-theta},1<=theta<Delta. K28 is on the R2_A_COMPONENTS section4 residual after its earlier fee/component gates."
+    },
+    {
+      "id": "K28",
+      "title": "K28（継続15）",
+      "formula": "残るR2-AのE二点でc+s+1≤g、同周期でc+α+1≤g、同周期でm+c+s+β+Δ+1≤2m、又はH∈{t_E,2t_E}でφ^H(d)≠3dかつm+c+H+d+Δ+1≤2m",
+      "provenance": "R2_A_COMPONENTS §4。c=p−d+1、sはdの周期、同周期のβはd→2dの位相、α=s−β。t_Eは2dの周期。条件付きであり全E置換の被覆ではない",
+      "source": "inputs/frozen/next20/RESIDUAL.md",
+      "kind": "inherited_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "Numeric R2-A: r=l<L, eta>=0,G=2d,d<g<2d,x=m-d,P1={p,p-d,p+g},Delta=2d-g<p<g,p!=d; Pr={0,x,m-theta},1<=theta<Delta. K28 is on the R2_A_COMPONENTS section4 residual after its earlier fee/component gates."
+    },
+    {
+      "id": "S_SHORT",
+      "title": "短鎖根が短い向き",
+      "formula": "r=l<L and s=(short_root-long_root mod m)<=m/2。",
+      "provenance": "next19/SHORT_ROOT_COMPLETE.md",
+      "source": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "S_ARC",
+      "title": "反対向きの短い弧内",
+      "formula": "r=l<L, s>m/2。短鎖根原点でg=m-s, P_r={0,x,t}, max(x,t)<=2g。",
+      "provenance": "next19/OPPOSITE_SHORT_ARC.md; next19/AP_GATE_DEFICIT_COUNT.md; next20/C1_EXTENDED.md; next20/C2_COMPLETE.md",
+      "source": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md; inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md; inputs/frozen/next20/C1_EXTENDED.md; inputs/frozen/next20/C2_COMPLETE.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "L_RHO_UP",
+      "title": "初回縮小・一点到達・UP",
+      "formula": "rho<=max(max(2,g),r+l-1) or dist_Gamma(P1,{B:|B|<=1})<=m+l-1 or exists first-shrinking prefix e_eta from P1, t=|e_eta|, endpoint B: t+U(B)<=2m-1。",
+      "provenance": "next16/PROOF.md §P0,UP; next19/WEIGHTED_PAIR.md §4",
+      "source": "inputs/frozen/next16/PROOF.md §P0,UP; inputs/frozen/next19/WEIGHTED_PAIR.md §4",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "L_M2",
+      "title": "E一欠落追加",
+      "formula": "K_T=max_{p in E} min_{q in T}(p-q mod m)。exists v in[0,m-1], z in E: (P1-v)\\T={z} and 2L+K_T+v+1<=2m。",
+      "provenance": "next16/PROOF.md §M2",
+      "source": "inputs/frozen/next16/PROOF.md §M2",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    },
+    {
+      "id": "L_WEIGHTED_EARLY",
+      "title": "実E半径の早い一点接触",
+      "formula": "exists j in[1,r], k in[0,m-1]: (P_j-k) cap D=empty, |(P_j-k) cap T|=1, and j+k<=min(m-A_E+2l-2r,m+1-2L)。2(l+L)>mならj+k<=m+1-2Lだけでもよい。",
+      "provenance": "next19/WEIGHTED_EARLY.md",
+      "source": "inputs/frozen/next19/WEIGHTED_EARLY.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_COUNT",
+      "title": "接触数と順序の補正",
+      "formula": "S=l+L>2r, m>=L+A_E, A_E<=2(S-r)。[exists k:d_k=0,t_k>=2] or [4l+2L+beta+sigma>=7r+1+floor(A_E/2)]。beta=sum_{d_k>0}(2d_k-t_k), N1=3(S-2r)+beta, k0=min{k:d_k=0,t_k=1}, sigma=m-N1-k0。後枝は安全な二点接触なしのときだけ定義する。",
+      "provenance": "next19/CONTACT_COUNT_CORRECTED.md; next19/ALL_INTERVAL_RIGIDITY.md",
+      "source": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md; inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_GEOMETRY",
+      "title": "E二点の幾何費用",
+      "formula": "G_geo<=2m。f_geo(B)=min_s[s+h_s+A_E*1_{|(B-s)cap T|=1}] on (B-s)cap D=empty,(B-s)cap T nonempty, h_s=max depth on T contact。F_geo=max_{B in choose(E,2)} f_geo(B)。G_geo=min_k[1+k+h_k+tail_t] on safe T contact of P1; tail_1=F_geo,tail_2=A_E,tail_3=0。",
+      "provenance": "next19/R3_SMALL_RADIUS.md §3",
+      "source": "inputs/frozen/next19/R3_SMALL_RADIUS.md §3",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_RANKED",
+      "title": "残点の単射性を使う費用",
+      "formula": "G_rank<=2m。G_geoのFをF_rankへ置換する。f_rank(B)=min(f_geo(B),Phi(B)); F_rank=max_{B in choose(E,2)} f_rank(B)。Phiは全候補で同じ逆a^Lを使う残点ごとの費用c_z=min(k+L)を昇順c_i、Eのtau値を降順b_iとしてmin_i(c_i+b_i)。候補なしはinfinity。",
+      "provenance": "next19/RANKED_PAIR_ENVELOPE.md §1; next19/R3_SMALL_RADIUS.md §3",
+      "source": "inputs/frozen/next19/RANKED_PAIR_ENVELOPE.md §1; inputs/frozen/next19/R3_SMALL_RADIUS.md §3",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_SMALL_RADIUS",
+      "title": "r=2/3の小半径",
+      "formula": "r in {2,3} and A_E<=L。",
+      "provenance": "next19/R2_SMALL_RADIUS.md; next19/R3_SMALL_RADIUS.md",
+      "source": "inputs/frozen/next19/R2_SMALL_RADIUS.md; inputs/frozen/next19/R3_SMALL_RADIUS.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_INTERVAL",
+      "title": "一区間Tと直前E",
+      "formula": "Tが一つの巡回連続区間で、その直前の点がE。",
+      "provenance": "next19/INTERVAL_CONTACT.md",
+      "source": "inputs/frozen/next19/INTERVAL_CONTACT.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_ONE_VACANCY",
+      "title": "一点費用の一余裕",
+      "formula": "S>2r and A_E=m-l-1。均衡はK2。",
+      "provenance": "next19/ONE_VACANCY_COMPLETE.md",
+      "source": "inputs/frozen/next19/ONE_VACANCY_COMPLETE.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_DEFECT",
+      "title": "支持区間の穴とDの区間数",
+      "formula": "A_E>L, t=m-A_E-l>=1。exists z in E with tau(z)=A_E。I_z=(z,z+S+t], H_z=I_z\\T, h_D=|H_z cap D|,h_E=|H_z cap E|。q_D>h_D+floor((h_E+1)/2)。",
+      "provenance": "next19/DEFECT_EXIT.md",
+      "source": "inputs/frozen/next19/DEFECT_EXIT.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_DEFICIT",
+      "title": "一般EEEへの到達と費用差",
+      "formula": "exists legal e_eta:{special0}->B subset E,|B|=3,C_eta=|e_eta|, distinct z,v in B。alpha=tau(z)>L,delta=A_E-alpha,t_z=m-alpha-l>=1,g_z=(z-v mod m) in[1,S-r-t_z-1]。C_eta+delta<=2l-r+1 if L>l, <=2l-r if L=l。",
+      "provenance": "next19/DEFICIT_WINDOW.md",
+      "source": "inputs/frozen/next19/DEFICIT_WINDOW.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_OVERLAP",
+      "title": "EEEの実禁止和集合",
+      "formula": "L_DEFICITと同じ到達/alpha/t_zを仮定するが、その距離/費用不等式は置かない。z原点、v=m-g_z、第三点u。N=S+t_z,H=[1,N]\\T,J=[g_z+1,N]。F=(H union(H+g_z) union{d-u mod m:d in D}) cap J, q=r+2t_z-|F|。g_z<=S-r-t_z+q-1 and C_eta+delta<=2l-r+q。",
+      "provenance": "next19/OVERLAP_WINDOW.md",
+      "source": "inputs/frozen/next19/OVERLAP_WINDOW.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_ORBIT",
+      "title": "剰余類の接触数",
+      "formula": "exists d0|m, j in[1,r],t0=m/d0。M_T=sum_{p in P_j}|T cap(p+d0 Z_m)|,M_D=sum_{p in P_j}|D cap(p+d0 Z_m)|,Delta0=M_T-M_D-t0>=1。d0*Delta0>=j+L-(m-A_E)。",
+      "provenance": "next19/ORBIT_DENSITY_CONTACT.md",
+      "source": "inputs/frozen/next19/ORBIT_DENSITY_CONTACT.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_REVERSE",
+      "title": "二鎖のC逆順",
+      "formula": "二鎖ともCの連続区間で根からの深さが増すたび座標が1減る。l>r or q_D>=2。",
+      "provenance": "next19/REVERSE_CHAIN_CONTACT.md",
+      "source": "inputs/frozen/next19/REVERSE_CHAIN_CONTACT.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_REVERSE_TAIL",
+      "title": "長鎖の根と末尾のC逆順",
+      "formula": "2<=r<=l<L。長鎖一区間、根がC順最後、末尾r+1点がその区間の逆順列の同じ添字と一致、q_D>=q_short+1。長鎖根原点の補区間[1,M],M=m-Lでmu=min(min(T_short)-1,M-max(T_short))>=0。[(L-l)+mu+1>=r] or [L-l>=max(1,r-2)] or [mu>=1 and ((L-l)+mu+2>=r or EqMargin)]。EqMargin: T_short=[mu+1,mu+l],depth(u)=u-mu,M in E。",
+      "provenance": "next19/TWO_ROOT_REVERSE_CONTACT.md; next19/SINGLETON_EQUALITY_REVERSE.md; next19/MARGIN_EQUALITY_REVERSE.md",
+      "source": "inputs/frozen/next19/TWO_ROOT_REVERSE_CONTACT.md; inputs/frozen/next19/SINGLETON_EQUALITY_REVERSE.md; inputs/frozen/next19/MARGIN_EQUALITY_REVERSE.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "r<=l<=L, S=l+L>2r; balanced l=r=L is handled by K2. Retain all explicit predicate geometry, cardinality and cost premises."
+    },
+    {
+      "id": "L_Y_PERIODIC",
+      "title": "Yだけが周期三",
+      "formula": "m=3t0 and exists h:Y=H union{x}={h,h+t0,h+2t0}。全体の同期可能性を使用。",
+      "provenance": "next19/PERIODIC_Y.md",
+      "source": "inputs/frozen/next19/PERIODIC_Y.md",
+      "kind": "restored_condition",
+      "common_domain": "Omega as defined in CONDITION_CATALOG.md; all modular, legal-prefix and geometric conventions there apply.",
+      "context": "No implicit numeric eta>=0 premise beyond the displayed formula; use the complete definitions in CONDITION_CATALOG.md."
+    }
+  ]
+}

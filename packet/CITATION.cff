@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the original works listed in its bibliography."
+title: "Short avoiding words for binary automata with a fixed state and a cyclic complement"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/tkmt-lab/short-avoiding-words"
+authors:
+  - family-names: Takimoto
+    given-names: Tatsuhiko
+    affiliation: Independent researcher
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: "For the stated binary cycle-and-chain class with r=1, e>=2 and L>=2, an avoiding word of length at most 2n-2 exists without assuming synchronization. The longer-cycle residual family remains open. Python checks replay m=6..8 and check saved large finite records; arbitrary-size prose arguments are not formally certified. Manuscript v1.1 with December supplement, candidate for 1 December 2026."
+keywords:
+  - avoiding words
+  - finite automata
+  - synchronizing automata
+  - partial theorem
+preferred-citation:
+  type: generic
+  title: "Short avoiding words for binary automata with a fixed state and a cyclic complement"
+  authors:
+    - family-names: Takimoto
+      given-names: Tatsuhiko
+  year: 2026
+  url: "https://github.com/tkmt-lab/short-avoiding-words"
+  notes: "Manuscript version 1.1, with December supplement, packet 1.0.0 candidate. Assembly history: VERIFICATION-RECORD.md."

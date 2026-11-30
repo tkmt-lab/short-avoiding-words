@@ -1,0 +1,213 @@
+{
+  "version": "1.0.0",
+  "manuscript_version": "1.1 with December supplement",
+  "status": "candidate",
+  "scope": {
+    "states": "Q={*} disjoint union C; |C|=m, n=m+1",
+    "letters": "b fixes * and is one m-cycle on C; rank(a)=n-2; a^-1(*) is three distinct points of C",
+    "parameters": "main a-cycle length r+1; two incoming chains 1<=l<=L; e additional-cycle points; m=r+l+L+e",
+    "word_convention": "left-to-right action",
+    "canonical_residual": "TECHNICAL-SUPPLEMENT.md and inputs/frozen/next23/PARTIAL_THEOREM.md, Sections 1-6"
+  },
+  "claims": [
+    {
+      "id": "MAIN-TWO-CYCLE",
+      "statement": "For every m and every automaton in the stated structural class with r=1, e>=2, L>=2, there is a word of length <=2m avoiding *. Every cyclic placement and every permutation on E is allowed; synchronization is not assumed.",
+      "paper_location": "Theorem 1.1; Sections 3-5",
+      "evidence": [
+        "paper.tex",
+        "paper.pdf",
+        "inputs/frozen/next17/O1_GENERAL.md",
+        "inputs/frozen/next18/PROOF.md"
+      ],
+      "evidence_kind": "arbitrary-size prose proof",
+      "verified_by_python": "finite m=6..8 controls only; not an arbitrary-size proof",
+      "status": "prose-reviewed-by-ai"
+    },
+    {
+      "id": "LONGER-CYCLE-CONTACTS",
+      "statement": "Section 6 gives the weighted-pair and depth-contact bounds under their stated premises. With 2<=r<=l<=L, L>r and e>=2, Lemma 6.3 eliminates any subset of C of size at most two at cost at most F_E. Corollary 6.4 gives a word avoiding the star when a legal safe root contact has prefix cost j+k+1 and j+k+1+F_E<=2m.",
+      "paper_location": "Section 6",
+      "evidence": [
+        "paper.tex",
+        "TECHNICAL-SUPPLEMENT.md"
+      ],
+      "evidence_kind": "conditional prose constructions",
+      "status": "prose-proof-received"
+    },
+    {
+      "id": "COMPILED-PARTIAL",
+      "statement": "Under synchronization and the stated binary rank/fibre assumptions, every automaton outside the fixed R_new satisfies the 2m avoiding-* bound, using the listed technical dependencies and finite cutoff. Other states have avoiding words of length <=m.",
+      "paper_location": "Proposition 7.1; Appendices A-C",
+      "evidence": [
+        "TECHNICAL-SUPPLEMENT.md",
+        "TECHNICAL-SOURCE-MAP.json",
+        "inputs/frozen/next23/PARTIAL_THEOREM.md"
+      ],
+      "evidence_kind": "inherited partial-result assembly",
+      "conditions": "All 46+5 predicates retain their common and source-specific premises. The R_new definition retains m>=14; the finite cuts sharpen the necessary size of members.",
+      "status": "ai-reviewed-prose-argument"
+    },
+    {
+      "id": "FINITE-THROUGH-13",
+      "statement": "For U=Omega minus K1/K2/K3 through m=13, the seven saved complete-map rows (1,520,830,080 normalized maps) have maximum shortest avoiding length <=2m. This does not classify every map by all 51 predicates.",
+      "evidence": [
+        "finite.tex",
+        "inputs/frozen/next22/results/exhaustive-aggregate.json"
+      ],
+      "evidence_kind": "saved finite enumeration",
+      "verifier_scope": "file hash, row counts/histograms, table transcription, seven saved words; no heavy rerun",
+      "status": "two-implementation-exact-finite-check"
+    },
+    {
+      "id": "RESIDUAL-CUTS",
+      "statement": "The saved core classifications exclude R_new members at m=14 and 15, so remaining members have m>=16; the numerical eta>=0 subbranch has m>=29 after the saved numerical m=28 core exclusion.",
+      "evidence": [
+        "finite.tex",
+        "inputs/frozen/next25/FINITE_CUTS.md",
+        "inputs/frozen/next25/CYCLE_BUDGET.md",
+        "inputs/frozen/next25/results/core-m14.json",
+        "inputs/frozen/next25/results/core-m15.json",
+        "inputs/frozen/next25/results/numeric-m28.json"
+      ],
+      "evidence_kind": "prose necessary inequalities plus saved finite core classifications",
+      "verifier_scope": "record hashes and saved table arithmetic; not full generation coverage or full E-permutation enumeration",
+      "evidence_types": [
+        "prose-proof",
+        "finite-exact-computation"
+      ]
+    },
+    {
+      "id": "SMALL-FORWARD-REPLAY",
+      "statement": "All 24,600 normalized maps of Theorem 1.1 with r=1, L>=2, e>=2, 1<=l<=L and m=6,7,8 have the saved histograms and maxima 9,10,12 (x=0, identifying chain exchange only at equal lengths, all E permutations, no synchronization filter).",
+      "evidence": [
+        "verify.py",
+        "data/small-reference.json"
+      ],
+      "evidence_kind": "bounded forward subset-image BFS replay",
+      "boundary": "Does not exercise the late O2 double-contact branch and does not prove arbitrary m.",
+      "status": "REPRODUCIBLE_FINITE_CHECKS"
+    },
+    {
+      "id": "MIDDLE-BAND-T8",
+      "assumptions": [
+        "Omega: complete strongly connected synchronizing binary DFA of the stated rank/fibre and cycle structure, r>=2, l>=2, e>=2.",
+        "r=l=2, integer L>=8, 2L+4<=m<=3L-1, w=m-A_E>=2"
+      ],
+      "quantification": "All admissible m and all actual cores in this domain, for every permutation on E.",
+      "statement": "At least one of K4, K5, J_E, L_WEIGHTED_EARLY and E_TAIL_P1 holds.",
+      "verification_stages": [
+        "Count chain and cycle contacts across all rotations (prose).",
+        "Independent derivation against the supplied condition table, with some reasons visible. Subsequent comparison to specific omissions was non-blind.",
+        "Independent integer checker for all 5,040 orders and 8,169 contradiction leaves."
+      ],
+      "original_review": {
+        "commit": "ac30a5feae9c58598b590ec6b417081e8342d0be",
+        "sha256": "21e0f6f10bce358ec30f72e31e5d51ff67a7ea5407e30e712607d3ab9e92c466"
+      },
+      "evidence": [
+        "inputs/frozen/next23/PARTIAL_THEOREM.md",
+        "evidence/E_TAIL_P1.md",
+        "evidence/seven/PROOF.md",
+        "evidence/seven/REVIEW.md",
+        "evidence/seven/check.py",
+        "evidence/seven/certificate.jsonl.gz",
+        "evidence/SOURCES.json",
+        "VERIFICATION-RECORD.md"
+      ],
+      "paper_location": "Section 8",
+      "status": "candidate",
+      "not_claimed": [
+        "fixed-type SMT results",
+        "emptiness of general R_new",
+        "general avoiding-word conjecture"
+      ]
+    },
+    {
+      "id": "TWO-LONG-CHAINS",
+      "assumptions": [
+        "Omega: complete strongly connected synchronizing binary DFA of the stated rank/fibre and cycle structure, r>=2, l>=2, e>=2.",
+        "r=2, integers 3<=l<=L, e=m-2-l-L>=2"
+      ],
+      "quantification": "All admissible m and all actual cores in this domain, for every permutation on E.",
+      "statement": "At least one of K4, K5, J_E, L_WEIGHTED_EARLY and E_TAIL_P1 holds.",
+      "verification_stages": [
+        "Prose implication to M1–M8, checked row by row by an independent reader with the mapping visible. A full derivation from definitions alone remains undetermined.",
+        "Solver-independent integer checker for 40,320 orders per width and three common roots, 80,643 roots and 162,831 contradiction leaves."
+      ],
+      "original_review": {
+        "commit": "ac30a5feae9c58598b590ec6b417081e8342d0be",
+        "sha256": "c4d55d8891f05a6340b7d3967c96bb1e3dc9bc3a62135c76fff127de54017506"
+      },
+      "evidence": [
+        "inputs/frozen/next23/PARTIAL_THEOREM.md",
+        "evidence/E_TAIL_P1.md",
+        "evidence/eight/MAPPING.md",
+        "evidence/eight/REVIEW.md",
+        "evidence/eight/verify.py",
+        "evidence/eight/certificate.jsonl.gz",
+        "evidence/SOURCES.json",
+        "VERIFICATION-RECORD.md"
+      ],
+      "paper_location": "Section 8",
+      "status": "candidate",
+      "not_claimed": [
+        "fixed-type SMT results",
+        "emptiness of general R_new",
+        "general avoiding-word conjecture"
+      ]
+    }
+  ],
+  "formalization": {
+    "level": "L1 draft, syntax/type check only",
+    "prose_theorem_proved_in_Lean": false,
+    "correspondence_review": "Not performed; semantic correspondence to the mathematical claim is unreviewed",
+    "L1_semantic_acceptance": false,
+    "retention": "retained optional statement material; no semantic or proof acceptance"
+  },
+  "checks": {
+    "python_dependencies": "standard library only",
+    "small_domain": "Theorem 1.1 with r=1, L>=2, e>=2, 1<=l<=L and m=6,7,8; 24,600 normalized maps (x=0, equal-length exchange, all E permutations, no synchronization filter)",
+    "heavy_runs_repeated": false,
+    "hosted_ci_executed": false,
+    "linux_local_execution": {
+      "status": "PASS",
+      "evidence": "checks/linux-2026-11-05/REPORT.md",
+      "python_versions": [
+        "3.11.18",
+        "3.12.3",
+        "3.13.18"
+      ],
+      "input_manifest_sha256": "9be9a7298f8e58c0aa092d5db419eeed79548d971b967ae701d4021b6b043891",
+      "scope": "Historical run on 5 November 2026 of the preceding packet; see VERIFICATION-RECORD.md for the release-edition replay.",
+      "hosted_ci": false
+    },
+    "macos_clean_clone_execution": {
+      "status": "PASS",
+      "python": "3.14.7",
+      "environment": "macOS 26.6.2 arm64",
+      "initial_wall_seconds": 1.1519064999883994,
+      "receipt_scope": "Initial clean candidate; final sealed-clone check is recorded in the packaging report."
+    }
+  },
+  "literature_position": "Structural arbitrary-size partial result; preimage/subset methods are established. No priority claim.",
+  "not_claimed": [
+    "the general 2n-2 avoiding-word conjecture",
+    "general O3",
+    "empty R_new",
+    "an actual minimal residual model",
+    "the stronger 2n-3 bound",
+    "sharpness in this rank-n-2 class",
+    "an exhaustive prior-art search or priority",
+    "blind independent derivation",
+    "human peer review",
+    "formal proof certification",
+    "billion-scale enumeration rerun by verify.py"
+  ],
+  "release": {
+    "version": "1.0.0",
+    "repository": "https://github.com/tkmt-lab/short-avoiding-words",
+    "metadata_scope": "Unpublished candidate for the scheduled 1.0.0 packet.",
+    "planned_date": "2026-12-01"
+  }
+}

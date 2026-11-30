@@ -1,0 +1,59 @@
+{
+  "commit": "ac30a5feae9c58598b590ec6b417081e8342d0be",
+  "files": [
+    {
+      "source_sha256": "180a725b6217922e31fbac48c602d2135632069b719b4669208f6fd223ab1d39",
+      "packet_path": "evidence/seven/certificate.jsonl.gz",
+      "packet_sha256": "180a725b6217922e31fbac48c602d2135632069b719b4669208f6fd223ab1d39",
+      "selection": "Unmodified bytes"
+    },
+    {
+      "source_sha256": "8f722b55c6c5a4e3eb48dee614bf749f0f04f69adca895bd4cab3c4b6998be9e",
+      "packet_path": "evidence/seven/check.py",
+      "packet_sha256": "8f722b55c6c5a4e3eb48dee614bf749f0f04f69adca895bd4cab3c4b6998be9e",
+      "selection": "Unmodified bytes"
+    },
+    {
+      "source_sha256": "dd2043c9aa1c8bc26e48a049b61e163614c3f071ed336727bb87c94a134a3d55",
+      "packet_path": "evidence/eight/certificate.jsonl.gz",
+      "packet_sha256": "dd2043c9aa1c8bc26e48a049b61e163614c3f071ed336727bb87c94a134a3d55",
+      "selection": "Unmodified bytes"
+    },
+    {
+      "source_sha256": "2c22d7222cdfa54603d3c8b546035c0215e5bd7b1a3d0f7a7f6f156f6858666c",
+      "packet_path": "evidence/eight/verify.py",
+      "packet_sha256": "2c22d7222cdfa54603d3c8b546035c0215e5bd7b1a3d0f7a7f6f156f6858666c",
+      "selection": "Unmodified bytes"
+    },
+    {
+      "source_sha256": "47eef855e21413c69c60d028270f6a791ecfaff0172a029d8cf3e1166a58bc34",
+      "packet_path": "evidence/E_TAIL_P1.md",
+      "packet_sha256": "874777183cc2c2e2a7902cfd27e555fab0b3cd66bd91ce03d4632b7e76098768",
+      "selection": "Opening definition and proof, through the distinction between the first and higher layers."
+    },
+    {
+      "source_sha256": "8d9207178e8af5879e78707c96dd98e4ad9b0a62e4ee0cf3f0df13af4f9d7f38",
+      "packet_path": "evidence/seven/PROOF.md",
+      "packet_sha256": "d63740df398560f9cee2f4e019f21ae9e8c0f5ca3bc6a4dd17c217e31dc34981",
+      "selection": "Mathematical sections 1–5 for the stated band. Editorial history removed and references localized."
+    },
+    {
+      "source_sha256": "fcda5cda2f9bddbeacf4320bf4d4c6484801c5502374a53ff0cd54daa8bdd388",
+      "packet_path": "evidence/seven/REVIEW.md",
+      "packet_sha256": "0a9ba8291d7abb5668c02383facc26ab6364f217f4b8e104ea5b6087708ac25f",
+      "selection": "Sections A–B on projection and the omitted alternatives."
+    },
+    {
+      "source_sha256": "807528c6cff3ea7168bf535df965bd4347a80540f23673b30d268a16840e4d99",
+      "packet_path": "evidence/eight/MAPPING.md",
+      "packet_sha256": "c7b024ca8ef07e270fdb67c9d5bfc466339c1ebbe2407c11bafbcb0dda209ac4",
+      "selection": "M1–M8 with coefficient dictionary. Generator instructions, earlier comparisons and the seven-position specialization omitted. M1.1 states the additional chain-length premise explicitly."
+    },
+    {
+      "source_sha256": "c4d55d8891f05a6340b7d3967c96bb1e3dc9bc3a62135c76fff127de54017506",
+      "packet_path": "evidence/eight/REVIEW.md",
+      "packet_sha256": "9c97a709723d62e8a9b3aad996e6049f3490e7ae617c726ff5249ee9ce4e3b77",
+      "selection": "Section (b), including all mapping rows. Editorial descriptions localized."
+    }
+  ]
+}

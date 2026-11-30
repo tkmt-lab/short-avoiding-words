@@ -1,0 +1,148 @@
+\section{The sufficient-condition catalogue}\label{app:catalog}
+The catalogue fixes the residual set used in~\eqref{eq:R}. Every predicate includes membership in $\Omega$ and the context stated below. A predicate whose structural prerequisites fail is false. An existence clause always requires an actual legal inverse-operation witness; a successful parameter relaxation does not provide such a witness. Technical Supplement~\cite{SUPP}, version~1.1 (distribution~1.0.0), supplies the canonical predicates and the proof correspondence. Its packet-relative entry point is \href{TECHNICAL-SUPPLEMENT.md}{\texttt{TECHNICAL-SUPPLEMENT.md}}; the sections named K11, K21/K22, and K28 identify the inherited contexts and earlier windows in those entries. Appendix~\ref{app:dependencies} lists the mathematical dependencies.
+
+\subsection{Common parameters and local contexts}
+Put $S=l+L$, $M=S-r$, $A_0=\min(G,m-l)$,
+\[Q_0=\max(\lfloor A_0/2\rfloor,A_0-M),\qquad\eta=g+l-r-Q_0-2.
+\]
+In the $K$ predicates below, $A$ means $A_0$ and $Q$ means $Q_0$. In the other predicates, $A_E$ retains its actual additional-cycle meaning. Let $q_D$ and $q_{\rm short}$ count cyclic interval components of $D$ and the short chain.
+
+For $r=l<L$, let $s$ be the directed distance from the long-chain root to the short-chain root. The short-root condition is $s\le m/2$. For $s>m/2$, put the short root at zero and the long root at $g=m-s$. The short-arc condition is $P_r=\{0,x,t\}$ with $\max(x,t)\le2g$. Call the complement of these two conditions $R_2$. Put $R_3=\{r<l\le L\}$. These symbols name structural domains, not individual automata.
+
+With $H=\{0,g\}$, the local root-obstruction table is as follows. All equalities in the middle column are modulo $m$, and $P_1$ consists of three distinct points avoiding $H$.
+\begin{center}\small
+\begin{tabular}{@{}p{.12\linewidth}p{.33\linewidth}p{.47\linewidth}@{}}\toprule
+Type&Set and congruence&Additional restrictions\\\midrule
+Order three&$2x=g$, $3x=0$, $P_1=\{p,p+x,p+2x\}$&Root avoidance.\\
+A&$2x=g$, $P_1=\{p,p+x,p+2x\}$&$3x\ne0$, $4x\ne0$, $G-g<p<g$.\\
+B&$3x=g$, $P_1=\{p,p+x,p+2x\}$&$4x,5x\ne0$, $0<p<g$, $0<(p+x\bmod m)<g$, $G<(p+2x\bmod m)<m$.\\
+C&$\delta=g-x$, $3\delta=g$, $x=2\delta$, $P_1=\{p,p+\delta,p+2\delta\}$&$4\delta,5\delta\ne0$, $0<p<g$, and both $p+\delta,p+2\delta$ have representatives in $(G,m)$.\\\bottomrule
+\end{tabular}
+\end{center}
+The table describes failure of both a single-root contact within $1,\ldots,G$ and a simultaneous two-root contact. It places no restriction on general configurations with $\eta<0$ unless a predicate explicitly assumes one of its types.
+
+The wrapped forms are:
+\begin{align*}
+\mathrm A:&\ G=2d,\ d<g<2d,\ x=m-d,\ P_1=\{p,p-d,p+g\},\ 2d-g<p<g,\ p\ne d;\\
+\mathrm B:&\ G=3d,\ x=m-d,\ P_1=\{p,p-d,p-2d\},\ d<p<g;\\
+\mathrm C:&\ G=3d,\ x=m-2d,\ P_1=\{p,p-d,p-2d\},\ 2d-g<p<d.
+\end{align*}
+The numerical B/C domains use $d<g<2d$; larger $g$ is covered by $K9$. The numerical domain means $\eta\ge0$. In wrapped A/B/C the least legal root contact and its excess over $G$ are respectively
+\[(k_*,\kappa)=(g+p,g+p-2d),\ (2d+p,p-d),\ (g+d+p,g+p-2d).
+\]
+
+The low configuration used by $K14$--$K16$ means $r=l<L$, $4d<m<5d$, long root zero, short root $3d$, $D_1=2d$, and $P_r=\{2d,3d,4d\}$. Put
+\[h=L-r+1,\quad\Delta=5d-m,\quad g=m-3d,\quad w=2d+\Delta.
+\]
+If $\Delta=D_i$, the associated layer is $j=r-i+1$. If $w$ is a chain point of that layer, its depth $t$ is $i$ or $L-r+i$. Define
+\[A'=\min(A_0,\max(2d+\Delta,t+d-\Delta-1)),\quad Q_{A'}=\max(\lfloor A'/2\rfloor,A'-L).
+\]
+For $K15$, $\rho'=r$, except that $\rho'=\min(r,p-d+1)$ when the wrapped $R_2$-B equations for $P_1$ also hold. These low predicates do not require $\eta\ge0$ or those extra $P_1$ equations in general.
+
+For numerical $R_2$-A, use short root zero, long root $g=2d-\Delta$, $m=4d-\Delta$, $x=m-d$, $P_r=\{0,x,m-\theta\}$, $1\le\theta<\Delta$, and $c=p-d+1$. After the earlier cost windows have failed, one has
+\begin{equation}\label{eq:Acontext}
+ r=l<L,\quad r<g,\quad p\ge r,\quad r\ge\eta+\theta+2,\quad
+ r+L\le2d-1,\quad r\le d-1,
+\end{equation}
+and $L>e$ additionally gives $r+L\le2d-\theta$. The period of $d\in E$ under $\phi=\sigma^{-1}$ is $s$; on a common cycle with $2d$, write $\phi^\beta(d)=2d$, $\alpha=s-\beta$. The period of $2d$ is $t_E$.
+
+\subsection{The 46 predicates}
+Each numbered item defines $\Pi_i$. Within an inherited residual context, ``after earlier windows'' retains the negations used to reach that context; it does not remove any structural assumption. Removing such a restriction could incorrectly enlarge an individual predicate. The canonical catalogue and source sections linked in Technical Supplement~\cite{SUPP} specify these contexts. In particular, its K11, K21/K22, and K28 sections retain the earlier-window premises; the printed abbreviations do not replace those premises.
+\begin{enumerate}\setlength{\itemsep}{5pt}
+\item \id{K1}: $l<r$.
+\item \id{K2}: $l=r=L$.
+\item \id{K3}: $r\le l\le L$ and $e\le3l+L-4r+1$.
+\item \id{K4}: there exist $j,k,h$ as in Proposition~\ref{prop:depth}, with $j+k+h+(3-t)A_0\le2m$.
+\item \id{K5}: $r\le l$, $L>r$, and some $1\le j\le r$, $0\le k<m$ satisfy $(P_j-k)\cap H\ne\varnothing$, $x\notin P_j-k$, and $j+k+1+(m-r+A_0-1)\le2m$.
+\item \id{K6}: $r\le l$, $L>r$, $g+l-r-2\ge Q_0$, and $P_1$ is outside the local obstruction table.
+\item \id{K7}: $r\le l$, $L>r$, $N=3S-m-3r>0$, and $3l+2L\ge3r+1+A_0$.
+\item \id{K8}: $r\le l$, $L>r$, $m=3t$, and $P_1=\{p,p+t,p+2t\}$.
+\item \id{K9}: a local type among $R_3$-A, or $R_2$-A with integer equality $2x=g$, B with integer equality $3x=g$, C with integer equality $3x=2g$, or wrapped B/C with $G=3d$ and $g>2d$.
+\item \id{K10}: $R_3$ wrapped B/C, $G=3d$, $d<g<2d$, and $r\le d+\eta+1$.
+\item \id{K11}: in the remaining wrapped A/B/C context, either $\eta\ge\kappa$ or $k_*\le r-1+\max(g,l)$.
+\item \id{K12}: $R_3$ wrapped B/C with $l\ge2d$, or B with $d\in P_r$, or C with $m-d\notin P_r$.
+\item \id{K13}: $R_2$ wrapped C, $G=3d$, $d<g<2d$, $x=m-2d$, and $P_r=\{0,x,t\}$.
+\item \id{K14}: in the low configuration, $\Delta=D_i$ and either $i\ge\Delta+1$, or $w\notin P_{r-i+1}$, or the chain point $w$ in that layer satisfies $Q_{A'}\le3d-\Delta-r+i-2$.
+\item \id{K15}: in the low configuration, either $L>e$ and $2r+L-\rho'\ge3d+1$, or $\Delta\notin \Dseg{\min(h,r)}$ and $L\le g+d+r-\rho'-1$.
+\item \id{K16}: in the low configuration, $\Delta\notin \Dseg{\min(h,r)}$ or $d\ge3\Delta$ (equivalently $3m\ge14d$).
+\item \id{K17}: numerical $R_2$ wrapped B and $d\in P_r$.
+\item \id{K18}: in the numerical $R_2$-B context with $d\notin P_r$, either $r\le d+\eta+1$ or $r+L\ge3d+1$.
+\item \id{K19}: numerical $R_2$-B with $d\notin P_r$ and at least one of $d,2d$ in $D\cup T$.
+\item \id{K20}: numerical $R_2$-B with $d,2d\in E$ and $c+s+1+A_0\le m$.
+\item \id{K21}: after the earlier numerical $R_2$-B cost windows (including $K18,K20$), the two $E$ points have different cycles; or they have one cycle with $s-\beta\le g-c-1$; or $\phi^\beta(2d)\ne4d$.
+\item \id{K22}: in the same remaining common-cycle $R_2$-B context, $\phi^\beta(d)=2d$, $\phi^\beta(2d)=4d$, and $c+2\beta\le2d-2\Delta-1$. The earlier residual inequalities imply the last inequality if $d\le3\Delta+11$.
+\item \id{K23}: numerical $R_2$ wrapped B ($\eta\ge0$).
+\item \id{K24}: numerical $R_3$ wrapped B ($\eta\ge0$).
+\item \id{K25}: numerical $R_3$ wrapped C ($\eta\ge0$).
+\item \id{K26}: numerical $R_2$-A with $d$ or $2d$ in $D\cup T$.
+\item \id{K27}: numerical $R_2$-A and at least one of $r\ge g$, $p\le r-1$, $r\le\eta+\theta+1$, or $L>e$ and $r+L\ge2d-\theta+1$.
+\item \id{K28}: remaining numerical $R_2$-A, with~\eqref{eq:Acontext} and $d,2d\in E$, and at least one of:
+\begin{gather*}
+ c+s+1\le g;\qquad c+\alpha+1\le g\quad\text{on a common cycle};\\
+ m+c+s+\beta+\Delta+1\le2m\quad\text{on a common cycle};\\
+ \exists H'\in\{t_E,2t_E\}:\ \phi^{H'}(d)\ne3d,\quad m+c+H'+d+\Delta+1\le2m.
+\end{gather*}
+\item \id{S_SHORT}: $r=l<L$ and the directed long-to-short root distance $s\le m/2$.
+\item \id{S_ARC}: $r=l<L$, $s>m/2$, and, with short root zero and $g=m-s$, $P_r=\{0,x,t\}$ has $\max(x,t)\le2g$.
+\item \id{L_RHO_UP}: let $\rho$ be the first-shrinking distance from $P$ in $\Gamma$. Then $\rho\le\max(2,g,r+l-1)$, or $d_\Gamma(P,\{B:|B|\le1\})\le m+l-1$, or there is a legal first-shrinking prefix of cost $t$ with endpoint $B$ and $t+U(B)\le2m-1$. Here
+\[\lambda(z)=1+\min_{h\in H}(z-h\bmod m),\quad\lambda_{\max}=\max_{z\in C\setminus P}\lambda(z),\]
+$U(\varnothing)=0$, $U(\{z\})=\lambda(z)$, and for a pair
+\[U(B)=\min_{\substack{x\notin B-k\\(B-k)\cap H\ne\varnothing}}
+\bigl(k+1+\mathbf1_{B-k\ne H}\lambda_{\max}\bigr).
+\]
+\item \id{L_M2}: let $K_T=\max_{p\in E}\min_{q\in T}(p-q\bmod m)$. Some $0\le v<m$, $z\in E$ satisfy $(P-v)\setminus T=\{z\}$ and $2L+K_T+v+1\le2m$.
+\item \id{L_WEIGHTED_EARLY}: some $1\le j\le r$, $0\le k<m$ satisfy $(P_j-k)\cap D=\varnothing$, $|(P_j-k)\cap T|=1$, and
+\[j+k\le\min(m-A_E+2l-2r,m+1-2L).
+\]
+If $2S>m$, the second bound alone suffices.
+\item \id{L_COUNT}: $S>2r$, $m\ge L+A_E$, $A_E\le2(S-r)$, and either a rotation avoids $D$ and touches at least two points of $T$, or
+\[4l+2L+\beta_0+\sigma_0\ge7r+1+\lfloor A_E/2\rfloor.
+\]
+For the latter branch only, there is no safe double contact; put $t_k=|(P-k)\cap T|$, $d_k=|(P-k)\cap D|$, $\beta_0=\sum_{d_k>0}(2d_k-t_k)$, $N_1=3(S-2r)+\beta_0$, $k_0=\min\{k:d_k=0,t_k=1\}$, and $\sigma_0=m-N_1-k_0$.
+\item \id{L_GEOMETRY}: $G_{\rm geo}\le2m$. For a pair $B\subset E$ define
+\[f_{\rm geo}(B)=\min_s\{s+h_s+A_E\mathbf1_{|(B-s)\cap T|=1}\},\quad
+F_{\rm geo}=\max_{B\in\binom E2}f_{\rm geo}(B).
+\]
+The minimum uses rotations avoiding $D$ and touching $T$; $h_s$ is the maximum contacted chain depth. Minimize $1+k+h_k+\mathrm{tail}_t$ over the same kind of contacts of $P$, where $t=|(P-k)\cap T|$ and $\mathrm{tail}_1=F_{\rm geo}$, $\mathrm{tail}_2=A_E$, $\mathrm{tail}_3=0$.
+\item \id{L_RANKED}: $G_{\rm rank}\le2m$, obtained from the previous item with
+\[f_{\rm rank}(B)=\min(f_{\rm geo}(B),\Phi(B)).\]
+ To define $\Phi$, use all legal pair-to-one candidates with the same inverse $a^L$. For each distinct remaining point $z\in E$, take its least prefix cost $c_z=\min(k+L)$. Sort these as $c_i$ increasingly and all $\tau$ values on $E$ as $b_i$ decreasingly. Put $\Phi=\min_i(c_i+b_i)$, or $\infty$ if there is no candidate. The remaining-point injection is part of this construction; duplicate points are counted once.
+\item \id{L_SMALL_RADIUS}: $r\in\{2,3\}$ and $A_E\le L$.
+\item \id{L_INTERVAL}: $T$ is one cyclic interval whose immediate predecessor is in $E$.
+\item \id{L_ONE_VACANCY}: $S>2r$ and $A_E=m-l-1$.
+\item \id{L_DEFECT}: $A_E>L$, $t=m-A_E-l\ge1$, and for a point $z\in E$ attaining $A_E$, let $I_z=(z,z+S+t]$, $H_z=I_z\setminus T$, $h_D=|H_z\cap D|$, $h_E=|H_z\cap E|$. Require $q_D>h_D+\lfloor(h_E+1)/2\rfloor$.
+\item \id{L_DEFICIT}: there is a legal inverse sequence from $\{*\}$ to a three-point set $B\subset E$, including the first inverse $a$, of total cost $C_\xi$. For distinct $z,v\in B$, put $\alpha=\tau(z)>L$, $\delta=A_E-\alpha$, $t_z=m-\alpha-l\ge1$, and $g_z=z-v\bmod m$. Require $1\le g_z\le S-r-t_z-1$ and $C_\xi+\delta\le2l-r+1$ if $L>l$, or $C_\xi+\delta\le2l-r$ if $L=l$.
+\item \id{L_OVERLAP}: retain the reachability, $\alpha$, and $t_z$ premises of the preceding item, without its distance and cost inequalities. Put $z=0$, $v=m-g_z$, and call the third point $u$. Let $N=S+t_z$, $H'=[1,N]\setminus T$, $J=[g_z+1,N]$, and
+\[F=\bigl(H'\cup(H'+g_z)\cup\{d'-u\bmod m:d'\in D\}\bigr)\cap J,
+\quad q=r+2t_z-|F|.
+\]
+Require $g_z\le S-r-t_z+q-1$ and $C_\xi+\delta\le2l-r+q$.
+\item \id{L_ORBIT}: some $d_0\mid m$, $1\le j\le r$, $t_0=m/d_0$ give
+\[M_T=\sum_{p\in P_j}|T\cap(p+d_0\Z_m)|,\quad M_D=\sum_{p\in P_j}|D\cap(p+d_0\Z_m)|,
+\]
+$\Delta_0=M_T-M_D-t_0\ge1$, and $d_0\Delta_0\ge j+L-(m-A_E)$.
+\item \id{L_REVERSE}: both chains are cyclic intervals, with coordinate decreasing by one as depth increases, and $l>r$ or $q_D\ge2$.
+\item \id{L_REVERSE_TAIL}: $2\le r\le l<L$; the long chain is one interval with its root last in cyclic order and its last $r+1$ chain points matching the corresponding reverse interval order. Require $q_D\ge q_{\rm short}+1$. Put the long root at zero, $M'=m-L$, and $\mu=\min(\min(T_{\rm short})-1,M'-\max(T_{\rm short}))\ge0$. At least one of the following holds:
+\begin{gather*}
+(L-l)+\mu+1\ge r;\qquad L-l\ge\max(1,r-2);\\
+\mu\ge1\quad\text{and}\quad[(L-l)+\mu+2\ge r\ \text{or}\ \mathrm{EqMargin}].
+\end{gather*}
+Here $\mathrm{EqMargin}$ means $T_{\rm short}=[\mu+1,\mu+l]$, $h(u)=u-\mu$ on that interval, and $M'\in E$.
+\item \id{L_Y_PERIODIC}: $m=3t_0$ and $Y=H\cup\{x\}=\{h,h+t_0,h+2t_0\}$ for some $h$. This predicate uses synchronization.
+\end{enumerate}
+For items 33--45 the inherited context is $r\le l$, $S>2r$. Items 31, 32, and 46 do not need that additional restriction. Balanced cases and $l<r$ have already been covered by items 1 and 2. The minimum over no legal rotation is $\infty$. Neither graph distances nor legal reachability witnesses are replaced by scalar inequalities.
+
+\subsection{Five additional predicates}
+Let $\mathcal R_{\rm old}=\Omega\setminus\bigcup_{i=1}^{46}\Pi_i$ and $B_A=\mathcal R_{\rm old}\cap\{\eta\ge0\}$. The technical reduction places $B_A$ in numerical $R_2$-A with~\eqref{eq:Acontext}, $d,2d\in E$ and the local equations above. Membership in $\mathcal R_{\rm old}$ is retained; those equations alone do not define $B_A$.
+
+\begin{description}\setlength{\itemsep}{6pt}
+\item[$J_E$.] The hypotheses and cost inequality of Corollary~\ref{cor:JE}.
+\item[$J_{\rm BAND}$.] $B_A$ and $\Delta\le2\theta$.
+\item[$J_V$.] $B_A$, the points $d,2d$ have the same $E$ cycle, $\phi^\beta(d)=2d$, $\phi^\beta(2d)\ne3d$, and $c+\beta+d+\Delta+1\le m$.
+\item[$J_{\rm RELAY}$.] $B_A$, the same cycle and phase conditions, $\phi^\beta(2d)=3d$, and $c+2\beta+d+\Delta+1\le m$.
+\item[$T_{\rm same}$.] $B_A$, $m=4d-\Delta=2r+L+e$, $g=2d-\Delta$, $x=m-d$, $1\le\theta<\Delta<d$, $P_r=\{0,x,m-\theta\}$, $h(m-\theta)=L-r+1$, $L-r\le\Delta-\theta$, $L\ge\Delta+2$, and the two points $z=d-\Delta+\theta$, $z+d$ belong to $E$ and to the same $\phi$ cycle.
+\end{description}
+For the last predicate, inverse $a^rb^{2d-\theta}$ takes $\{*\}$ to $\{g,z,z+d\}$. One full additional cycle removes the root. Rotation $\theta$, one inverse $a$, and a singleton elimination then give cost
+\[r+4d-\theta+s+1\le2m-(r+L+\theta-\Delta-1)<2m.
+\]
+The different-cycle case and cases in which these points belong to $D\cup T$ are not included in this same-cycle predicate.

@@ -1,0 +1,58 @@
+\section{Mathematical dependencies of the compiled result}\label{app:dependencies}
+The table gives the mathematical premises used in Proposition~\ref{prop:compiled}. Technical Supplement~\cite{SUPP}, version~1.1 (distribution~1.0.0), entered at \href{TECHNICAL-SUPPLEMENT.md}{\texttt{TECHNICAL-SUPPLEMENT.md}}, identifies the fixed technical proof for every entry and each of the 46 predicates through its relative source map. It is a dependency table, not a count of independent theorems. Detailed review dates, versions, and source hashes belong to the separate verification record.
+The equality $P=H\cup\{x\}$ is equivalent to $r=l=L=1$. Reading the structural rows before $\Omega$ avoids double counting and covers every automaton of~\eqref{eq:class}. The catalogue proofs do not establish a universal bound for the residual set, and the source map does not turn the assembly into a formal proof certificate.
+
+\paragraph{Assembly and the exact external dependency.}
+Proposition~\ref{prop:compiled} uses the accompanying
+\emph{Technical supplement}, version~1.1:
+\texttt{TECHNICAL-SUPPLEMENT.md}, read together with
+\texttt{TECHNICAL-SOURCE-MAP.json}, \texttt{INPUTS.json}, and the
+fixed proof documents linked by that entry point. In particular,
+the supplement's section ``The five additional predicates and
+residual definition'' identifies the assembled partial theorem and
+the proofs of the five predicates beyond the catalogue. Its
+sections K11, K21/K22, and K28 specify the inherited contexts and
+earlier-window restrictions that must accompany those predicates.
+The source map identifies each of the 46 catalogue proofs, and
+\texttt{INPUTS.json} identifies the fixed source versions.
+
+The assembly has four steps. First, the structural rows below
+dispatch the complement of $\Omega$, using synchronization in
+the branches whose arguments require it. Second, inside $\Omega$,
+a true catalogue or additional predicate supplies its own legal
+inverse-operation construction with its full inherited premises.
+Third, for $m\le13$, the reported finite bound on a containing set
+supplies the cutoff even without classifying all predicates.
+These three steps give Proposition~\ref{prop:compiled}. Fourth,
+the separate core exclusions at $m=14,15$ and in the numerical
+branch at $m=28$ sharpen necessary residual sizes; they do not
+prove that the residual family is empty. The table below records
+the roles of these arguments. Their complete technical proofs
+remain in that versioned source bundle; this appendix gives the
+assembly, rather than reproducing all of those proofs.
+
+\clearpage
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}>{\raggedright\arraybackslash}p{.33\linewidth}@{}}
+\toprule
+Domain&Argument&Role in the assembly\\\midrule\endfirsthead
+\toprule Domain&Argument&Role in the assembly\\\midrule\endhead
+$r=l=L=1$&Classification into non-arithmetic, nonperiodic arithmetic, and order-three preimage sets; periodic case uses synchronization.&Covers $P=H\cup\{x\}$.\\
+$e=0$&Separation of the main-cycle set from a rotated preimage; balanced equality handled by a cyclic recurrence argument.&Covers the no-additional-cycle case under synchronization.\\
+$e=1$&Root growth and the one-additional-state argument.&Covers the remaining one-state additional cycle domain.\\
+$r\ge2$, $l=1$&One inverse $a$ leaves at most two points; the general pair elimination bound finishes.&Covers the short-chain-one domain outside the main two-cycle.\\
+$r=1$, $e\ge2$, $L\ge2$&Weighted prefixes, direct transfer, relay transfer; early contacts and two-interval equality.&Theorem~\ref{thm:r1}, proved in full in the main text.\\
+$\Omega$, $l<r$&Weighted pair elimination from $(a^{l+1})^{-1}(*)$.&Lemma~\ref{lem:pair}; $K1$.\\
+$\Omega$, $r=l=L$&Balanced main-cycle/chain argument.&$K2$.\\
+Dense chain domains&Contact counting and integer equality analysis.&$K3$, $K7$, and \id{L_COUNT}.\\
+Depth and root contacts&Legal inverse chain powers and pair elimination.&$K4$--$K6$, $J_E$; selected proofs in Section~\ref{sec:o3}.\\
+Periodic preimage/root triples&Counting over order-three cosets; periodic-root argument uses synchronization.&$K8$ and \id{L_Y_PERIODIC}.\\
+Local obstruction domains&Local root classification, wrapped forms, short-root and opposite short-arc reductions.&$K9$--$K13$, \id{S_SHORT}, \id{S_ARC}.\\
+Low configuration&Early main-cycle layers, root costs, complement-band argument.&$K14$--$K16$.\\
+Numerical wrapped B/C&Main-cycle and chain components; additional-cycle phase windows; final contact bounds.&$K17$--$K25$, with their exact root labels and $\eta\ge0$.\\
+Numerical wrapped A&Component separation, root and phase costs, half-band estimate, phase relay, and the true preimage layer.&$K26$--$K28$, $J_{\rm BAND}$, $J_V$, $J_{\rm RELAY}$, $T_{\rm same}$.\\
+Other geometric domains&First shrinkage, one-state additions, weighted early contacts, geometric/ranked envelopes, small radii, defects, overlap, orbit density, and reverse chain intervals.&Items 31--45, with the source-specific reachability and ordering premises retained.\\
+Finite $m\le13$&Complete-map enumeration and exact inverse shortest search in $U$.&Completes the finite cutoff of~\eqref{eq:R}.\\
+Finite $m=14,15$; numerical $m=28$&Ordered core classification by permutation-independent positive conditions.&Sharpens the necessary residual lower cutoffs to 16 and 29.\\\bottomrule
+\end{longtable}
+}

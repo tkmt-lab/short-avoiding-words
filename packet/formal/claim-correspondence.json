@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "template_only": false,
+  "claim_id": "MAIN-TWO-CYCLE",
+  "source": {
+    "paper_path": "../paper.tex",
+    "paper_location": "Theorem 1.1, Sections 3-5",
+    "model_version": "manuscript 1.1"
+  },
+  "challenge": {
+    "module": "Challenge",
+    "statement_definition": "ShortAvoiding.MainTheoremStatement",
+    "source_sha256": "2e451d430db52873feee816fa2b8b282ec33ce212e36968133a9a0f7429744c1",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "definition_holes": []
+  },
+  "L1": {
+    "status": "type_checked_semantic_correspondence_unreviewed",
+    "reviewer": null,
+    "subject_and_model": "Option(Fin m); none distinguished; successor b on the complement; exact two-cycle/two-chain/extra-permutation premises",
+    "parameter_domains_and_units": "all natural m>0; nonempty short chain <= long chain with length>=2; at least two additional-cycle points",
+    "quantifier_order": "for all m, a, x, u, v satisfying the structural premises, there exists a word avoiding none from all states",
+    "conclusion_and_exclusions": "length<=2m; synchronization not assumed; no proof supplied",
+    "extra_assumptions": "Draft intention is no extra assumptions; semantic correspondence has not been reviewed",
+    "syntax_check": {
+      "status": "PASS",
+      "toolchain": "Lean 4.35.0",
+      "proof_claim": false
+    },
+    "semantic_correspondence_review": {
+      "status": "not_performed",
+      "acceptance": false
+    },
+    "authoring_notes_status": "Draft intentions only; not a reviewed correspondence claim"
+  },
+  "L2": {
+    "status": "not_run",
+    "bridge_theorems": [],
+    "external_data_and_checker_assumptions": []
+  },
+  "L3": {
+    "status": "not_run",
+    "solution_module": null
+  },
+  "compiled_partial_result": {
+    "status": "not_formalized",
+    "reason": "The exact 46+5 canonical residual predicates are retained as prose technical definitions, not replaced by an abstract free predicate."
+  }
+}

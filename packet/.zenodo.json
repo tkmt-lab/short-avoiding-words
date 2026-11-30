@@ -1,0 +1,39 @@
+{
+  "title": "Short avoiding words for binary automata with a fixed state and a cyclic complement",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "A prose partial result on avoiding words for a restricted binary rank-n-2 class. The main theorem gives a 2n-2 avoiding-state bound when the main cycle has length two, one incoming chain has length at least two, and at least two states lie on additional cycles, without synchronization. Longer-cycle sufficient conditions and an inherited compiled result outside an explicitly specified residual are included. The residual remains open. The offline standard-library verifier replays only m=6..8 and checks saved large-run records; it is not a formal proof certificate. Candidate for 1 December 2026. Manuscript v1.1 with two r=2 five-predicate coverage results in Section 8 and separate integer-certificate replays. Code Apache-2.0; original paper and records CC-BY-4.0.",
+  "creators": [
+    {
+      "name": "Takimoto, Tatsuhiko",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "avoiding words",
+    "synchronizing automata",
+    "finite automata",
+    "preimage problems",
+    "partial theorem"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/1607.04025v1",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.4230/LIPIcs.MFCS.2021.46",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tkmt-lab/short-avoiding-words",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

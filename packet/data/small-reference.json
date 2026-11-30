@@ -1,0 +1,121 @@
+{
+  "scope": "all Theorem1.1 maps for m=6..8, x=0 by rotation; equal-chain names identified",
+  "total": 24600,
+  "results": [
+    {
+      "m": 6,
+      "maps_mod_rotation": 120,
+      "branches": {
+        "O1": 120
+      },
+      "max_avoid_length": 9,
+      "bound": 12,
+      "histogram": {
+        "8": 26,
+        "7": 32,
+        "6": 49,
+        "9": 9,
+        "4": 4
+      },
+      "max_example": {
+        "a": [
+          6,
+          6,
+          6,
+          3,
+          4,
+          2,
+          0
+        ],
+        "l": 1,
+        "L": 2,
+        "E": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "m": 7,
+      "maps_mod_rotation": 1800,
+      "branches": {
+        "O1": 1440,
+        "O2": 360
+      },
+      "max_avoid_length": 10,
+      "bound": 14,
+      "histogram": {
+        "9": 161,
+        "8": 394,
+        "7": 526,
+        "10": 27,
+        "6": 508,
+        "5": 112,
+        "4": 72
+      },
+      "max_example": {
+        "a": [
+          7,
+          7,
+          5,
+          4,
+          7,
+          6,
+          2,
+          0
+        ],
+        "l": 1,
+        "L": 2,
+        "E": [
+          2,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "m": 8,
+      "maps_mod_rotation": 22680,
+      "branches": {
+        "O1": 15120,
+        "O2": 7560
+      },
+      "max_avoid_length": 12,
+      "bound": 16,
+      "histogram": {
+        "10": 533,
+        "9": 2025,
+        "8": 5336,
+        "7": 6589,
+        "6": 5615,
+        "11": 73,
+        "5": 1692,
+        "4": 816,
+        "12": 1
+      },
+      "max_example": {
+        "a": [
+          8,
+          2,
+          3,
+          1,
+          8,
+          6,
+          7,
+          8,
+          0
+        ],
+        "l": 1,
+        "L": 3,
+        "E": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "cpu_s": 1.0221559999999998,
+  "peak_rss_bytes": 17072128,
+  "negative_control_identity": true
+}

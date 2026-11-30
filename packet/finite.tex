@@ -1,0 +1,94 @@
+\section{Finite bounds and residual restrictions}\label{app:finite}
+The results in this appendix are inherited finite computations. The first table concerns complete transition maps; the later tables classify chain-and-main-cycle cores, simultaneously for all additional-cycle permutations. These are distinct enumeration units. The computations use exact integer subset search and bit-set core predicates. Separate implementations confirm the complete-map results and selected core controls and boundary cases; the large core classifications rely on the saved enumerations.
+
+\subsection{Exact shortest lengths through \texorpdfstring{$m=13$}{m=13}}
+Let $U=\Omega\setminus(\Pi_1\cup\Pi_2\cup\Pi_3)$. Normalize the short-chain root to coordinate zero. All complete maps in $U$ for $m\le13$ were generated, including every permutation on $E$. There are no admissible parameter tuples below the seven rows in Table~\ref{tab:small}. Integer breadth-first search in $\Gamma$ computes the exact shortest avoiding length by Lemma~\ref{lem:inverse}.
+\begin{table}[ht]\centering\small
+\begin{tabular}{rrrrrrr}\toprule
+$m$&$r$&$l$&$L$&$e$&Complete maps&Maximum length\\\midrule
+10&2&2&3&3&362,880&14\\
+11&2&2&3&4&3,628,800&14\\
+12&2&2&3&5&39,916,800&16\\
+12&2&2&4&4&39,916,800&17\\
+13&2&2&3&6&479,001,600&17\\
+13&2&2&4&5&479,001,600&18\\
+13&3&3&4&3&479,001,600&17\\\bottomrule
+\end{tabular}
+\caption{Complete-map enumeration in $U$. Every maximum is below $2m$.}\label{tab:small}
+\end{table}
+The total is 1,520,830,080 maps in 60 disjoint units. Each row has $(m-1)!$ maps. The saved unit partitions, counts, and histograms agree. The conclusion is absence of a $2m$ violation in $U$, rather than a full classification of membership in all catalogue predicates.
+
+\subsection{Cores at \texorpdfstring{$m=14,15$}{m=14,15}}
+A core fixes the ordered $r$ main-cycle states, the $l-1$ remaining short-chain states, and the $L$ long-chain states, with the short root normalized to zero. The remaining labels form $E$. For a given tuple there are $(m-1)!/e!$ cores, covering all placements. No assertion of exactly one representative per cyclic isomorphism class is required.
+
+Predicates $K4$, $K5$, and $J_E$ depend on the ordered core and the set $E$, not on $\sigma$. A positive classification therefore covers all $e!$ permutations on that core. Applying these predicates in order gives Tables~\ref{tab:m14} and~\ref{tab:m15}. Synchronization need not be tested to exclude residual membership: these conditions cover a superset.
+\begin{table}[ht]\centering\small
+\begin{tabular}{rrrrrrrr}\toprule
+$r$&$l$&$L$&$e$&Cores&$K4$&$K5$&$J_E$\\\midrule
+2&2&3&7&1,235,520&1,235,273&242&5\\
+2&2&4&6&8,648,640&8,648,592&46&2\\
+2&2&5&5&51,891,840&51,891,840&0&0\\
+2&3&3&6&8,648,640&8,648,592&48&0\\
+3&3&4&4&259,459,200&259,459,052&148&0\\\bottomrule
+\end{tabular}
+\caption{All 329,883,840 cores at $m=14$ are covered.}\label{tab:m14}
+\end{table}
+\begin{table}[ht]\centering\scriptsize
+\begin{tabular}{rrrrrrrrr}\toprule
+$r$&$l$&$L$&$e$&Cores&$K4$&$K5$&$J_E$&Left\\\midrule
+2&2&3&8&2,162,160&2,159,311&2,730&118&1\\
+2&2&4&7&17,297,280&17,294,275&2,911&94&0\\
+2&2&5&6&121,080,960&121,073,163&7,579&218&0\\
+2&3&3&7&17,297,280&17,294,352&2,912&16&0\\
+3&3&4&5&726,485,760&726,480,118&5,642&0&0\\
+3&3&5&4&3,632,428,800&3,632,413,236&15,564&0&0\\\bottomrule
+\end{tabular}
+\caption{The 4,516,752,240 cores at $m=15$. The last core satisfies a further predicate.}\label{tab:m15}
+\end{table}
+\par\noindent\begin{minipage}{\linewidth}
+The remaining core at $m=15$ has the following coordinates (labels $1,\ldots,15$, with $15=0$ in $\Z_{15}$):
+\[D=(8,5),\quad T_{\rm short}=(15,13),\quad T_{\rm long}=(1,10,12),
+\quad E=\{2,3,4,6,7,9,11,14\}.
+\]
+Here $A_E=9$, $P_1=\{5,13,12\}$, and $P_1-1=\{4,12,11\}$ avoids $D$ and touches $T$ once. The cost inequality for \id{L_WEIGHTED_EARLY} is
+\[1+1=2\le\min(15-9+2l-2r,15+1-2L)=6.
+\]
+It covers every permutation on this core. Therefore $\Rnew$ has no members with $m=14$ or $15$; together with its definition this gives $m\ge16$.
+\end{minipage}
+
+
+
+
+\subsection{The numerical subbranch starts at \texorpdfstring{$m\ge29$}{m at least 29}}
+For $\cA\in\Rnew$ with $\eta\ge0$, the technical reduction gives numerical $R_2$-A. In particular
+\[m=4d-\Delta=2r+L+e,\quad\Delta\ge2\theta+1\ge3,\quad
+ d\ge\Delta+2,\quad L\ge\Delta+2,\quad c\le d-\Delta.
+\]
+Failure of the period windows gives
+\begin{equation}\label{eq:Enecessary}
+ e\ge2d-q,\qquad q=\lfloor\Delta/2\rfloor.
+\end{equation}
+Indeed, in a common cycle without the obstruction $\phi^\beta(2d)=3d$, the two phase bounds give $e\ge3d-\Delta$. In a common cycle with that obstruction, $\alpha\ge g-c$ and $2\beta\ge3d-2\Delta-c$. In different cycles of lengths $s,t$, $s\ge g-c$, and $2t\ge3d-2\Delta-c$: otherwise both allowed return windows would force $\phi^t(d)=\phi^{2t}(d)=3d$, contradicting injectivity. In either of the latter cases
+\[2e\ge7d-4\Delta-3c\ge4d-\Delta,
+\]
+which gives~\eqref{eq:Enecessary} by integer rounding.
+
+Failure of $J_E$ at the true $P_r$ root contact requires at least one of
+\[r\ge d-\Delta+\theta+\lceil\theta/2\rceil\quad\text{or}\quad r\ge L-\Delta+2\theta.
+\]
+For the first branch, the nonnegative quantities $e-2d+q$, $r-d+\Delta-2$, and $L-\Delta-2$ satisfy
+\[(e-2d+q)+2(r-d+\Delta-2)+(L-\Delta-2)=q-6.
+\]
+Thus $\Delta\ge12$ and $m\ge44$. For the second branch,
+\begin{align*}
+ &(e-2d+q)+2(r-L+\Delta-2\theta)+3(L-\Delta-2)+4(\theta-1)\\
+ &\hspace{35mm}=2d-2\Delta+q-10\ge0.
+\end{align*}
+Writing $\Delta=2q+\epsilon$, $\epsilon\in\{0,1\}$, gives $m\ge2\Delta+20+\epsilon$. This is at least 28 if $\Delta\ge4$. If $\Delta=3$, integrality gives $d\ge8$ and $m\ge29$.
+
+Equality $m=28$ forces
+\[(\Delta,d,\theta,r,l,L,e,c,p)=(4,8,1,4,4,6,14,4,11).
+\]
+Hence $g=12$, $x=20$, $P_1=\{3,11,23\}$, $P_r=\{0,20,27\}$, with 27 at long-chain depth three. The cycle restrictions require $8,16,24\in E$. The six assignments of $P_1$ to the three terminal roles and the seven free core positions give $6\cdot18\mathrm P7=962,357,760$ possible cores. All satisfy $K4$ in the saved enumeration. The enumerated domain includes cases failing the same-cycle predicate, so that predicate is not silently assumed. Therefore no numerical residual member has $m=28$, and $m\ge29$ follows.
+
+The rational linear-combination certificates justify the displayed necessary-inequality bounds; they do not certify the complete core enumeration. Neither an actual residual automaton nor general residual emptiness follows from this analysis.

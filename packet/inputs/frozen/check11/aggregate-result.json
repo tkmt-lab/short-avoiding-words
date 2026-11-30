@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "m": 10,
+      "count": 362880,
+      "maximum": 14
+    },
+    {
+      "m": 11,
+      "count": 3628800,
+      "maximum": 14
+    },
+    {
+      "m": 12,
+      "count": 39916800,
+      "maximum": 16
+    },
+    {
+      "m": 12,
+      "count": 39916800,
+      "maximum": 17
+    },
+    {
+      "m": 13,
+      "count": 479001600,
+      "maximum": 17
+    },
+    {
+      "m": 13,
+      "count": 479001600,
+      "maximum": 18
+    },
+    {
+      "m": 13,
+      "count": 479001600,
+      "maximum": 17
+    }
+  ],
+  "total": 1520830080,
+  "source_sha256": {
+    "finite10-result.json": "ee1254c98d745f291c8a39c7eef387b77838d2581a3d3b18fb29e37b9a4c4d91",
+    "finite11-result.json": "83853983ec523f9b8b9e7cbcc591315617422ed0ced103205f2ff96b42d93feb",
+    "finite12-L3-result.json": "e82bef70866c2658966b04d7cf1f4a38db46c6db9f4fa0e4d9c81b4e4b8ab7a0",
+    "finite12-L4-result.json": "83f12c932437e1435f73d3e5bea5ff10890fca0bbfee253b7837a31d7852c1d7",
+    "finite13-L3-result.json": "255410b4c9ba4b73842d1b30d6bea10f4477d35ed643b1b5bd6215b0e4468824",
+    "finite13-L4-result.json": "4c5a0726bbd1de357939c7254a995c6768451c64f5e37e35211e91e4c5f412af",
+    "finite13-r3-result.json": "7db0038b07ec3db248307fb0ec21533a1c3795412f8ab35e54c1c3a6e2b31623"
+  },
+  "full_vs_legal_m10_m11": "histograms match"
+}

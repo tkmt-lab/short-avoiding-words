@@ -1,0 +1,395 @@
+{
+  "input_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+  "kind": "existing_review_source_byte_match_only",
+  "matches": [
+    {
+      "check": "check-6",
+      "source": "inputs/frozen/next17/NO_DOUBLE_CONTACT.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653",
+      "public_edition_sha256": "2d57922e1f7a8afb7f187f5dfd2f346d9c542368cc4e0684f035c25ac397b691",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653"
+    },
+    {
+      "check": "check-6",
+      "source": "inputs/frozen/next17/PROOF.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+      "public_edition_sha256": "b650c0442fb995cba5fdfb76bcae5e0670bfe5f9bf0056cf0c7db5d0ef56e5f4",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+      "historical_public_edition_sha256": "4d02c4cb804a26faeb89e38995241d4a29f71393c351121c9f7955a2e19893e6"
+    },
+    {
+      "check": "check-6",
+      "source": "inputs/frozen/next17/O1_GENERAL.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e",
+      "public_edition_sha256": "0b076cf5d1eaea69c7dbd5ccb1370230b716ff6d4ef533b88ced656c25cd2d6b",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e"
+    },
+    {
+      "check": "check-7",
+      "source": "inputs/frozen/next18/PROOF.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "67c7cb24a39d591115a29c009c174c190fd4af95",
+      "historical_reviewed_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39",
+      "public_edition_sha256": "4b58c34fd693d475d65cf45b85ada1481f559ccbe32a2f8a34ddc9913a352501",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39"
+    },
+    {
+      "check": "check-7",
+      "source": "inputs/frozen/next17/PROOF.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+      "public_edition_sha256": "b650c0442fb995cba5fdfb76bcae5e0670bfe5f9bf0056cf0c7db5d0ef56e5f4",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+      "historical_public_edition_sha256": "4d02c4cb804a26faeb89e38995241d4a29f71393c351121c9f7955a2e19893e6"
+    },
+    {
+      "check": "check-7",
+      "source": "inputs/frozen/next17/NO_DOUBLE_CONTACT.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653",
+      "public_edition_sha256": "2d57922e1f7a8afb7f187f5dfd2f346d9c542368cc4e0684f035c25ac397b691",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653"
+    },
+    {
+      "check": "check-7",
+      "source": "inputs/frozen/next17/O1_GENERAL.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+      "historical_reviewed_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e",
+      "public_edition_sha256": "0b076cf5d1eaea69c7dbd5ccb1370230b716ff6d4ef533b88ced656c25cd2d6b",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e"
+    },
+    {
+      "check": "check-7",
+      "source": "inputs/frozen/next16/PROOF.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "aef1e10c7c239ce9a1b5b2830fe01fc0c803e99e",
+      "historical_reviewed_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+      "public_edition_sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+      "historical_public_edition_sha256": "e3830dfc223ff780a02958b98df25a7183fd4728afe737ca1a85c86cd7f31465"
+    },
+    {
+      "check": "check8",
+      "source": "inputs/frozen/next19/C2_R2_COMPLETE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "e814b206ffe7c27bdc580422fd78a3bf4576926b",
+      "historical_reviewed_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838",
+      "public_edition_sha256": "f28df22de1837514316f9cad88706c8a0c2d0a3f3a1082240bd73af0caa4a297",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838"
+    },
+    {
+      "check": "check8",
+      "source": "inputs/frozen/next19/C2_R3_COMPLETE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "c15c8f3cdfefd9c741f35a56523531fe75200c0b",
+      "historical_reviewed_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2",
+      "public_edition_sha256": "f208173c57bd07e336891d57bde468de9cd922774e0563f7628ab1cdf672c341",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2"
+    },
+    {
+      "check": "check8",
+      "source": "inputs/frozen/next19/C2_BOUNDARY.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+      "historical_reviewed_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd",
+      "public_edition_sha256": "4db4d2319643dfb64d29d01ddd090f4077ef9567f7510eff18374ef892d5202e",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd"
+    },
+    {
+      "check": "check8",
+      "source": "source-id-67c4cb925e1ad82f",
+      "reviewed_sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "input_sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "2302bfa57c0439114fe063e58297e799398ed717"
+    },
+    {
+      "check": "check8",
+      "source": "source-id-384f9e0335d3aa6a",
+      "reviewed_sha256": "89f92e1eb3fe4b308751bd59549356dbc8fb0fd7ac2c6d1cf9477266c3cb8961",
+      "input_sha256": "89f92e1eb3fe4b308751bd59549356dbc8fb0fd7ac2c6d1cf9477266c3cb8961",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "2302bfa57c0439114fe063e58297e799398ed717"
+    },
+    {
+      "check": "check8",
+      "source": "source-id-e5b651e61eda8f60",
+      "reviewed_sha256": "c3dd90570bbd370a9088c5b121c85e93f97ab61b05f74c4bd42100885e3f4616",
+      "input_sha256": "c3dd90570bbd370a9088c5b121c85e93f97ab61b05f74c4bd42100885e3f4616",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "1493728c1bb57bdde68ce3fa7de37ec4ac1077b3"
+    },
+    {
+      "check": "check8",
+      "source": "source-id-3b1b6e5b4179f2f4",
+      "reviewed_sha256": "9746c3a2addc866e0a668ba9c6a6e02ebbb77478a16d4b6508b60fa25414371b",
+      "input_sha256": "9746c3a2addc866e0a668ba9c6a6e02ebbb77478a16d4b6508b60fa25414371b",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "1493728c1bb57bdde68ce3fa7de37ec4ac1077b3"
+    },
+    {
+      "check": "check8",
+      "source": "inputs/frozen/next19/C2_MINIMAL_LONG.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+      "historical_reviewed_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40",
+      "public_edition_sha256": "c8616a4f0952dfec990659c50786560316ba0343dec1de1ed96b3d0e73bf19c6",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40"
+    },
+    {
+      "check": "check8",
+      "source": "inputs/frozen/next19/DEPTH_CONTACT.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "cb8bfb5137a0b9414b22dd6494468ed67241f09a",
+      "historical_reviewed_sha256": "e4397adbd51e0b7a8088075cb9e8a3852111b8bfac8b939f610c2b0588eed89d",
+      "public_edition_sha256": "9a86035a7521486763211c605662cef003fa61bd30341c68ae01d41403f989db",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "e4397adbd51e0b7a8088075cb9e8a3852111b8bfac8b939f610c2b0588eed89d"
+    },
+    {
+      "check": "check9",
+      "source": "inputs/frozen/next20/C2_COMPLETE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95",
+      "historical_reviewed_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a",
+      "public_edition_sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-5a4cff31425b3888",
+      "reviewed_sha256": "454b786ff6e4fdcdf22d523f44353729423690c1285bab7f2f38ccbc05e0a6ad",
+      "input_sha256": "454b786ff6e4fdcdf22d523f44353729423690c1285bab7f2f38ccbc05e0a6ad",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-12b5fb8d0f54f77e",
+      "reviewed_sha256": "2e01f64409b7708300f6ef0cdb34377d149a2b99069b87ad64c167a72fd7daf7",
+      "input_sha256": "2e01f64409b7708300f6ef0cdb34377d149a2b99069b87ad64c167a72fd7daf7",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-325e00450a0910af",
+      "reviewed_sha256": "6fcf663edb6cb3b38e3da26457d252f43ca92cec0223e64026716d0175727aba",
+      "input_sha256": "6fcf663edb6cb3b38e3da26457d252f43ca92cec0223e64026716d0175727aba",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-9862fa40544fdaab",
+      "reviewed_sha256": "b827cd07db7afc89716576a2103c7e676c347c8e21d44e1913b26c0d2054cd3b",
+      "input_sha256": "b827cd07db7afc89716576a2103c7e676c347c8e21d44e1913b26c0d2054cd3b",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-694122d5673b19c5",
+      "reviewed_sha256": "6f846692768edf0ed5374b86c8aceca0e8cb889b4f536b87112e5cd8a40ba52a",
+      "input_sha256": "6f846692768edf0ed5374b86c8aceca0e8cb889b4f536b87112e5cd8a40ba52a",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95"
+    },
+    {
+      "check": "check9",
+      "source": "inputs/frozen/next19/C2_BOUNDARY.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+      "historical_reviewed_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd",
+      "public_edition_sha256": "4db4d2319643dfb64d29d01ddd090f4077ef9567f7510eff18374ef892d5202e",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-67c4cb925e1ad82f",
+      "reviewed_sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "input_sha256": "226a94cd45c069c4fa72963e91ba34fd8c0b56658e975abc3b58603d00964db9",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "2302bfa57c0439114fe063e58297e799398ed717"
+    },
+    {
+      "check": "check9",
+      "source": "inputs/frozen/next19/C2_MINIMAL_LONG.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+      "historical_reviewed_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40",
+      "public_edition_sha256": "c8616a4f0952dfec990659c50786560316ba0343dec1de1ed96b3d0e73bf19c6",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40"
+    },
+    {
+      "check": "check9",
+      "source": "source-id-28b70940dd0c2cfb",
+      "reviewed_sha256": "5fec1c62d972a935ffa7b8c55dd6e75b8a59d490f9dc91cb11591a784bd8e4d0",
+      "input_sha256": "5fec1c62d972a935ffa7b8c55dd6e75b8a59d490f9dc91cb11591a784bd8e4d0",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "0aeda4b6d73c38e683cbab6427a31aed0851273d"
+    },
+    {
+      "check": "check9",
+      "source": "inputs/frozen/next19/F2_COMPLETE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "3fae07979da081b717f13d6892a3d17e2344ec8c",
+      "historical_reviewed_sha256": "c88a410e4403fd1c068702c377d3b16a811164c85a20cd18113e5bc27262c5fd",
+      "public_edition_sha256": "a9af3c945036c30375165378af3df44eeaf2f057c1391e0129d91a6cb650996b",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "c88a410e4403fd1c068702c377d3b16a811164c85a20cd18113e5bc27262c5fd"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/C1_EXTENDED.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "488cd6c99c6a38375e2790efd14ac89a91400e92",
+      "historical_reviewed_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842",
+      "public_edition_sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/B_NUMERIC_COMPLETE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "a3645ab953dd950c5adbf2490e0f3d857c22732e",
+      "historical_reviewed_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353",
+      "public_edition_sha256": "d897fdffea8102ed5133b23ea32074cffdfc2ad3f684b86357bdcba35cca6166",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/JOINT_B_CONTACT.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "1526632f3f6af0c00d38fa56d94bed91f794c5f1",
+      "historical_reviewed_sha256": "33a06f1cf10dc257b91084930b90063ca6eb715e71b4a11f0ed2c2c8cc032a01",
+      "public_edition_sha256": "a22d9698ef47a7041a0932bfa4e7b159370a9e646ec0122e42f5980486f00565",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "33a06f1cf10dc257b91084930b90063ca6eb715e71b4a11f0ed2c2c8cc032a01"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/VIRTUAL_B_COMPONENTS.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "30e19ef8791d350248fa7912ef58d41402a53b19",
+      "historical_reviewed_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c",
+      "public_edition_sha256": "5116df4133137e56ca44999e78bda254124c47903ae54203e592386bc7c81a18",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "11d2478d3bd8ad65ae6018e165ba1bf630643c44",
+      "historical_reviewed_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b",
+      "public_edition_sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/LOW_C2_COMPLEMENT.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "b2153f40615a354d035932f66cced962a154103f",
+      "historical_reviewed_sha256": "1a973f914d71ca4f904f8784516279a3447a0371cd3d417e0f804effb7e3ca43",
+      "public_edition_sha256": "2b02f7f64382d76247c74bff60ecde856caf4e04fb32ca6d9bf5f2b6fde831e6",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "1a973f914d71ca4f904f8784516279a3447a0371cd3d417e0f804effb7e3ca43"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/R3_B_NUMERIC.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "81341465af55bd418e759dd777ee120a1299fc92",
+      "historical_reviewed_sha256": "d9e1fac7c2caaebbb56097af6ac07ffac165005c38f82049a039f897682127dc",
+      "public_edition_sha256": "2328d051edc2d7083c8eeb16ac387665350e635f01b856bdfd6ecbcc831818b0",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "d9e1fac7c2caaebbb56097af6ac07ffac165005c38f82049a039f897682127dc"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/R3_C_NUMERIC.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "dc8f3eba49dde55d30a8371279e8e7ee5639913a",
+      "historical_reviewed_sha256": "2ac9dbc1a6cd7eb211bf26a192b554a7d506d0e16bec4de2f1032f45159e207d",
+      "public_edition_sha256": "120aee77523c1c007d46fc90c3222d6616b52eedaa58827ad8f5c24a6256e04f",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "2ac9dbc1a6cd7eb211bf26a192b554a7d506d0e16bec4de2f1032f45159e207d"
+    },
+    {
+      "check": "check10",
+      "source": "inputs/frozen/next20/EE_PHASE.md",
+      "same_bytes": true,
+      "current_source_commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+      "last_change_commit": "30e19ef8791d350248fa7912ef58d41402a53b19",
+      "historical_reviewed_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede",
+      "public_edition_sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+      "comparison_scope": "Original editions only; not a byte-equality claim about the public edition.",
+      "historical_input_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede"
+    }
+  ],
+  "scope_note": "Matching bytes does not enlarge a review verdict or prove a missing lemma."
+}

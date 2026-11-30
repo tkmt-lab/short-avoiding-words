@@ -1,0 +1,810 @@
+{
+  "edition": "public-evidence-december-2026-11-29",
+  "release_version": "1.0.0",
+  "original_packet_commit": "e9962768b492fb4ce11e93aec894d752b5e1fed1",
+  "original_storage": "Original records remain in the research repository at the original packet commit. This public bundle supplies the explicitly versioned derivative, not the original internal records.",
+  "changes": [
+    "Dated historical context headers for mathematical and review documents.",
+    "Operational judgments and personal quotations replaced by mathematical chronology or implementation independence statements.",
+    "References point to bundled files or stable identifiers for unbundled historical material.",
+    "All live digests/byte sizes rebuilt transitively; historical_* fields retain original evidence identity.",
+    "Mathematical statements, quantifiers, finite numerical data and verifier algorithm unchanged.",
+    "The December revision removes administrative entries, preserves the scope of the mathematical reviews and localizes the evidence references.",
+    "The 29 November evidence edition revises historical prose and catalogue titles. HISTORICAL-SOURCE-NOTES.md identifies the earlier editions used in the registry and the November follow-up review."
+  ],
+  "source_count": 99,
+  "sources": [
+    {
+      "path": "inputs/frozen/README.md",
+      "original_sha256": "2e71adc5981e2dba7a5444ec58dc9fd1cf7c48c6cbb10254bcae96041a247706",
+      "original_bytes": 31382,
+      "public_sha256": "a0fb52ae14563d1d63e1db000669ed86b822cb895fedc00706b0fdd55a49d955",
+      "public_bytes": 28897,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next16/PROOF.md",
+      "original_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+      "original_bytes": 32635,
+      "public_sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+      "public_bytes": 32928,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next17/PROOF.md",
+      "original_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+      "original_bytes": 18380,
+      "public_sha256": "b650c0442fb995cba5fdfb76bcae5e0670bfe5f9bf0056cf0c7db5d0ef56e5f4",
+      "public_bytes": 18671,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next17/O1_GENERAL.md",
+      "original_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e",
+      "original_bytes": 7641,
+      "public_sha256": "0b076cf5d1eaea69c7dbd5ccb1370230b716ff6d4ef533b88ced656c25cd2d6b",
+      "public_bytes": 7905,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next17/NO_DOUBLE_CONTACT.md",
+      "original_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653",
+      "original_bytes": 7397,
+      "public_sha256": "2d57922e1f7a8afb7f187f5dfd2f346d9c542368cc4e0684f035c25ac397b691",
+      "public_bytes": 7661,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next18/PROOF.md",
+      "original_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39",
+      "original_bytes": 10324,
+      "public_sha256": "4b58c34fd693d475d65cf45b85ada1481f559ccbe32a2f8a34ddc9913a352501",
+      "public_bytes": 10588,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/WEIGHTED_PAIR.md",
+      "original_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835",
+      "original_bytes": 2958,
+      "public_sha256": "b2b08d971fdc907222d0a5cc3172bd8ba3b237862a73ccbe54c33062c73c52bb",
+      "public_bytes": 3222,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/BALANCED_GENERAL.md",
+      "original_sha256": "f19e73b4ab82d70564017e47e117bc59af3f6d4e05baa951be385cdc3e59a813",
+      "original_bytes": 3660,
+      "public_sha256": "142dea12baf168c12b7b489db73f15e875b7ef9fc3a17712f3e9e984c033a3a8",
+      "public_bytes": 3924,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/GENERAL_EXTRA.md",
+      "original_sha256": "c6d2345f25cdfbbb14fb2cde6d207cd605fb0d668d7d3be0ff4162b260dd22c0",
+      "original_bytes": 8026,
+      "public_sha256": "a18b580ab478d14667febd976f996b0d9785b6e3f22e9e228a2d4b00c335b063",
+      "public_bytes": 8290,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "original_sha256": "d2b33b842280926b661aeb60a4873151739b616102d8f6772549b808dd4e59fb",
+      "original_bytes": 13942,
+      "public_sha256": "b6056422ae02568004efc3e08a9f045537fa57c3e879693270971dcaf00b84c5",
+      "public_bytes": 14206,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/CONDITIONS.json",
+      "original_sha256": "430b0783734c4c55ab5fd0c105a56f79931c228322eceee4391e2aef1293cdc7",
+      "original_bytes": 32044,
+      "public_sha256": "df182a4716b04be568a7f41a431ac14fbb1579dd9f28dd7b50fec96ea3dabf0f",
+      "public_bytes": 32099,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/RESIDUAL.md",
+      "original_sha256": "b28d09571ef8b2965b1ceb5963cc0bb00c5f790a46cb50cec95fc5fb7c8ffcfc",
+      "original_bytes": 5845,
+      "public_sha256": "e64f7f21c8b9c85119995174d2440f4a5b73a5b73556fe8759aabb595a31dbf5",
+      "public_bytes": 6109,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/E_TAIL_PAIR.md",
+      "original_sha256": "24312722c81b8a52a0420aff1e9203cf714f5c3399502a1aa74a898bc59b1fa9",
+      "original_bytes": 4689,
+      "public_sha256": "2e428b952ab5bb7da4f1c266d04cc47e237a4c1d27c3bbb81c0cfe66ab78df78",
+      "public_bytes": 4953,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next22/TRUE_PR.md",
+      "original_sha256": "c3c19763906f44f182809dca2dfbdce4a6b92a2d841fc7c363164c2c2b595552",
+      "original_bytes": 3205,
+      "public_sha256": "b65cfc64551176856e509e14233a83fcdb87802271b0b0d2fe4ccc1cf7793c67",
+      "public_bytes": 3422,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next22/FINITE_RESULT.md",
+      "original_sha256": "8451fff0e4e857e0bc236ec3f9b59c5da81e5bc05b7e112b171bed86a503e5fc",
+      "original_bytes": 2406,
+      "public_sha256": "699d58feab24668f41f68e6e6be21a5577ba35822da4f1ac3f9309ddc4a8ce01",
+      "public_bytes": 2670,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next22/results/exhaustive-aggregate.json",
+      "original_sha256": "04cd486d2008e6316997710359ceef409008f8b4ad6e957df7208be58fe1074f",
+      "original_bytes": 14961,
+      "public_sha256": "04cd486d2008e6316997710359ceef409008f8b4ad6e957df7208be58fe1074f",
+      "public_bytes": 14961,
+      "changed": false
+    },
+    {
+      "path": "inputs/frozen/next23/PARTIAL_THEOREM.md",
+      "original_sha256": "485c03bf7cbb2e497cb53ad243da3cfc5de0cae7e460ca17afbe2d1369d8e83f",
+      "original_bytes": 37016,
+      "public_sha256": "29c7e7aa60f8b22f43051fdb2da3df6e772939c2b105ec85c488bcbcc7e078e5",
+      "public_bytes": 36459,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next23/DEPENDENCIES.json",
+      "original_sha256": "5715abc88cce93c70c0ad106670575ea09d74c57a6aa1154e9d3c5cdcd6cb3a6",
+      "original_bytes": 29236,
+      "public_sha256": "9b1af8a134363c71b49a175131c2120eb51de59d13b82b1a7ceced95a052c814",
+      "public_bytes": 37222,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next23/INPUTS.json",
+      "original_sha256": "ed59ff797f3fbd1a41cb6c160744b6c72116f6de54c241ac3ca47de71dbe13a6",
+      "original_bytes": 69197,
+      "public_sha256": "fa1c067f26e06e2f045017f977978a83dcb4152d9c8573fd2e5d54025d9a0aaf",
+      "public_bytes": 84832,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next23/REVIEW_SOURCE_MATCHES.json",
+      "original_sha256": "247c7834de6123dd4ef671b9a5ff0aa9cd2d84572f95e83853d24efca83941cb",
+      "original_bytes": 16841,
+      "public_sha256": "318f35eba661ae6e2a0bdad0068741efaf7fa5216388c3a5e7de776ea26f3811",
+      "public_bytes": 22962,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/CYCLE_BUDGET.md",
+      "original_sha256": "c132ca650f8afbd15296f4530bcc2ad205e6925e6b67b11c62b055b0e5206f79",
+      "original_bytes": 3484,
+      "public_sha256": "21c3c44c7f506d99b748a0b85d4c385141d7b1a06017ffd3c1b34dd1d937b85b",
+      "public_bytes": 3748,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/FINITE_CUTS.md",
+      "original_sha256": "d5ed2335f28e8928fb41176d46f9b4d2effd303520f6befc1a899798ee1fcdac",
+      "original_bytes": 4984,
+      "public_sha256": "e78d10ecd4e4f88859887855e107f871ca7603e9a6763253bec268f6bc924a14",
+      "public_bytes": 5248,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/REPORT.md",
+      "original_sha256": "b441669f6a7ea13bb6e29384a91d9c5123f53f8e5aff66e19a3148475a78d4e0",
+      "original_bytes": 9421,
+      "public_sha256": "27bcd5d18073d0fdf37921bd9dc3e20cc16c44f779b6237c2b1fe8fca4c7c8e9",
+      "public_bytes": 9442,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/inputs/rational-certificates.json",
+      "original_sha256": "894f62485d180363f9e5af7eedf3187c124e8a50d4b39c51ccc0e0519d4ac3df",
+      "original_bytes": 4177,
+      "public_sha256": "894f62485d180363f9e5af7eedf3187c124e8a50d4b39c51ccc0e0519d4ac3df",
+      "public_bytes": 4177,
+      "changed": false
+    },
+    {
+      "path": "inputs/frozen/next25/results/core-m14.json",
+      "original_sha256": "b134c6b0b24d565de0e656fa8b7c9645a94372cb058cc1a3d72ae34b17144c6e",
+      "original_bytes": 1900,
+      "public_sha256": "c0c28138cd27879eebefdc3e59b404da2fec320aed3868288c27324cc5cca582",
+      "public_bytes": 2945,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/results/core-m15.json",
+      "original_sha256": "92b3218b0158526aaf21bc085ccbc3bf7b54504195f67c72b4ae2226391f77bd",
+      "original_bytes": 2296,
+      "public_sha256": "b471d55e6424d41fbdac9c114e916f8538d483fe4bd7cc60f18ce2d65182d33b",
+      "public_bytes": 3546,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/results/numeric-m28.json",
+      "original_sha256": "52440e1d27cc6a4957700dbd3be0f550cb8fc994bb6cab6755c458dea58ba1f1",
+      "original_bytes": 450,
+      "public_sha256": "1b1ad814305b5576072e8b1ceb1fc6bfd782f92dfa3ee99ad14cb506ab8eb575",
+      "public_bytes": 566,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next25/results/separate-final.json",
+      "original_sha256": "5a63dfe9269f78fbcc9a83700940d12bec8e2d681963bfaadd48aaf89270e622",
+      "original_bytes": 7809,
+      "public_sha256": "5a63dfe9269f78fbcc9a83700940d12bec8e2d681963bfaadd48aaf89270e622",
+      "public_bytes": 7809,
+      "changed": false
+    },
+    {
+      "path": "inputs/frozen/check-6/REPORT.md",
+      "original_sha256": "9b38b37a8bdd416eac5f3f734f00ba22b8dcce0a5e5f05b9e3903dd49373ab63",
+      "original_bytes": 13778,
+      "public_sha256": "18209d7759b905dbe37cde2874b883b26813638df80e9991d450dfdb8dd60968",
+      "public_bytes": 13533,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check-7/REPORT.md",
+      "original_sha256": "6d22309b945a0e83379b028627963321619d25c8eb65a0d9fc3dff0d42b8ef3d",
+      "original_bytes": 12526,
+      "public_sha256": "656850adca5c1546e080fbe85b75044decbd1414da7a0921237958cda02e4a49",
+      "public_bytes": 12555,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check8/REPORT.md",
+      "original_sha256": "57b495224974fd1c7edd8d22ce27b9f3d637e5cb9b4f7b318ce24b75dd93cc86",
+      "original_bytes": 5683,
+      "public_sha256": "5c16f9ee79250fc3443cd073eb290239314707983f4b7f4dae3e10babe9f8a85",
+      "public_bytes": 6198,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check9/REPORT.md",
+      "original_sha256": "a48a160e90ac8c73cc3531413a2d1ff0972bcceae44992fff6745b8a41fd4c1b",
+      "original_bytes": 7330,
+      "public_sha256": "405c3d59b4c891782e9e1765f2f2bd75fcc9c8e5aa978f578f075f0101a09e07",
+      "public_bytes": 7849,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check10/REPORT.md",
+      "original_sha256": "7f36f7ff9646dc541f015224f3ea3c79b8bfeea10a12209edcae5e09b0eb59d8",
+      "original_bytes": 6929,
+      "public_sha256": "fcedf3d3f6d86f94f2448c205bc1f287d049d9c023d784e6a6d6e463bd8c4d38",
+      "public_bytes": 7472,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/novelty-2026-11-05/REPORT.md",
+      "original_sha256": "a5f5de884898a1761dcc2ef465d9a41699a57dd49801ebd79f83c41da247faaa",
+      "original_bytes": 16925,
+      "public_sha256": "8739fd818574926b65a70fe73bbdca8f442b9925eee33d345bd1bd95ee769779",
+      "public_bytes": 16392,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/novelty-2026-11-05/downloads.json",
+      "original_sha256": "7551ae7da86b2131741cae234be3980e90fe1277d8570ac61db27c5e0fa0e202",
+      "original_bytes": 7832,
+      "public_sha256": "7551ae7da86b2131741cae234be3980e90fe1277d8570ac61db27c5e0fa0e202",
+      "public_bytes": 7832,
+      "changed": false
+    },
+    {
+      "path": "inputs/frozen/next10/PROOF.md",
+      "original_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07",
+      "original_bytes": 7736,
+      "public_sha256": "d9827c83dae0585c324d3b95cc256b59cafef5056643a17cd284daf6c82c7e5c",
+      "public_bytes": 8000,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next11/PROOF.md",
+      "original_sha256": "63e72c596a82bca821a77f98765c90a928bd61e64dda30080acbeb214a809c0a",
+      "original_bytes": 11370,
+      "public_sha256": "145dc8566477bb57c7ad8ba10708f98189bdb93360a1b6002c023c7d788cbccb",
+      "public_bytes": 11629,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next12/PROOF.md",
+      "original_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63",
+      "original_bytes": 9803,
+      "public_sha256": "3e5c88f599ae9ff792c75f141221174410a53be4e4336d661353da1584ac9d9e",
+      "public_bytes": 10080,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next13/PROOF.md",
+      "original_sha256": "5611e2d79ff6bb7a8d5845b16bfbc2791af14e23e269858707c5554bf82acc0e",
+      "original_bytes": 8660,
+      "public_sha256": "2752bef509a928488c42dd604dfb14478c6006759e12a1591f279db26b1f29db",
+      "public_bytes": 8919,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next14/PROOF.md",
+      "original_sha256": "b63423367ba642aa31d08211e8b55036baf842b5c8da77501fc7658d86bbf12e",
+      "original_bytes": 8354,
+      "public_sha256": "96c9ca4f0cfb25ac9b9c693be459235d5c717c8beb444f57f9bf2f72a59abeef",
+      "public_bytes": 8613,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next15/PROOF.md",
+      "original_sha256": "5c643d4d6988719ab8bd581291b7c0dd1a24f7a4c1151771dc36f55759befb85",
+      "original_bytes": 6969,
+      "public_sha256": "7e821eadc8ecc2ec97ac20d74b9f54a7f05bb704d7d60cb24a642d43e3023602",
+      "public_bytes": 7228,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+      "original_sha256": "79f8ad41b068d604dbc82e67b5beb580689d2e6b649f7a6656955667ccdf2e9c",
+      "original_bytes": 10044,
+      "public_sha256": "80290793d4f2c3ee810bcc4028b5947e0085fb4bb129df72202376bfca8ee9e1",
+      "public_bytes": 10215,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md",
+      "original_sha256": "18a2307a191b934a903dd84fac52e5e09711875e7e0174954b0d48abadfa511d",
+      "original_bytes": 8236,
+      "public_sha256": "7e595473ecf7248e8ca8a658e66c9c392076b9cbc257c2c884012dc4d2af617f",
+      "public_bytes": 8467,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/C2_BOUNDARY.md",
+      "original_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd",
+      "original_bytes": 5629,
+      "public_sha256": "4db4d2319643dfb64d29d01ddd090f4077ef9567f7510eff18374ef892d5202e",
+      "public_bytes": 5831,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/C2_MINIMAL_LONG.md",
+      "original_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40",
+      "original_bytes": 5154,
+      "public_sha256": "c8616a4f0952dfec990659c50786560316ba0343dec1de1ed96b3d0e73bf19c6",
+      "public_bytes": 5391,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/C2_R2_COMPLETE.md",
+      "original_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838",
+      "original_bytes": 4421,
+      "public_sha256": "f28df22de1837514316f9cad88706c8a0c2d0a3f3a1082240bd73af0caa4a297",
+      "public_bytes": 4631,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/C2_R3_COMPLETE.md",
+      "original_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2",
+      "original_bytes": 6059,
+      "public_sha256": "f208173c57bd07e336891d57bde468de9cd922774e0563f7628ab1cdf672c341",
+      "public_bytes": 6270,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md",
+      "original_sha256": "15a3187c043c2f9b5dc331e33ebe14f446cb1acde6192e6298e2611ecd42cab4",
+      "original_bytes": 9414,
+      "public_sha256": "b83b6d271752cb10d6437ade960c214ab24061a8842cbe856bcb085024364943",
+      "public_bytes": 9678,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/CYCLOTOMIC_RIGIDITY.md",
+      "original_sha256": "e0d0dd782238ff46ca83f132d5e91663530a22113af3ac83df74f1cc3e57e9a8",
+      "original_bytes": 9395,
+      "public_sha256": "be2f5653d5f749adcac30805b12522283046353ba4f04c273ddbcfef64c1fde5",
+      "public_bytes": 9625,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/F1_COMPLETE.md",
+      "original_sha256": "36c4fd515e6e2a9455272d27079fa4b25f81caca0aa9fa5b6120a1eade2e99b2",
+      "original_bytes": 6740,
+      "public_sha256": "5c6ded5021167fe46ab9f2af605e32270b8b531ce5a83fa18db9de0ec1f41f18",
+      "public_bytes": 6959,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/F2_COMPLETE.md",
+      "original_sha256": "c88a410e4403fd1c068702c377d3b16a811164c85a20cd18113e5bc27262c5fd",
+      "original_bytes": 5257,
+      "public_sha256": "a9af3c945036c30375165378af3df44eeaf2f057c1391e0129d91a6cb650996b",
+      "public_bytes": 5476,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md",
+      "original_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810",
+      "original_bytes": 5492,
+      "public_sha256": "034dd41008b4ecaa50292a93c454a706975289b7ede0f79ba1ee69f5770aadcf",
+      "public_bytes": 5724,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/PERIODIC_PY.md",
+      "original_sha256": "7f26f6d4965db724731c04abb920aae147fcc35cf8de0307efa60d8c84e9bb70",
+      "original_bytes": 4939,
+      "public_sha256": "cf13e2ce9ad852cf36e9261da50ff025403699624d578f97ad48d0a634bcf132",
+      "public_bytes": 5203,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/PY_COMPLETE.md",
+      "original_sha256": "265e518a05fe45f3c48aab1de0d6fdced29c2fc8bc6dd9e7e163ab4a9cd97e0a",
+      "original_bytes": 1952,
+      "public_sha256": "b8350c819d31ffb1148a39012c5caeeb54ea3c537ee7e9c1fbf28d0118c11ac9",
+      "public_bytes": 2222,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/PY_NONAP.md",
+      "original_sha256": "abbac9e4d86c85cb1f6817c74adb75a3b6acd06ec40ae3afd4f1b382e05c23fe",
+      "original_bytes": 4078,
+      "public_sha256": "44a93199eca85c9eeab762aa006de1bce6818d770cec32b100384565800e0884",
+      "public_bytes": 4342,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+      "original_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688",
+      "original_bytes": 1865,
+      "public_sha256": "0485823457cee0afd7fb0af48fbc29c8f0b7f2f2148098064255caeae41b6f3f",
+      "public_bytes": 2083,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/B_NUMERIC_COMPLETE.md",
+      "original_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353",
+      "original_bytes": 4884,
+      "public_sha256": "d897fdffea8102ed5133b23ea32074cffdfc2ad3f684b86357bdcba35cca6166",
+      "public_bytes": 5148,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/C1_EXTENDED.md",
+      "original_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842",
+      "original_bytes": 5115,
+      "public_sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+      "public_bytes": 5379,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/C2_COMPLETE.md",
+      "original_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a",
+      "original_bytes": 4703,
+      "public_sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+      "public_bytes": 4952,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/EE_PHASE.md",
+      "original_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede",
+      "original_bytes": 5356,
+      "public_sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+      "public_bytes": 5620,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/JOINT_B_CONTACT.md",
+      "original_sha256": "33a06f1cf10dc257b91084930b90063ca6eb715e71b4a11f0ed2c2c8cc032a01",
+      "original_bytes": 4591,
+      "public_sha256": "a22d9698ef47a7041a0932bfa4e7b159370a9e646ec0122e42f5980486f00565",
+      "public_bytes": 4855,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/LATE_P1_CONTACT.md",
+      "original_sha256": "dfe661265c25ae1641321209089c0df61ef78a5220eec7ecc010ace4e075d50b",
+      "original_bytes": 4836,
+      "public_sha256": "87a178fa886db995460fbcc22e4336a8f455064bd225fe4cc0ac01e7a3e039dc",
+      "public_bytes": 5100,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/LOW_C2_COMPLEMENT.md",
+      "original_sha256": "1a973f914d71ca4f904f8784516279a3447a0371cd3d417e0f804effb7e3ca43",
+      "original_bytes": 4797,
+      "public_sha256": "2b02f7f64382d76247c74bff60ecde856caf4e04fb32ca6d9bf5f2b6fde831e6",
+      "public_bytes": 5061,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+      "original_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b",
+      "original_bytes": 5652,
+      "public_sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+      "public_bytes": 5916,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/R2_A_COMPONENTS.md",
+      "original_sha256": "26eca23a4bbdcddc98b65799011e204946e29bde10b88d72d92366e865c7a83b",
+      "original_bytes": 6023,
+      "public_sha256": "db78fac29db2370ea51f4333b857a1e742d31b941c86e54900aebd13adf85cd1",
+      "public_bytes": 6287,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/R3_B_NUMERIC.md",
+      "original_sha256": "d9e1fac7c2caaebbb56097af6ac07ffac165005c38f82049a039f897682127dc",
+      "original_bytes": 6874,
+      "public_sha256": "2328d051edc2d7083c8eeb16ac387665350e635f01b856bdfd6ecbcc831818b0",
+      "public_bytes": 7102,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/R3_C_NUMERIC.md",
+      "original_sha256": "2ac9dbc1a6cd7eb211bf26a192b554a7d506d0e16bec4de2f1032f45159e207d",
+      "original_bytes": 6278,
+      "public_sha256": "120aee77523c1c007d46fc90c3222d6616b52eedaa58827ad8f5c24a6256e04f",
+      "public_bytes": 6512,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/ROOT_OBSTRUCTIONS.md",
+      "original_sha256": "7bb77310bc225c50f529173927d74458c2d3dc638d884aaa813297eefdb88a84",
+      "original_bytes": 5686,
+      "public_sha256": "dc9be2195984abb5861cf8276b03adbb910ec299434638fa4db5607e9272d277",
+      "public_bytes": 5950,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/ROOT_OBSTRUCTION_REDUCTION.md",
+      "original_sha256": "0130ca6300efba9d679ad1d4ecd5b873a07ea1c98be4e335c46820ddce23c5e1",
+      "original_bytes": 6160,
+      "public_sha256": "8a1b4edfd3f8462001ef60ed5fe6923413ecc6e8d487e83d79155f442afce5d3",
+      "public_bytes": 6424,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/VIRTUAL_B_COMPONENTS.md",
+      "original_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c",
+      "original_bytes": 5785,
+      "public_sha256": "5116df4133137e56ca44999e78bda254124c47903ae54203e592386bc7c81a18",
+      "public_bytes": 6049,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/CLAIM_REGISTRY.json",
+      "original_sha256": "953c577d23ffd01574c4c4dd2b7a0b083c19fabe10cfd5fb5a637bff87e5bcf7",
+      "original_bytes": 171216,
+      "public_sha256": "25c6012e34925bdc78278e3b15809c43d939cf8d395b683c6cdb8c7d32e609fd",
+      "public_bytes": 175738,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/EE_PHASE_GATE.md",
+      "original_sha256": "f598908ec5acf076ee369696c9320759bc43278ea11a02ab4206b60a861112dd",
+      "original_bytes": 4774,
+      "public_sha256": "52580a8ba816cbe3f3545113e89359d51ebc0ea8d70a0ad55a01a54ce75cf9a2",
+      "public_bytes": 5038,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/INCLUSIONS.md",
+      "original_sha256": "e6b6adf7e46dde6ae812b2556452c3ea2e7189449b7c0fbe6e60f471abd348b5",
+      "original_bytes": 9528,
+      "public_sha256": "90006f8ed25c4628701c2dd753d9776e987bc0c5abefd40c78f0baf076baae59",
+      "public_bytes": 9788,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/R2_A_HALF_BAND.md",
+      "original_sha256": "d54b5294f91364823630b2810af2c3c52e16ba08ab88b41d86ecc7bbfc5b9b8a",
+      "original_bytes": 4214,
+      "public_sha256": "7e3d534383bbe1cac26955e6bb31dbbb007bd1e734821005b5fefe2fc19e8fe2",
+      "public_bytes": 4478,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next21/ROOT_LABELS.md",
+      "original_sha256": "22efd9373731598b68fdb77db0a6c195c7a79181b6e32218678bf9ce7dd81777",
+      "original_bytes": 3151,
+      "public_sha256": "14a7953cb0ce50d6ebd29a414042866c852ccc8d2c68c878f1fa049cc4bfaa55",
+      "public_bytes": 3415,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next22/JOINT_COST.md",
+      "original_sha256": "63ae4ca9266e19170b7f327973c46f6acc52e93e15b7adc69f4ef4522f3a4066",
+      "original_bytes": 3579,
+      "public_sha256": "7a49c809dd42c92e68e7782189d232a55a1d22663a53026957967a37ca9c6c8f",
+      "public_bytes": 3812,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next23/CONDITION_SOURCES.json",
+      "original_sha256": "2b7ff070a1a8c1b67a36b5f7bafdb7c10ab252e71086309940a78f01538bad9f",
+      "original_bytes": 26816,
+      "public_sha256": "60dbcca57672134e30c2c145f41738687ba3e3fc20d41bdb49406325ad9d0431",
+      "public_bytes": 34656,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next9/FAMILY.md",
+      "original_sha256": "aa1a31f529d720998ee6581031e08c1e8a4f62922181e3184d6be2634280e6cd",
+      "original_bytes": 8889,
+      "public_sha256": "ca820e4edfcc0d658726fe230529502bcfb8ac38abcfeca76859d0559b2dff74",
+      "public_bytes": 9153,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next9/REDUCTION.md",
+      "original_sha256": "b905ddad06866b3d5127aae14df7945ad65ac0cd61cbc56681af22e5fcb2322a",
+      "original_bytes": 5440,
+      "public_sha256": "9dcb43074f2f4cf4b4e7fede8460463610e03aad3c759009b47f7b77f4df299a",
+      "public_bytes": 5704,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check11/MANIFEST.sha256",
+      "original_sha256": "d8fb19678688cd5ae2f5b97fa86ecaa038f711a2dc6821707e51e7a22cbb1146",
+      "original_bytes": 1748,
+      "public_sha256": "7aab6a5e76793670e6cb49a5b9ef5f810671f42bfb1e9b5086e999eaecfa3823",
+      "public_bytes": 1916,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check11/REPORT.md",
+      "original_sha256": "bb5f2f81cadb6a469953c7a063759b794aebbec642df8c29e1d381717254e1b3",
+      "original_bytes": 10126,
+      "public_sha256": "da18d603cca7d3e485deed0786ad01c0193dd783f325cca2844e23367ae4f518",
+      "public_bytes": 10326,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/check11/aggregate-result.json",
+      "original_sha256": "6cd4ae3f236c1f781193ff425c7a7207aabedba4aa58d305ce77e217651edb04",
+      "original_bytes": 1312,
+      "public_sha256": "6cd4ae3f236c1f781193ff425c7a7207aabedba4aa58d305ce77e217651edb04",
+      "public_bytes": 1312,
+      "changed": false
+    },
+    {
+      "path": "inputs/frozen/next19/DEFECT_EXIT.md",
+      "original_sha256": "7d2f661a95cc06c1a8f44ad8a9d654af68378f48902ef6ae542eed792961c03b",
+      "original_bytes": 4983,
+      "public_sha256": "2ab220065da6055d8859ddadbdc6926731dda6303c4bdaa32ab529b9ac51725c",
+      "public_bytes": 5247,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/DEFICIT_WINDOW.md",
+      "original_sha256": "e34ab03ab6330619b81ae3d6e5dba612a058757a638d80ba313f53880ac5cb14",
+      "original_bytes": 6138,
+      "public_sha256": "15e86f3025548b4c9b4a77acd66f0176fc015568b6163b156d9798434cefe3ff",
+      "public_bytes": 6347,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/INTERVAL_CONTACT.md",
+      "original_sha256": "0a35af5664b36c5999b2b4a954f287e960b25eff34cca6560753366e8bd3fc64",
+      "original_bytes": 6709,
+      "public_sha256": "60a1f9883529452ffbf46fb528bca3408aee1336ad2e57aff3a8883ee13a2ac7",
+      "public_bytes": 6973,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/MARGIN_EQUALITY_REVERSE.md",
+      "original_sha256": "d871390bad0473301c949775189b1a6ebca50fe1e2a0e8858a435cb6b6f9677f",
+      "original_bytes": 6543,
+      "public_sha256": "3130100c3116fd8057b78cdfae7cfb4a29cffdac1c2b12e08c4b0475bb56d5b0",
+      "public_bytes": 6801,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/ONE_VACANCY_COMPLETE.md",
+      "original_sha256": "7cc0bd412bd9dd2e9d6ddc512a7647c83a091bf52da366588aaa42e49cf460da",
+      "original_bytes": 8004,
+      "public_sha256": "e4269db656cf112d69b70c331971a1b7d16bbb00cbf53fc5446da0e2e9a97a9e",
+      "public_bytes": 8264,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/ORBIT_DENSITY_CONTACT.md",
+      "original_sha256": "16f70c50dd65bd8e2e01e72b8418f42718ef15019b30928e776e6ba279f18fae",
+      "original_bytes": 7459,
+      "public_sha256": "9b91d46fa638bd6ec7bfa33c706f075d4a58afd33f6be96614f68e8816297621",
+      "public_bytes": 7663,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/OVERLAP_WINDOW.md",
+      "original_sha256": "1561e1b9bb9e6c2724bebce17f8f96273351291523e39a8a2248e18bbebb5152",
+      "original_bytes": 5936,
+      "public_sha256": "40fbc32f19adef3fc3db69f203672d4c49a451a6d6b55bc1de6294ce357a4230",
+      "public_bytes": 6174,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/PERIODIC_Y.md",
+      "original_sha256": "848f98abdc924b348f05cbbbd5a8a552d790c9bc6c988abedb77ed3e29b8c138",
+      "original_bytes": 1948,
+      "public_sha256": "969c5ec6bb15725fdfe7a9b5d4341d6dfc9a138f02cc1ace2e1491ad326b5c3b",
+      "public_bytes": 2212,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/R2_SMALL_RADIUS.md",
+      "original_sha256": "e499ff3174a315c76c59cb89a83121d25a89dc3d83b9de6a06cff858af984fee",
+      "original_bytes": 6292,
+      "public_sha256": "1cc61394ac23c823444d5598978eb5421bf86dc4020d807cec01a725884f87ec",
+      "public_bytes": 6438,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+      "original_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851",
+      "original_bytes": 8624,
+      "public_sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+      "public_bytes": 8814,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/RANKED_PAIR_ENVELOPE.md",
+      "original_sha256": "43c41777f06c560637d2e5c0c769ae29b363c1067d5d452b322f31f6dc7121a7",
+      "original_bytes": 9558,
+      "public_sha256": "c5ab99e62f74299d080d8839de56a7bda63330afb002f6266d18003ab74ae5bd",
+      "public_bytes": 9811,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/REVERSE_CHAIN_CONTACT.md",
+      "original_sha256": "9968fd08f8d780a9591a684781ef6fa019b81a582f29b510f4e77041dcc0ffd0",
+      "original_bytes": 6887,
+      "public_sha256": "ebad5f5750bb1d8429fb7c5108845440e06f588b790f3a479d987012408f64a4",
+      "public_bytes": 7091,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/SINGLETON_EQUALITY_REVERSE.md",
+      "original_sha256": "fc0ed4836749c2badee5029b31aaa92d66d84986f560451d75e001fb875db883",
+      "original_bytes": 9570,
+      "public_sha256": "899ef696b18835e67262f29a7bb6aecde0b750cf026d0b95e316f45cdad202a0",
+      "public_bytes": 9744,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/TWO_ROOT_REVERSE_CONTACT.md",
+      "original_sha256": "20083b084ac549840602d1394771a318a2c537fff4a9004380423bd6a960c17f",
+      "original_bytes": 6583,
+      "public_sha256": "9588c36dfdec05317890149ec3a949f8fddbdebc62dc8b2717773fcbe3ff569c",
+      "public_bytes": 6787,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/WEIGHTED_EARLY.md",
+      "original_sha256": "2a47c1f378aa6b522edc167dfb5bc28ba24ddd0f97b6dc84dcaec6cc6cc457bc",
+      "original_bytes": 4494,
+      "public_sha256": "4ae0ae0f60fe31a037a298db1334c341a7ec464a8e39564c28632e012bcca391",
+      "public_bytes": 4746,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next20/RESIDUAL.md",
+      "original_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+      "original_bytes": 19261,
+      "public_sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+      "public_bytes": 19465,
+      "changed": true
+    },
+    {
+      "path": "inputs/frozen/next19/DEPTH_CONTACT.md",
+      "original_sha256": "e4397adbd51e0b7a8088075cb9e8a3852111b8bfac8b939f610c2b0588eed89d",
+      "original_bytes": 1728,
+      "public_sha256": "9a86035a7521486763211c605662cef003fa61bd30341c68ae01d41403f989db",
+      "public_bytes": 1992,
+      "changed": true
+    }
+  ]
+}

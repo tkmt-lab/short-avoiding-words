@@ -1,0 +1,887 @@
+{
+  "packet_version": "1.0.0",
+  "entrypoint": "TECHNICAL-SUPPLEMENT.md",
+  "canonical_catalogue": {
+    "commit": "483a42d8b0a7374959e96dbc92512ecdcd7d47b6",
+    "last_change_commit": "e498f11ef56739d10e7638f542f421f54cb90e91",
+    "snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+    "bytes": 14206,
+    "sha256": "b6056422ae02568004efc3e08a9f045537fa57c3e879693270971dcaf00b84c5",
+    "historical_sha256": "d2b33b842280926b661aeb60a4873151739b616102d8f6772549b808dd4e59fb",
+    "historical_bytes": 13942
+  },
+  "reading_rule": "All 46 clauses include the canonical common domain and local definitions. Source-specific earlier windows remain in force; no new global negation convention is imposed.",
+  "predicates": [
+    {
+      "number": 1,
+      "id": "K1",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K1",
+      "proof_section_locators": []
+    },
+    {
+      "number": 2,
+      "id": "K2",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K2",
+      "proof_section_locators": []
+    },
+    {
+      "number": 3,
+      "id": "K3",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K3",
+      "proof_section_locators": []
+    },
+    {
+      "number": 4,
+      "id": "K4",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K4",
+      "proof_section_locators": []
+    },
+    {
+      "number": 5,
+      "id": "K5",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K5",
+      "proof_section_locators": []
+    },
+    {
+      "number": 6,
+      "id": "K6",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K6",
+      "proof_section_locators": []
+    },
+    {
+      "number": 7,
+      "id": "K7",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K7",
+      "proof_section_locators": []
+    },
+    {
+      "number": 8,
+      "id": "K8",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K8",
+      "proof_section_locators": []
+    },
+    {
+      "number": 9,
+      "id": "K9",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K9",
+      "proof_section_locators": []
+    },
+    {
+      "number": 10,
+      "id": "K10",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K10",
+      "proof_section_locators": []
+    },
+    {
+      "number": 11,
+      "id": "K11",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K11",
+      "proof_section_locators": [
+        {
+          "snapshot": "inputs/frozen/next20/LATE_P1_CONTACT.md",
+          "sections": [
+            "1. 六つの根差を全部残す",
+            "2. 既存の二つの費用窓"
+          ],
+          "sha256": "87a178fa886db995460fbcc22e4336a8f455064bd225fe4cc0ac01e7a3e039dc",
+          "historical_sha256": "dfe661265c25ae1641321209089c0df61ef78a5220eec7ecc010ace4e075d50b"
+        },
+        {
+          "snapshot": "inputs/frozen/next20/ROOT_OBSTRUCTION_REDUCTION.md",
+          "sections": [
+            "1. 共通の費用",
+            "2. Aの除外",
+            "3. B/Cの普通の（巻き戻らない）位置",
+            "4. B/Cの巻き戻る位置"
+          ],
+          "sha256": "8a1b4edfd3f8462001ef60ed5fe6923413ecc6e8d487e83d79155f442afce5d3",
+          "historical_sha256": "0130ca6300efba9d679ad1d4ecd5b873a07ea1c98be4e335c46820ddce23c5e1"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "K12",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K12",
+      "proof_section_locators": []
+    },
+    {
+      "number": 13,
+      "id": "K13",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K13",
+      "proof_section_locators": []
+    },
+    {
+      "number": 14,
+      "id": "K14",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K14",
+      "proof_section_locators": []
+    },
+    {
+      "number": 15,
+      "id": "K15",
+      "sources": [
+        {
+          "path": "next20/LOW_C2_ROOT_GATE.md",
+          "snapshot": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+          "sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+          "historical_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K15",
+      "proof_section_locators": []
+    },
+    {
+      "number": 16,
+      "id": "K16",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K16",
+      "proof_section_locators": []
+    },
+    {
+      "number": 17,
+      "id": "K17",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K17",
+      "proof_section_locators": []
+    },
+    {
+      "number": 18,
+      "id": "K18",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K18",
+      "proof_section_locators": []
+    },
+    {
+      "number": 19,
+      "id": "K19",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K19",
+      "proof_section_locators": []
+    },
+    {
+      "number": 20,
+      "id": "K20",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K20",
+      "proof_section_locators": []
+    },
+    {
+      "number": 21,
+      "id": "K21",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K21",
+      "proof_section_locators": [
+        {
+          "snapshot": "inputs/frozen/next20/VIRTUAL_B_COMPONENTS.md",
+          "sections": [
+            "1. 設定と短い接頭",
+            "2. 真の最後の層の、既存の費用窓",
+            "6. E二点に残る、周期に依存した十分条件"
+          ],
+          "sha256": "5116df4133137e56ca44999e78bda254124c47903ae54203e592386bc7c81a18",
+          "historical_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c"
+        },
+        {
+          "snapshot": "inputs/frozen/next20/EE_PHASE.md",
+          "sections": [
+            "1. 残りの前提と費用窓",
+            "2. uとvのE周期が異なる場合",
+            "3. 同じE周期なら、二つの位相を比較する"
+          ],
+          "sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+          "historical_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede"
+        },
+        {
+          "snapshot": "inputs/frozen/next20/B_NUMERIC_COMPLETE.md",
+          "sections": [
+            "2. 前段で覆われた部分を先に引く"
+          ],
+          "sha256": "d897fdffea8102ed5133b23ea32074cffdfc2ad3f684b86357bdcba35cca6166",
+          "historical_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "id": "K22",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K22",
+      "proof_section_locators": [
+        {
+          "snapshot": "inputs/frozen/next20/EE_PHASE.md",
+          "sections": [
+            "1. 残りの前提と費用窓",
+            "3. 同じE周期なら、二つの位相を比較する",
+            "4. 三点鎖では、もう一方の根を使って中継する"
+          ],
+          "sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+          "historical_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "id": "K23",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K23",
+      "proof_section_locators": []
+    },
+    {
+      "number": 24,
+      "id": "K24",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K24",
+      "proof_section_locators": []
+    },
+    {
+      "number": 25,
+      "id": "K25",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K25",
+      "proof_section_locators": []
+    },
+    {
+      "number": 26,
+      "id": "K26",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K26",
+      "proof_section_locators": []
+    },
+    {
+      "number": 27,
+      "id": "K27",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K27",
+      "proof_section_locators": []
+    },
+    {
+      "number": 28,
+      "id": "K28",
+      "sources": [
+        {
+          "path": "next20/RESIDUAL.md",
+          "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+          "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+          "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "K28",
+      "proof_section_locators": [
+        {
+          "snapshot": "inputs/frozen/next20/R2_A_COMPONENTS.md",
+          "sections": [
+            "1. 対象と最初の費用窓",
+            "2. D成分",
+            "3. T成分",
+            "4. E二点で通る周期条件と、未解決の残り"
+          ],
+          "sha256": "db78fac29db2370ea51f4333b857a1e742d31b941c86e54900aebd13adf85cd1",
+          "historical_sha256": "26eca23a4bbdcddc98b65799011e204946e29bde10b88d72d92366e865c7a83b"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "id": "S_SHORT",
+      "sources": [
+        {
+          "path": "next19/SHORT_ROOT_COMPLETE.md",
+          "snapshot": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+          "sha256": "0485823457cee0afd7fb0af48fbc29c8f0b7f2f2148098064255caeae41b6f3f",
+          "historical_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "S_SHORT",
+      "proof_section_locators": []
+    },
+    {
+      "number": 30,
+      "id": "S_ARC",
+      "sources": [
+        {
+          "path": "next19/OPPOSITE_SHORT_ARC.md",
+          "snapshot": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md",
+          "sha256": "034dd41008b4ecaa50292a93c454a706975289b7ede0f79ba1ee69f5770aadcf",
+          "historical_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810"
+        },
+        {
+          "path": "next19/AP_GATE_DEFICIT_COUNT.md",
+          "snapshot": "inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md",
+          "sha256": "7e595473ecf7248e8ca8a658e66c9c392076b9cbc257c2c884012dc4d2af617f",
+          "historical_sha256": "18a2307a191b934a903dd84fac52e5e09711875e7e0174954b0d48abadfa511d"
+        },
+        {
+          "path": "next20/C1_EXTENDED.md",
+          "snapshot": "inputs/frozen/next20/C1_EXTENDED.md",
+          "sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+          "historical_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842"
+        },
+        {
+          "path": "next20/C2_COMPLETE.md",
+          "snapshot": "inputs/frozen/next20/C2_COMPLETE.md",
+          "sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+          "historical_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "S_ARC",
+      "proof_section_locators": []
+    },
+    {
+      "number": 31,
+      "id": "L_RHO_UP",
+      "sources": [
+        {
+          "path": "next16/PROOF.md",
+          "snapshot": "inputs/frozen/next16/PROOF.md",
+          "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+          "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944"
+        },
+        {
+          "path": "next19/WEIGHTED_PAIR.md",
+          "snapshot": "inputs/frozen/next19/WEIGHTED_PAIR.md",
+          "sha256": "b2b08d971fdc907222d0a5cc3172bd8ba3b237862a73ccbe54c33062c73c52bb",
+          "historical_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_RHO_UP",
+      "proof_section_locators": []
+    },
+    {
+      "number": 32,
+      "id": "L_M2",
+      "sources": [
+        {
+          "path": "next16/PROOF.md",
+          "snapshot": "inputs/frozen/next16/PROOF.md",
+          "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+          "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_M2",
+      "proof_section_locators": []
+    },
+    {
+      "number": 33,
+      "id": "L_WEIGHTED_EARLY",
+      "sources": [
+        {
+          "path": "next19/WEIGHTED_EARLY.md",
+          "snapshot": "inputs/frozen/next19/WEIGHTED_EARLY.md",
+          "sha256": "4ae0ae0f60fe31a037a298db1334c341a7ec464a8e39564c28632e012bcca391",
+          "historical_sha256": "2a47c1f378aa6b522edc167dfb5bc28ba24ddd0f97b6dc84dcaec6cc6cc457bc"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_WEIGHTED_EARLY",
+      "proof_section_locators": []
+    },
+    {
+      "number": 34,
+      "id": "L_COUNT",
+      "sources": [
+        {
+          "path": "next19/CONTACT_COUNT_CORRECTED.md",
+          "snapshot": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md",
+          "sha256": "b83b6d271752cb10d6437ade960c214ab24061a8842cbe856bcb085024364943",
+          "historical_sha256": "15a3187c043c2f9b5dc331e33ebe14f446cb1acde6192e6298e2611ecd42cab4"
+        },
+        {
+          "path": "next19/ALL_INTERVAL_RIGIDITY.md",
+          "snapshot": "inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+          "sha256": "80290793d4f2c3ee810bcc4028b5947e0085fb4bb129df72202376bfca8ee9e1",
+          "historical_sha256": "79f8ad41b068d604dbc82e67b5beb580689d2e6b649f7a6656955667ccdf2e9c"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_COUNT",
+      "proof_section_locators": []
+    },
+    {
+      "number": 35,
+      "id": "L_GEOMETRY",
+      "sources": [
+        {
+          "path": "next19/R3_SMALL_RADIUS.md",
+          "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+          "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+          "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_GEOMETRY",
+      "proof_section_locators": []
+    },
+    {
+      "number": 36,
+      "id": "L_RANKED",
+      "sources": [
+        {
+          "path": "next19/RANKED_PAIR_ENVELOPE.md",
+          "snapshot": "inputs/frozen/next19/RANKED_PAIR_ENVELOPE.md",
+          "sha256": "c5ab99e62f74299d080d8839de56a7bda63330afb002f6266d18003ab74ae5bd",
+          "historical_sha256": "43c41777f06c560637d2e5c0c769ae29b363c1067d5d452b322f31f6dc7121a7"
+        },
+        {
+          "path": "next19/R3_SMALL_RADIUS.md",
+          "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+          "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+          "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_RANKED",
+      "proof_section_locators": []
+    },
+    {
+      "number": 37,
+      "id": "L_SMALL_RADIUS",
+      "sources": [
+        {
+          "path": "next19/R2_SMALL_RADIUS.md",
+          "snapshot": "inputs/frozen/next19/R2_SMALL_RADIUS.md",
+          "sha256": "1cc61394ac23c823444d5598978eb5421bf86dc4020d807cec01a725884f87ec",
+          "historical_sha256": "e499ff3174a315c76c59cb89a83121d25a89dc3d83b9de6a06cff858af984fee"
+        },
+        {
+          "path": "next19/R3_SMALL_RADIUS.md",
+          "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+          "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+          "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_SMALL_RADIUS",
+      "proof_section_locators": []
+    },
+    {
+      "number": 38,
+      "id": "L_INTERVAL",
+      "sources": [
+        {
+          "path": "next19/INTERVAL_CONTACT.md",
+          "snapshot": "inputs/frozen/next19/INTERVAL_CONTACT.md",
+          "sha256": "60a1f9883529452ffbf46fb528bca3408aee1336ad2e57aff3a8883ee13a2ac7",
+          "historical_sha256": "0a35af5664b36c5999b2b4a954f287e960b25eff34cca6560753366e8bd3fc64"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_INTERVAL",
+      "proof_section_locators": []
+    },
+    {
+      "number": 39,
+      "id": "L_ONE_VACANCY",
+      "sources": [
+        {
+          "path": "next19/ONE_VACANCY_COMPLETE.md",
+          "snapshot": "inputs/frozen/next19/ONE_VACANCY_COMPLETE.md",
+          "sha256": "e4269db656cf112d69b70c331971a1b7d16bbb00cbf53fc5446da0e2e9a97a9e",
+          "historical_sha256": "7cc0bd412bd9dd2e9d6ddc512a7647c83a091bf52da366588aaa42e49cf460da"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_ONE_VACANCY",
+      "proof_section_locators": []
+    },
+    {
+      "number": 40,
+      "id": "L_DEFECT",
+      "sources": [
+        {
+          "path": "next19/DEFECT_EXIT.md",
+          "snapshot": "inputs/frozen/next19/DEFECT_EXIT.md",
+          "sha256": "2ab220065da6055d8859ddadbdc6926731dda6303c4bdaa32ab529b9ac51725c",
+          "historical_sha256": "7d2f661a95cc06c1a8f44ad8a9d654af68378f48902ef6ae542eed792961c03b"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_DEFECT",
+      "proof_section_locators": []
+    },
+    {
+      "number": 41,
+      "id": "L_DEFICIT",
+      "sources": [
+        {
+          "path": "next19/DEFICIT_WINDOW.md",
+          "snapshot": "inputs/frozen/next19/DEFICIT_WINDOW.md",
+          "sha256": "15e86f3025548b4c9b4a77acd66f0176fc015568b6163b156d9798434cefe3ff",
+          "historical_sha256": "e34ab03ab6330619b81ae3d6e5dba612a058757a638d80ba313f53880ac5cb14"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_DEFICIT",
+      "proof_section_locators": []
+    },
+    {
+      "number": 42,
+      "id": "L_OVERLAP",
+      "sources": [
+        {
+          "path": "next19/OVERLAP_WINDOW.md",
+          "snapshot": "inputs/frozen/next19/OVERLAP_WINDOW.md",
+          "sha256": "40fbc32f19adef3fc3db69f203672d4c49a451a6d6b55bc1de6294ce357a4230",
+          "historical_sha256": "1561e1b9bb9e6c2724bebce17f8f96273351291523e39a8a2248e18bbebb5152"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_OVERLAP",
+      "proof_section_locators": []
+    },
+    {
+      "number": 43,
+      "id": "L_ORBIT",
+      "sources": [
+        {
+          "path": "next19/ORBIT_DENSITY_CONTACT.md",
+          "snapshot": "inputs/frozen/next19/ORBIT_DENSITY_CONTACT.md",
+          "sha256": "9b91d46fa638bd6ec7bfa33c706f075d4a58afd33f6be96614f68e8816297621",
+          "historical_sha256": "16f70c50dd65bd8e2e01e72b8418f42718ef15019b30928e776e6ba279f18fae"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_ORBIT",
+      "proof_section_locators": []
+    },
+    {
+      "number": 44,
+      "id": "L_REVERSE",
+      "sources": [
+        {
+          "path": "next19/REVERSE_CHAIN_CONTACT.md",
+          "snapshot": "inputs/frozen/next19/REVERSE_CHAIN_CONTACT.md",
+          "sha256": "ebad5f5750bb1d8429fb7c5108845440e06f588b790f3a479d987012408f64a4",
+          "historical_sha256": "9968fd08f8d780a9591a684781ef6fa019b81a582f29b510f4e77041dcc0ffd0"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_REVERSE",
+      "proof_section_locators": []
+    },
+    {
+      "number": 45,
+      "id": "L_REVERSE_TAIL",
+      "sources": [
+        {
+          "path": "next19/TWO_ROOT_REVERSE_CONTACT.md",
+          "snapshot": "inputs/frozen/next19/TWO_ROOT_REVERSE_CONTACT.md",
+          "sha256": "9588c36dfdec05317890149ec3a949f8fddbdebc62dc8b2717773fcbe3ff569c",
+          "historical_sha256": "20083b084ac549840602d1394771a318a2c537fff4a9004380423bd6a960c17f"
+        },
+        {
+          "path": "next19/SINGLETON_EQUALITY_REVERSE.md",
+          "snapshot": "inputs/frozen/next19/SINGLETON_EQUALITY_REVERSE.md",
+          "sha256": "899ef696b18835e67262f29a7bb6aecde0b750cf026d0b95e316f45cdad202a0",
+          "historical_sha256": "fc0ed4836749c2badee5029b31aaa92d66d84986f560451d75e001fb875db883"
+        },
+        {
+          "path": "next19/MARGIN_EQUALITY_REVERSE.md",
+          "snapshot": "inputs/frozen/next19/MARGIN_EQUALITY_REVERSE.md",
+          "sha256": "3130100c3116fd8057b78cdfae7cfb4a29cffdac1c2b12e08c4b0475bb56d5b0",
+          "historical_sha256": "d871390bad0473301c949775189b1a6ebca50fe1e2a0e8858a435cb6b6f9677f"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_REVERSE_TAIL",
+      "proof_section_locators": []
+    },
+    {
+      "number": 46,
+      "id": "L_Y_PERIODIC",
+      "sources": [
+        {
+          "path": "next19/PERIODIC_Y.md",
+          "snapshot": "inputs/frozen/next19/PERIODIC_Y.md",
+          "sha256": "969c5ec6bb15725fdfe7a9b5d4341d6dfc9a138f02cc1ace2e1491ad326b5c3b",
+          "historical_sha256": "848f98abdc924b348f05cbbbd5a8a552d790c9bc6c988abedb77ed3e29b8c138"
+        }
+      ],
+      "canonical_snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+      "canonical_section": "判定式（順序固定）",
+      "canonical_id": "L_Y_PERIODIC",
+      "proof_section_locators": []
+    }
+  ],
+  "additional_predicates": {
+    "J_E": "inputs/frozen/next21/E_TAIL_PAIR.md",
+    "J_BAND": "inputs/frozen/next21/R2_A_HALF_BAND.md",
+    "J_V": "inputs/frozen/next21/EE_PHASE_GATE.md",
+    "J_RELAY": "inputs/frozen/next21/EE_PHASE_GATE.md",
+    "T_same": "inputs/frozen/next22/TRUE_PR.md"
+  },
+  "technical_supplement_version": "1.1"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_HISTORICAL_CORRECTION",
+  "correct_original_authors": [
+    "Andrzej Kisielewicz",
+    "Jakub Kowalski",
+    "Marek Szykuła"
+  ],
+  "primary_source": "https://arxiv.org/abs/1607.04025v1",
+  "checked_date": "2026-11-05",
+  "current_paper_and_summaries_correct": true,
+  "historical_false_attribution": [
+    {
+      "path": "inputs/frozen/README.md",
+      "line": 10,
+      "correction": "Kisielewicz-Kowalski-Szykuła; see HISTORICAL-SOURCE-NOTES.md",
+      "immutable": true
+    }
+  ],
+  "corrective_historical_quote": [
+    {
+      "path": "inputs/frozen/novelty-2026-11-05/REPORT.md",
+      "line": 13
+    }
+  ],
+  "frozen_bytes_changed": true,
+  "edition_note": "Public evidence edition: attribution error remains documented; source fingerprints and editorial changes are in SOURCE-EDITION.json."
+}

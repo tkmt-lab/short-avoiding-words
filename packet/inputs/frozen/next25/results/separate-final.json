@@ -1,0 +1,453 @@
+{
+  "verdict": "PASS_SEPARATE_BOUNDARIES_AND_MODELS",
+  "m14_no_remaining_cores": true,
+  "m15_remaining_core_closed": {
+    "m": 15,
+    "core": [
+      8,
+      5,
+      13,
+      1,
+      10,
+      12
+    ],
+    "condition": "L_WEIGHTED_EARLY",
+    "j": 1,
+    "k": 1,
+    "shifted": [
+      4,
+      11,
+      12
+    ],
+    "T_contact": [
+      12
+    ],
+    "A_E": 9,
+    "taus": {
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "6": 6,
+      "7": 7,
+      "9": 9,
+      "11": 3,
+      "14": 3
+    },
+    "prefix_cost": 2,
+    "threshold": 6,
+    "independent_of_E_permutation": true
+  },
+  "numeric_m28_no_remaining_cores": true,
+  "rare_case_checks": {
+    "J_E": 453,
+    "remaining_core": 1
+  },
+  "numeric_prefix_checks": 1000,
+  "numeric_refined_minimum": {
+    "minimum_m": 29,
+    "models": [
+      {
+        "m": 29,
+        "d": 8,
+        "Delta": 3,
+        "theta": 1,
+        "r": 4,
+        "l": 4,
+        "L": 5,
+        "e": 16,
+        "g": 13,
+        "p": 11,
+        "c": 4,
+        "eta": 0,
+        "Q_theta": 10
+      },
+      {
+        "m": 29,
+        "d": 8,
+        "Delta": 3,
+        "theta": 1,
+        "r": 4,
+        "l": 4,
+        "L": 5,
+        "e": 16,
+        "g": 13,
+        "p": 12,
+        "c": 5,
+        "eta": 0,
+        "Q_theta": 10
+      }
+    ],
+    "counts_by_m": {
+      "29": 2
+    },
+    "system": "numeric necessary-condition relaxation with cycle budget; not exact R_new"
+  },
+  "rational_certificates": {
+    "identities": [
+      {
+        "id": "same_blocked_cycle",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "same_unblocked_cycle",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "different_cycles",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "cycle_to_integer_budget",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "F_cycle_budget",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "L_cycle_budget",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "L_Delta_ge_4_m_ge_28",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      },
+      {
+        "id": "basic_m_ge_3Delta8",
+        "exact_identity": true,
+        "nonnegative_multipliers": true
+      }
+    ],
+    "integer_steps": [
+      "2*(e-2d+q)+eps>=0, integer e-2d+q and eps in {0,1} imply e-2d+q>=0",
+      "q=floor(Delta/2), Delta=2q+eps, eps in {0,1}",
+      "F: q>=6 implies Delta>=12",
+      "L with Delta=3: 2d>=15 and integer d imply d>=8 and m>=29"
+    ],
+    "scope": "conditional linear combinations and explicit integer rounding, not an encoding of every R_new predicate"
+  },
+  "models": [
+    {
+      "name": "eta_minus_m14",
+      "a": [
+        2,
+        6,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        4
+      ],
+      "assumptions": {
+        "rank": 13,
+        "preimage_special": [
+          3,
+          5,
+          7
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 105,
+        "r": 2,
+        "l": 3,
+        "L": 3,
+        "e": 6
+      },
+      "length": 8,
+      "word": "abababaa",
+      "excluded_by": "K4",
+      "residual_member": false
+    },
+    {
+      "name": "numeric_m28_same_blocked",
+      "a": [
+        20,
+        2,
+        3,
+        0,
+        8,
+        6,
+        11,
+        27,
+        26,
+        10,
+        23,
+        0,
+        7,
+        4,
+        13,
+        14,
+        17,
+        15,
+        16,
+        18,
+        1,
+        19,
+        21,
+        0,
+        25,
+        22,
+        24,
+        9,
+        5
+      ],
+      "assumptions": {
+        "rank": 27,
+        "preimage_special": [
+          3,
+          11,
+          23
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 406,
+        "r": 4,
+        "l": 4,
+        "L": 6,
+        "e": 14
+      },
+      "length": 9,
+      "word": "aabaababa",
+      "excluded_by": "K4",
+      "residual_member": false
+    },
+    {
+      "name": "numeric_m28_different",
+      "a": [
+        20,
+        2,
+        3,
+        0,
+        8,
+        6,
+        11,
+        27,
+        18,
+        10,
+        23,
+        0,
+        7,
+        4,
+        13,
+        14,
+        26,
+        15,
+        24,
+        16,
+        1,
+        19,
+        21,
+        0,
+        17,
+        22,
+        25,
+        9,
+        5
+      ],
+      "assumptions": {
+        "rank": 27,
+        "preimage_special": [
+          3,
+          11,
+          23
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 406,
+        "r": 4,
+        "l": 4,
+        "L": 6,
+        "e": 14
+      },
+      "length": 9,
+      "word": "aabaababa",
+      "excluded_by": "K4",
+      "residual_member": false
+    },
+    {
+      "name": "refined_eta_minus_m16",
+      "a": [
+        2,
+        6,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        4
+      ],
+      "assumptions": {
+        "rank": 15,
+        "preimage_special": [
+          3,
+          5,
+          7
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 136,
+        "r": 2,
+        "l": 3,
+        "L": 3,
+        "e": 8
+      },
+      "length": 8,
+      "word": "abababaa",
+      "excluded_by": "K4",
+      "residual_member": false
+    },
+    {
+      "name": "refined_numeric_m29",
+      "a": [
+        21,
+        2,
+        4,
+        8,
+        0,
+        6,
+        12,
+        9,
+        24,
+        25,
+        3,
+        10,
+        0,
+        28,
+        11,
+        14,
+        17,
+        15,
+        16,
+        18,
+        19,
+        1,
+        20,
+        22,
+        26,
+        0,
+        23,
+        27,
+        7,
+        5
+      ],
+      "assumptions": {
+        "rank": 28,
+        "preimage_special": [
+          4,
+          12,
+          25
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 435,
+        "r": 4,
+        "l": 4,
+        "L": 5,
+        "e": 16
+      },
+      "length": 8,
+      "word": "aaaababa",
+      "excluded_by": "K4",
+      "residual_member": false
+    },
+    {
+      "name": "unbounded_numeric_family_d12",
+      "a": [
+        32,
+        2,
+        7,
+        19,
+        43,
+        6,
+        39,
+        0,
+        12,
+        3,
+        8,
+        10,
+        31,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        0,
+        4,
+        24,
+        21,
+        22,
+        18,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        36,
+        1,
+        33,
+        34,
+        35,
+        30,
+        37,
+        38,
+        0,
+        40,
+        41,
+        42,
+        5,
+        9
+      ],
+      "assumptions": {
+        "rank": 43,
+        "preimage_special": [
+          7,
+          19,
+          39
+        ],
+        "strongly_connected": true,
+        "synchronizing": true,
+        "checked_pairs": 990,
+        "r": 4,
+        "l": 4,
+        "L": 6,
+        "e": 30
+      },
+      "length": 8,
+      "word": "aaabbbaa",
+      "excluded_by": "K4",
+      "residual_member": false
+    }
+  ],
+  "model_count": 6,
+  "exact_R_new_minimum": "UNRESOLVED",
+  "general_O3": "UNRESOLVED",
+  "general_OPEN_count": 1,
+  "cpu_s": 0.42584500000000003,
+  "independent_agent_review": false
+}

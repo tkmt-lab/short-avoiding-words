@@ -1,0 +1,37 @@
+{
+  "status": "candidate",
+  "work_type": "paper",
+  "title_en": "Short avoiding words for binary automata with a fixed state and a cyclic complement",
+  "title_ja": "一点を固定し残りを巡回する二文字オートマトンの短い回避語",
+  "doi": null,
+  "entry": {
+    "repo": "tkmt-lab/short-avoiding-words",
+    "dir": "short-avoiding-words",
+    "claims": "claims.json",
+    "work_type": "paper",
+    "agents": [
+      "AGENTS.md"
+    ],
+    "commands": [
+      [
+        "README.md",
+        "Reproduce the bounded checks",
+        "."
+      ]
+    ],
+    "paper_source": "paper.tex",
+    "statement_files": [
+      "formal/Challenge.lean"
+    ],
+    "comparator_alias": {},
+    "comparator_quotes": [],
+    "comparator_records": {},
+    "not_claimed_en": null,
+    "not_claimed_claims_json": true,
+    "claim_text_field": false
+  },
+  "integration_note": "Candidate metadata; no DOI is asserted. Lean material is retained as optional type-checked statements with unreviewed semantic correspondence and no proof.",
+  "formal_material_status": "retained optional statements; type-check only; semantic correspondence unreviewed",
+  "repository": "https://github.com/tkmt-lab/short-avoiding-words",
+  "planned_date": "2026-12-01"
+}

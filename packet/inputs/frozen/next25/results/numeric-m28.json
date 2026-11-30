@@ -1,0 +1,28 @@
+{
+  "kind": "minimum_numeric_relaxation_core_scan",
+  "m": 28,
+  "r": 4,
+  "l": 4,
+  "L": 6,
+  "e": 14,
+  "cores": 962357760,
+  "expected": 962357760,
+  "complete": true,
+  "K4": 962357760,
+  "K5": 0,
+  "J_E": 0,
+  "survivors": 0,
+  "fingerprint_sum": "3902964609012462592",
+  "fingerprint_xor": "16763119769907767296",
+  "stop_reason": "",
+  "cpu_s": 35.71,
+  "first_1000": {
+    "K4": 1000,
+    "K5": 0,
+    "J_E": 0,
+    "survivors": 0,
+    "fingerprint_sum": "14058606044988125254",
+    "fingerprint_xor": "98269953262718748"
+  },
+  "general_O3": "UNRESOLVED"
+}

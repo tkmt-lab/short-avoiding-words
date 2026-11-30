@@ -1,0 +1,198 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2608.24245",
+    "file": "cache/survey-2026-abs.html",
+    "at": "2026-11-04T15:47:38.256690+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2608.24245",
+    "size": 41002,
+    "sha256": "abb784d4ff960b1d3039bea8120a14e207c8d385c2e61415edbcb5f50afa8e82"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2608.24245",
+    "file": "cache/survey-2026.pdf",
+    "at": "2026-11-04T15:47:38.539913+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2608.24245",
+    "size": 499748,
+    "sha256": "62fcce9693c7e44f209f65c95939c48a08d5cf035627ffe67f56b7da59889208"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol202-mfcs2021/LIPIcs.MFCS.2021.46/LIPIcs.MFCS.2021.46.pdf",
+    "file": "cache/lower-2021.pdf",
+    "at": "2026-11-04T15:47:41.898680+00:00",
+    "status": 200,
+    "final_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol202-mfcs2021/LIPIcs.MFCS.2021.46/LIPIcs.MFCS.2021.46.pdf",
+    "size": 708474,
+    "sha256": "0e0e43663ce925464d47dbb4aab41718cd6e674dbadb0f04c051eeebe80305f4"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol117-mfcs2018/LIPIcs.MFCS.2018.32/LIPIcs.MFCS.2018.32.pdf",
+    "file": "cache/preimage-2018.pdf",
+    "at": "2026-11-04T15:47:40.601045+00:00",
+    "status": 200,
+    "final_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol117-mfcs2018/LIPIcs.MFCS.2018.32/LIPIcs.MFCS.2018.32.pdf",
+    "size": 473337,
+    "sha256": "99f1ebb1d5e3652b7b1189f8fb41764fc942ca38112896029b677b163d150528"
+  },
+  {
+    "url": "https://arxiv.org/abs/1704.08233",
+    "file": "cache/preimage-abs.html",
+    "at": "2026-11-04T15:47:38.454638+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/1704.08233",
+    "size": 43533,
+    "sha256": "4a461c9d4b34bf3d1c11a04d952520fd6b3ba76e30288f3196f826edbf9c9cac"
+  },
+  {
+    "url": "https://arxiv.org/abs/1607.04025",
+    "file": "cache/kks-abs.html",
+    "at": "2026-11-04T15:49:46.407776+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/1607.04025",
+    "size": 41051,
+    "sha256": "547fc517e64222bd67c57f0ed506afd626ae899ddb1d2a379469caf4c49abf32"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1607.04025",
+    "file": "cache/kks.pdf",
+    "at": "2026-11-04T15:49:46.502301+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/1607.04025",
+    "size": 232261,
+    "sha256": "4c201fc568b9ae3a71ec49b7ee18c63bc1605b1cc2d7cc4fc15b5e96a99a1404"
+  },
+  {
+    "url": "https://arxiv.org/abs/1702.05455",
+    "file": "cache/upper-abs.html",
+    "at": "2026-11-04T15:49:46.404534+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/1702.05455",
+    "size": 43376,
+    "sha256": "1a84eb8d5e99d24ba5f2fc32a51827d972595b91626541c39de75cc4a8161f5e"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1702.05455",
+    "file": "cache/upper.pdf",
+    "at": "2026-11-04T15:49:46.505745+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/1702.05455",
+    "size": 361677,
+    "sha256": "2d5e55bf4879e7d7170c3b19f435b82989ce205a1fe757654d8565a76309a304"
+  },
+  {
+    "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=10005&what=fullteng",
+    "file": "cache/volkov-2022.pdf",
+    "at": "2026-11-04T15:49:50.940066+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "url": "https://arxiv.org/abs/2508.15655",
+    "file": "cache/reset-list-abs.html",
+    "at": "2026-11-04T15:50:41.503294+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2508.15655",
+    "size": 38815,
+    "sha256": "f46913e8f581de23f4a243230032c45718ada646cdc5b90dfb3a5d5d0a11308e"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2508.15655",
+    "file": "cache/reset-list.pdf",
+    "at": "2026-11-04T15:50:41.699503+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2508.15655",
+    "size": 680126,
+    "sha256": "da0923c738fe9a270eb89d50de16cd5fc3e523dc5be1c80bc95d1222e39644ec"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.19675",
+    "file": "cache/onecluster-2026-abs.html",
+    "at": "2026-11-04T15:50:41.505979+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2607.19675",
+    "size": 40672,
+    "sha256": "b9cbf8fab2425207217fd832a007ad19bf5b9ed9cf7eeac18faacbe4e22bc8e8"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2607.19675",
+    "file": "cache/onecluster-2026.pdf",
+    "at": "2026-11-04T15:50:42.610721+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2607.19675",
+    "size": 565778,
+    "sha256": "f3f5c6090c67acb3dc7b58de5802653a3ceedf5d0b541d5465bae4a0e91e19b8"
+  },
+  {
+    "url": "https://arxiv.org/abs/2108.03961",
+    "file": "cache/lower-2021-abs.html",
+    "at": "2026-11-04T15:50:41.561879+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2108.03961",
+    "size": 44163,
+    "sha256": "accaad9023d30a7250cb0e70609870cc82f8a27c8a620c8ce0c0b8b9cb7cf749",
+    "excluded_reason": "Incorrect guessed arXiv ID, unrelated author Kamal Aghazade; not evidence for the 2021 avoiding-threshold paper"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1704.08233v4",
+    "file": "cache/preimage-current.pdf",
+    "at": "2026-11-04T15:52:57.705009+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/1704.08233v4",
+    "size": 751161,
+    "sha256": "8638499addb53121fcf074e06e1018ebbb4bf9ef4fe132efa72f3f076274fc15"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol323-fsttcs2024/LIPIcs.FSTTCS.2024.34/LIPIcs.FSTTCS.2024.34.pdf",
+    "file": "cache/group-2024.pdf",
+    "at": "2026-11-04T15:53:00.708761+00:00",
+    "status": 200,
+    "final_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol323-fsttcs2024/LIPIcs.FSTTCS.2024.34/LIPIcs.FSTTCS.2024.34.pdf",
+    "size": 779400,
+    "sha256": "cd8981985b84293e384235522259524274b0e7b701dcb143e8441698a3e15072"
+  },
+  {
+    "url": "https://sites.google.com/a/cs.uni.wroc.pl/msz/",
+    "file": "cache/msz-home.html",
+    "at": "2026-11-04T15:52:58.587338+00:00",
+    "status": 200,
+    "final_url": "https://sites.google.com/a/cs.uni.wroc.pl/msz/",
+    "size": 180332,
+    "sha256": "ed45e90a3ab25794b52295783c9bee08214547be60aa5273c1a777a3e4cb778f"
+  },
+  {
+    "url": "https://www.mathnet.ru/eng/rm10005",
+    "file": "cache/volkov-2022.html",
+    "at": "2026-11-04T15:53:15.376421+00:00",
+    "status": 200,
+    "final_url": "https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=rm&paperid=10005&option_lang=eng",
+    "size": 680121,
+    "sha256": "bc1148720258532f792dcaec197b450e172cdd04d5ecef517c23456603fb88d3"
+  },
+  {
+    "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=10005&what=fullteng",
+    "file": "cache/volkov-2022-retry.pdf",
+    "at": "2026-11-04T15:53:29.237667+00:00",
+    "status": 200,
+    "final_url": "https://www.mathnet.ru/links/1b6037de3ac77af52bb477bf16569d22/rm10005_eng.pdf",
+    "size": 1599021,
+    "sha256": "78b5cd8c4de502d47a0da94f3d631dd855957f992022e1f30fd4e70ffa5e76ef"
+  },
+  {
+    "url": "https://www.uhk.cz/en/faculty-of-informatics-and-management/about-faculty/departments-and-units/department-of-informatics-and-quantitative-methods/staff",
+    "file": "cache/uhk-staff.html",
+    "at": "2026-11-04T15:55:41.651709+00:00",
+    "status": 200,
+    "final_url": "https://www.uhk.cz/en/faculty-of-informatics-and-management/about-faculty/departments-and-units/department-of-informatics-and-quantitative-methods/staff",
+    "size": 68524,
+    "sha256": "4c27bb7bb1e36e01a37d185a90b7d293d6fe2d6834a6981b6b6e2b102ba151c6"
+  },
+  {
+    "url": "https://ktiml.mff.cuni.cz/~vorel/",
+    "file": "cache/vorel-home.html",
+    "at": "2026-11-04T15:55:41.311223+00:00",
+    "status": 200,
+    "final_url": "https://ktiml.mff.cuni.cz/~vorel/",
+    "size": 2274,
+    "sha256": "16d545d01a4791d348ff0512727927c7621dbab12e407adc2a4a66e4b96a658d"
+  }
+]

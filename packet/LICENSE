@@ -1,0 +1,16 @@
+Copyright 2026 Tatsuhiko Takimoto.
+
+Project-owned source code (verify.py, formal source files, and CI configuration)
+is licensed under Apache License 2.0; see Apache-2.0.txt.
+
+Original manuscript, documentation, mathematical source notes, claim descriptions,
+and project-generated verification records are licensed under Creative Commons
+Attribution 4.0 International; see CC-BY-4.0.txt.
+
+The grants apply only to rights held in these project contributions. They do not
+relicense cited third-party articles, software, names, or independently held rights.
+External cited papers and third-party programs are not bundled. Source URLs and
+attribution are given in README.md and the paper bibliography.
+
+This packet contains no proof certificate for the arbitrary-size theorem. License
+permissions do not alter its mathematical scope or verification status.

@@ -1,0 +1,883 @@
+[
+  {
+    "predicate": 1,
+    "id": "K1",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 2,
+    "id": "K2",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 3,
+    "id": "K3",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 4,
+    "id": "K4",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 5,
+    "id": "K5",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 6,
+    "id": "K6",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 7,
+    "id": "K7",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 8,
+    "id": "K8",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 9,
+    "id": "K9",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 10,
+    "id": "K10",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 11,
+    "id": "K11",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 12,
+    "id": "K12",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 13,
+    "id": "K13",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 14,
+    "id": "K14",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 15,
+    "id": "K15",
+    "sources": [
+      {
+        "path": "next20/LOW_C2_ROOT_GATE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "11d2478d3bd8ad65ae6018e165ba1bf630643c44",
+        "snapshot": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+        "bytes": 5916,
+        "sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+        "historical_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b",
+        "historical_bytes": 5652,
+        "historical_blob_oid": "a886ffb4c6121ef5793559f3dd1b800f975831c6"
+      }
+    ]
+  },
+  {
+    "predicate": 16,
+    "id": "K16",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 17,
+    "id": "K17",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 18,
+    "id": "K18",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 19,
+    "id": "K19",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 20,
+    "id": "K20",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 21,
+    "id": "K21",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 22,
+    "id": "K22",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 23,
+    "id": "K23",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 24,
+    "id": "K24",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 25,
+    "id": "K25",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 26,
+    "id": "K26",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 27,
+    "id": "K27",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 28,
+    "id": "K28",
+    "sources": [
+      {
+        "path": "next20/RESIDUAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/RESIDUAL.md",
+        "bytes": 19465,
+        "sha256": "220d0a00593cb72f0fd9e83617f3e48ea95186dc65c72c991689e1b0799509b9",
+        "historical_sha256": "9a46c3e2060f7910930c8ab0d1550ba1d33e516180dc52c129132e79aa760afb",
+        "historical_bytes": 19261,
+        "historical_blob_oid": "86f083afea851076f368668e3804c66307d4f578"
+      }
+    ]
+  },
+  {
+    "predicate": 29,
+    "id": "S_SHORT",
+    "sources": [
+      {
+        "path": "next19/SHORT_ROOT_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d25e6f78f87729bc4cc2cde5b4ee9d0674094d65",
+        "snapshot": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+        "bytes": 2083,
+        "sha256": "0485823457cee0afd7fb0af48fbc29c8f0b7f2f2148098064255caeae41b6f3f",
+        "historical_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688",
+        "historical_bytes": 1865,
+        "historical_blob_oid": "40039c3ec04c0cbf08d470141bf3446c6d11314a"
+      }
+    ]
+  },
+  {
+    "predicate": 30,
+    "id": "S_ARC",
+    "sources": [
+      {
+        "path": "next19/OPPOSITE_SHORT_ARC.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "087d08f1e8ecc338f9e9bcfd4d2931c52f8702cf",
+        "snapshot": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md",
+        "bytes": 5724,
+        "sha256": "034dd41008b4ecaa50292a93c454a706975289b7ede0f79ba1ee69f5770aadcf",
+        "historical_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810",
+        "historical_bytes": 5492,
+        "historical_blob_oid": "4439969efd1fed50296cc41f91caf6ab56975761"
+      },
+      {
+        "path": "next19/AP_GATE_DEFICIT_COUNT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "a5b3c09f1e7e38d89382251883040b910382b163",
+        "snapshot": "inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md",
+        "bytes": 8467,
+        "sha256": "7e595473ecf7248e8ca8a658e66c9c392076b9cbc257c2c884012dc4d2af617f",
+        "historical_sha256": "18a2307a191b934a903dd84fac52e5e09711875e7e0174954b0d48abadfa511d",
+        "historical_bytes": 8236,
+        "historical_blob_oid": "4a56e054a65eb3c9b7de07a57515e69b8b267367"
+      },
+      {
+        "path": "next20/C1_EXTENDED.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "488cd6c99c6a38375e2790efd14ac89a91400e92",
+        "snapshot": "inputs/frozen/next20/C1_EXTENDED.md",
+        "bytes": 5379,
+        "sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+        "historical_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842",
+        "historical_bytes": 5115,
+        "historical_blob_oid": "bbaca1ec7e0cf22d7df945432a027811bd31c4ed"
+      },
+      {
+        "path": "next20/C2_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95",
+        "snapshot": "inputs/frozen/next20/C2_COMPLETE.md",
+        "bytes": 4952,
+        "sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+        "historical_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a",
+        "historical_bytes": 4703,
+        "historical_blob_oid": "d0331e4aab0790e9451f45af83e5b5442cd4523d"
+      }
+    ]
+  },
+  {
+    "predicate": 31,
+    "id": "L_RHO_UP",
+    "sources": [
+      {
+        "path": "next16/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "aef1e10c7c239ce9a1b5b2830fe01fc0c803e99e",
+        "snapshot": "inputs/frozen/next16/PROOF.md",
+        "bytes": 32928,
+        "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+        "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+        "historical_bytes": 32635,
+        "historical_blob_oid": "91a338c8cc230280a81466c241e1c29110b52f55"
+      },
+      {
+        "path": "next19/WEIGHTED_PAIR.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "eef0f4b981b2b417ec504260ce3676ff15f070cd",
+        "snapshot": "inputs/frozen/next19/WEIGHTED_PAIR.md",
+        "bytes": 3222,
+        "sha256": "b2b08d971fdc907222d0a5cc3172bd8ba3b237862a73ccbe54c33062c73c52bb",
+        "historical_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835",
+        "historical_bytes": 2958,
+        "historical_blob_oid": "e09459524be98435a7a99566b09a75ca6ab741af"
+      }
+    ]
+  },
+  {
+    "predicate": 32,
+    "id": "L_M2",
+    "sources": [
+      {
+        "path": "next16/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "aef1e10c7c239ce9a1b5b2830fe01fc0c803e99e",
+        "snapshot": "inputs/frozen/next16/PROOF.md",
+        "bytes": 32928,
+        "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+        "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+        "historical_bytes": 32635,
+        "historical_blob_oid": "91a338c8cc230280a81466c241e1c29110b52f55"
+      }
+    ]
+  },
+  {
+    "predicate": 33,
+    "id": "L_WEIGHTED_EARLY",
+    "sources": [
+      {
+        "path": "next19/WEIGHTED_EARLY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "ac57f8f7dfa98591bf9cd0fb53975ea856816875",
+        "snapshot": "inputs/frozen/next19/WEIGHTED_EARLY.md",
+        "bytes": 4746,
+        "sha256": "4ae0ae0f60fe31a037a298db1334c341a7ec464a8e39564c28632e012bcca391",
+        "historical_sha256": "2a47c1f378aa6b522edc167dfb5bc28ba24ddd0f97b6dc84dcaec6cc6cc457bc",
+        "historical_bytes": 4494,
+        "historical_blob_oid": "4c0b3f9bcfc4a5a00fee462ad7bbf4d28d23082f"
+      }
+    ]
+  },
+  {
+    "predicate": 34,
+    "id": "L_COUNT",
+    "sources": [
+      {
+        "path": "next19/CONTACT_COUNT_CORRECTED.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ceca388471e0082c450407886acda464a6ba37f",
+        "snapshot": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md",
+        "bytes": 9678,
+        "sha256": "b83b6d271752cb10d6437ade960c214ab24061a8842cbe856bcb085024364943",
+        "historical_sha256": "15a3187c043c2f9b5dc331e33ebe14f446cb1acde6192e6298e2611ecd42cab4",
+        "historical_bytes": 9414,
+        "historical_blob_oid": "a45adcefcd19d96e3c391a454b88ff99739d10cf"
+      },
+      {
+        "path": "next19/ALL_INTERVAL_RIGIDITY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ceca388471e0082c450407886acda464a6ba37f",
+        "snapshot": "inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+        "bytes": 10215,
+        "sha256": "80290793d4f2c3ee810bcc4028b5947e0085fb4bb129df72202376bfca8ee9e1",
+        "historical_sha256": "79f8ad41b068d604dbc82e67b5beb580689d2e6b649f7a6656955667ccdf2e9c",
+        "historical_bytes": 10044,
+        "historical_blob_oid": "f5ad6fbd1a75bfac8d791e4f6fa22994b5d1670c"
+      }
+    ]
+  },
+  {
+    "predicate": 35,
+    "id": "L_GEOMETRY",
+    "sources": [
+      {
+        "path": "next19/R3_SMALL_RADIUS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "6ee7ce40b71e1256fa93d5681591de0401db377a",
+        "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+        "bytes": 8814,
+        "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+        "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851",
+        "historical_bytes": 8624,
+        "historical_blob_oid": "666707b0428492ba7b34f971879d82777387d673"
+      }
+    ]
+  },
+  {
+    "predicate": 36,
+    "id": "L_RANKED",
+    "sources": [
+      {
+        "path": "next19/RANKED_PAIR_ENVELOPE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d793fa2971bd452137cfaed53a03bea75e72959d",
+        "snapshot": "inputs/frozen/next19/RANKED_PAIR_ENVELOPE.md",
+        "bytes": 9811,
+        "sha256": "c5ab99e62f74299d080d8839de56a7bda63330afb002f6266d18003ab74ae5bd",
+        "historical_sha256": "43c41777f06c560637d2e5c0c769ae29b363c1067d5d452b322f31f6dc7121a7",
+        "historical_bytes": 9558,
+        "historical_blob_oid": "84c69e05b532221add3e87b7f6594871401e7114"
+      },
+      {
+        "path": "next19/R3_SMALL_RADIUS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "6ee7ce40b71e1256fa93d5681591de0401db377a",
+        "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+        "bytes": 8814,
+        "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+        "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851",
+        "historical_bytes": 8624,
+        "historical_blob_oid": "666707b0428492ba7b34f971879d82777387d673"
+      }
+    ]
+  },
+  {
+    "predicate": 37,
+    "id": "L_SMALL_RADIUS",
+    "sources": [
+      {
+        "path": "next19/R2_SMALL_RADIUS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "6ee7ce40b71e1256fa93d5681591de0401db377a",
+        "snapshot": "inputs/frozen/next19/R2_SMALL_RADIUS.md",
+        "bytes": 6438,
+        "sha256": "1cc61394ac23c823444d5598978eb5421bf86dc4020d807cec01a725884f87ec",
+        "historical_sha256": "e499ff3174a315c76c59cb89a83121d25a89dc3d83b9de6a06cff858af984fee",
+        "historical_bytes": 6292,
+        "historical_blob_oid": "3f6a90662e66c5d00e26f90ed2b37f903dc20146"
+      },
+      {
+        "path": "next19/R3_SMALL_RADIUS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "6ee7ce40b71e1256fa93d5681591de0401db377a",
+        "snapshot": "inputs/frozen/next19/R3_SMALL_RADIUS.md",
+        "bytes": 8814,
+        "sha256": "7d74abb6439681383ef19788a3e6777c1d0b382055a72527868f55aaaec850ec",
+        "historical_sha256": "8894d3d29bf4dc4e0c99b6b748a1c39879df86551ba8de3ff264642a53266851",
+        "historical_bytes": 8624,
+        "historical_blob_oid": "666707b0428492ba7b34f971879d82777387d673"
+      }
+    ]
+  },
+  {
+    "predicate": 38,
+    "id": "L_INTERVAL",
+    "sources": [
+      {
+        "path": "next19/INTERVAL_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "ac57f8f7dfa98591bf9cd0fb53975ea856816875",
+        "snapshot": "inputs/frozen/next19/INTERVAL_CONTACT.md",
+        "bytes": 6973,
+        "sha256": "60a1f9883529452ffbf46fb528bca3408aee1336ad2e57aff3a8883ee13a2ac7",
+        "historical_sha256": "0a35af5664b36c5999b2b4a954f287e960b25eff34cca6560753366e8bd3fc64",
+        "historical_bytes": 6709,
+        "historical_blob_oid": "92cf3ba0125c59d3a21307856827ed543c51cafa"
+      }
+    ]
+  },
+  {
+    "predicate": 39,
+    "id": "L_ONE_VACANCY",
+    "sources": [
+      {
+        "path": "next19/ONE_VACANCY_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "819c1b8849b3472fabce27099933469a9bbbe753",
+        "snapshot": "inputs/frozen/next19/ONE_VACANCY_COMPLETE.md",
+        "bytes": 8264,
+        "sha256": "e4269db656cf112d69b70c331971a1b7d16bbb00cbf53fc5446da0e2e9a97a9e",
+        "historical_sha256": "7cc0bd412bd9dd2e9d6ddc512a7647c83a091bf52da366588aaa42e49cf460da",
+        "historical_bytes": 8004,
+        "historical_blob_oid": "3601d35de601ed60ebd92e9a12469a2be5a39919"
+      }
+    ]
+  },
+  {
+    "predicate": 40,
+    "id": "L_DEFECT",
+    "sources": [
+      {
+        "path": "next19/DEFECT_EXIT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "c976a67f25f23bf6f73f9c425eaac58d57972207",
+        "snapshot": "inputs/frozen/next19/DEFECT_EXIT.md",
+        "bytes": 5247,
+        "sha256": "2ab220065da6055d8859ddadbdc6926731dda6303c4bdaa32ab529b9ac51725c",
+        "historical_sha256": "7d2f661a95cc06c1a8f44ad8a9d654af68378f48902ef6ae542eed792961c03b",
+        "historical_bytes": 4983,
+        "historical_blob_oid": "2bf0507fa035d306b70287b5f2971ee0f05435f0"
+      }
+    ]
+  },
+  {
+    "predicate": 41,
+    "id": "L_DEFICIT",
+    "sources": [
+      {
+        "path": "next19/DEFICIT_WINDOW.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "89d936b4adaeeddecf6406bb2db20355bf6d978b",
+        "snapshot": "inputs/frozen/next19/DEFICIT_WINDOW.md",
+        "bytes": 6347,
+        "sha256": "15e86f3025548b4c9b4a77acd66f0176fc015568b6163b156d9798434cefe3ff",
+        "historical_sha256": "e34ab03ab6330619b81ae3d6e5dba612a058757a638d80ba313f53880ac5cb14",
+        "historical_bytes": 6138,
+        "historical_blob_oid": "bcca91e7130e02391fe136933c298cbd0cbc85aa"
+      }
+    ]
+  },
+  {
+    "predicate": 42,
+    "id": "L_OVERLAP",
+    "sources": [
+      {
+        "path": "next19/OVERLAP_WINDOW.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "ffb6f5bf7c9f44005825cb4a7e26af1d4026aadc",
+        "snapshot": "inputs/frozen/next19/OVERLAP_WINDOW.md",
+        "bytes": 6174,
+        "sha256": "40fbc32f19adef3fc3db69f203672d4c49a451a6d6b55bc1de6294ce357a4230",
+        "historical_sha256": "1561e1b9bb9e6c2724bebce17f8f96273351291523e39a8a2248e18bbebb5152",
+        "historical_bytes": 5936,
+        "historical_blob_oid": "40ea76151b2580cac5565a48739ccd7cd2565a61"
+      }
+    ]
+  },
+  {
+    "predicate": 43,
+    "id": "L_ORBIT",
+    "sources": [
+      {
+        "path": "next19/ORBIT_DENSITY_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "28ecf45d5c0206325731d3efe6f56a4d8163cb84",
+        "snapshot": "inputs/frozen/next19/ORBIT_DENSITY_CONTACT.md",
+        "bytes": 7663,
+        "sha256": "9b91d46fa638bd6ec7bfa33c706f075d4a58afd33f6be96614f68e8816297621",
+        "historical_sha256": "16f70c50dd65bd8e2e01e72b8418f42718ef15019b30928e776e6ba279f18fae",
+        "historical_bytes": 7459,
+        "historical_blob_oid": "196a365fb9e949e2fdf5c26ab0a957edc24d9170"
+      }
+    ]
+  },
+  {
+    "predicate": 44,
+    "id": "L_REVERSE",
+    "sources": [
+      {
+        "path": "next19/REVERSE_CHAIN_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "1bbdea91e1c4603e63fc74ecdb50a38e92e561b2",
+        "snapshot": "inputs/frozen/next19/REVERSE_CHAIN_CONTACT.md",
+        "bytes": 7091,
+        "sha256": "ebad5f5750bb1d8429fb7c5108845440e06f588b790f3a479d987012408f64a4",
+        "historical_sha256": "9968fd08f8d780a9591a684781ef6fa019b81a582f29b510f4e77041dcc0ffd0",
+        "historical_bytes": 6887,
+        "historical_blob_oid": "d8efb8958e12041ab08167983632f5646b7a036c"
+      }
+    ]
+  },
+  {
+    "predicate": 45,
+    "id": "L_REVERSE_TAIL",
+    "sources": [
+      {
+        "path": "next19/TWO_ROOT_REVERSE_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e8888c3c15b9e5033bc8b046d6c2543e0aefc09b",
+        "snapshot": "inputs/frozen/next19/TWO_ROOT_REVERSE_CONTACT.md",
+        "bytes": 6787,
+        "sha256": "9588c36dfdec05317890149ec3a949f8fddbdebc62dc8b2717773fcbe3ff569c",
+        "historical_sha256": "20083b084ac549840602d1394771a318a2c537fff4a9004380423bd6a960c17f",
+        "historical_bytes": 6583,
+        "historical_blob_oid": "6344cc00ec82d68d1d019f531d3c7aa4407758c6"
+      },
+      {
+        "path": "next19/SINGLETON_EQUALITY_REVERSE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "09b7e78a2e54731bdef44c39a38362c532b550ab",
+        "snapshot": "inputs/frozen/next19/SINGLETON_EQUALITY_REVERSE.md",
+        "bytes": 9744,
+        "sha256": "899ef696b18835e67262f29a7bb6aecde0b750cf026d0b95e316f45cdad202a0",
+        "historical_sha256": "fc0ed4836749c2badee5029b31aaa92d66d84986f560451d75e001fb875db883",
+        "historical_bytes": 9570,
+        "historical_blob_oid": "f8a2b99321e5f271430b504d1c1f92074b0df95a"
+      },
+      {
+        "path": "next19/MARGIN_EQUALITY_REVERSE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "96762117d91cdceb8495c948f1e7693cf8fe9208",
+        "snapshot": "inputs/frozen/next19/MARGIN_EQUALITY_REVERSE.md",
+        "bytes": 6801,
+        "sha256": "3130100c3116fd8057b78cdfae7cfb4a29cffdac1c2b12e08c4b0475bb56d5b0",
+        "historical_sha256": "d871390bad0473301c949775189b1a6ebca50fe1e2a0e8858a435cb6b6f9677f",
+        "historical_bytes": 6543,
+        "historical_blob_oid": "518148b8c6c2c8e5c68e98ca4827b1bd434904b2"
+      }
+    ]
+  },
+  {
+    "predicate": 46,
+    "id": "L_Y_PERIODIC",
+    "sources": [
+      {
+        "path": "next19/PERIODIC_Y.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "cb8bfb5137a0b9414b22dd6494468ed67241f09a",
+        "snapshot": "inputs/frozen/next19/PERIODIC_Y.md",
+        "bytes": 2212,
+        "sha256": "969c5ec6bb15725fdfe7a9b5d4341d6dfc9a138f02cc1ace2e1491ad326b5c3b",
+        "historical_sha256": "848f98abdc924b348f05cbbbd5a8a552d790c9bc6c988abedb77ed3e29b8c138",
+        "historical_bytes": 1948,
+        "historical_blob_oid": "b67271f146e8e8dd08d989a7dd31c8adaba86c5c"
+      }
+    ]
+  }
+]

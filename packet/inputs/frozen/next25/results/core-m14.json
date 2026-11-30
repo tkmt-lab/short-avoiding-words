@@ -1,0 +1,132 @@
+{
+  "kind": "core_only_exact_three_screen_scan",
+  "parameters": [
+    {
+      "m": 14,
+      "r": 2,
+      "l": 2,
+      "L": 3,
+      "e": 7,
+      "cores": 1235520,
+      "expected": 1235520,
+      "complete": true,
+      "K4": 1235273,
+      "K5": 242,
+      "J_E": 5,
+      "survivors": 0,
+      "fingerprint_sum": "14132243336852680512",
+      "fingerprint_xor": "18444597829156061824",
+      "stop_reason": "",
+      "first_1000": {
+        "K4": 1000,
+        "K5": 0,
+        "J_E": 0,
+        "survivors": 0,
+        "fingerprint_sum": "13816070673699639280",
+        "fingerprint_xor": "1134695999993292"
+      }
+    },
+    {
+      "m": 14,
+      "r": 2,
+      "l": 2,
+      "L": 4,
+      "e": 6,
+      "cores": 8648640,
+      "expected": 8648640,
+      "complete": true,
+      "K4": 8648592,
+      "K5": 46,
+      "J_E": 2,
+      "survivors": 0,
+      "fingerprint_sum": "3844394969610150720",
+      "fingerprint_xor": "2024495797272161152",
+      "stop_reason": "",
+      "first_1000": {
+        "K4": 1000,
+        "K5": 0,
+        "J_E": 0,
+        "survivors": 0,
+        "fingerprint_sum": "14791205698729229652",
+        "fingerprint_xor": "276664613354630240"
+      }
+    },
+    {
+      "m": 14,
+      "r": 2,
+      "l": 2,
+      "L": 5,
+      "e": 5,
+      "cores": 51891840,
+      "expected": 51891840,
+      "complete": true,
+      "K4": 51891840,
+      "K5": 0,
+      "J_E": 0,
+      "survivors": 0,
+      "fingerprint_sum": "7438762585676624000",
+      "fingerprint_xor": "14185808873962517120",
+      "stop_reason": "",
+      "first_1000": {
+        "K4": 1000,
+        "K5": 0,
+        "J_E": 0,
+        "survivors": 0,
+        "fingerprint_sum": "14003789638220001725",
+        "fingerprint_xor": "2516782116809467"
+      }
+    },
+    {
+      "m": 14,
+      "r": 2,
+      "l": 3,
+      "L": 3,
+      "e": 6,
+      "cores": 8648640,
+      "expected": 8648640,
+      "complete": true,
+      "K4": 8648592,
+      "K5": 48,
+      "J_E": 0,
+      "survivors": 0,
+      "fingerprint_sum": "3844394969610150720",
+      "fingerprint_xor": "2024495797272161152",
+      "stop_reason": "",
+      "first_1000": {
+        "K4": 1000,
+        "K5": 0,
+        "J_E": 0,
+        "survivors": 0,
+        "fingerprint_sum": "14791205698729229652",
+        "fingerprint_xor": "276664613354630240"
+      }
+    },
+    {
+      "m": 14,
+      "r": 3,
+      "l": 3,
+      "L": 4,
+      "e": 4,
+      "cores": 259459200,
+      "expected": 259459200,
+      "complete": true,
+      "K4": 259459052,
+      "K5": 148,
+      "J_E": 0,
+      "survivors": 0,
+      "fingerprint_sum": "8152940002272986624",
+      "fingerprint_xor": "13690954563103717376",
+      "stop_reason": "",
+      "first_1000": {
+        "K4": 1000,
+        "K5": 0,
+        "J_E": 0,
+        "survivors": 0,
+        "fingerprint_sum": "7081355094004815742",
+        "fingerprint_xor": "54669917208035544"
+      }
+    }
+  ],
+  "cpu_s": 10.3424,
+  "general_O3": "UNRESOLVED"
+}

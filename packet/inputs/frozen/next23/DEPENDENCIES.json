@@ -1,0 +1,781 @@
+[
+  {
+    "stage": "構造・Γ・e=0/1・短鎖1・旧候補",
+    "scope": "next9〜15をnext16に集約",
+    "sources": [
+      {
+        "path": "next16/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "aef1e10c7c239ce9a1b5b2830fe01fc0c803e99e",
+        "snapshot": "inputs/frozen/next16/PROOF.md",
+        "bytes": 32928,
+        "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+        "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+        "historical_bytes": 32635,
+        "historical_blob_oid": "91a338c8cc230280a81466c241e1c29110b52f55"
+      }
+    ],
+    "existing_review": "check-6〜10によるこの全体の点検なし。check-7が定義参照したことを各段のPASSへ広げない。"
+  },
+  {
+    "stage": "O1全体",
+    "scope": "r=1,l=1,L≥2,e≥2",
+    "sources": [
+      {
+        "path": "next17/O1_GENERAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+        "snapshot": "inputs/frozen/next17/O1_GENERAL.md",
+        "bytes": 7905,
+        "sha256": "0b076cf5d1eaea69c7dbd5ccb1370230b716ff6d4ef533b88ced656c25cd2d6b",
+        "historical_sha256": "4638a01dd4cbbee8b3ef9e568e19debc2414a96fcadf3a42fcda3bc75ab1274e",
+        "historical_bytes": 7641,
+        "historical_blob_oid": "c8fb34c382ff2cb2ca6a69fac28842bfeb871ffb"
+      },
+      {
+        "path": "next17/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+        "snapshot": "inputs/frozen/next17/PROOF.md",
+        "bytes": 18671,
+        "sha256": "b650c0442fb995cba5fdfb76bcae5e0670bfe5f9bf0056cf0c7db5d0ef56e5f4",
+        "historical_sha256": "327c350b96703281cb8620c1020618c1eba4cb51c1aefb7b42eb226e71364316",
+        "historical_bytes": 18380,
+        "historical_blob_oid": "8298fe36c72d46988402560161361db005482e2e"
+      },
+      {
+        "path": "next17/NO_DOUBLE_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d54d4e7b646a4f4c548b65fa178dc6760dc213e3",
+        "snapshot": "inputs/frozen/next17/NO_DOUBLE_CONTACT.md",
+        "bytes": 7661,
+        "sha256": "2d57922e1f7a8afb7f187f5dfd2f346d9c542368cc4e0684f035c25ac397b691",
+        "historical_sha256": "5da0840c6b3576adcd6d41750a85a460d74b17557abfccbeb6a6e5b229bb4653",
+        "historical_bytes": 7397,
+        "historical_blob_oid": "276ba1e1ebfeda8150a24a051db85d2175307928"
+      }
+    ],
+    "existing_review": "check-6：一般の任意n/σの散文点検と別実装。三入力のbytes一致。"
+  },
+  {
+    "stage": "O2全体",
+    "scope": "r=1,2≤l≤L,e≥2",
+    "sources": [
+      {
+        "path": "next18/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "67c7cb24a39d591115a29c009c174c190fd4af95",
+        "snapshot": "inputs/frozen/next18/PROOF.md",
+        "bytes": 10588,
+        "sha256": "4b58c34fd693d475d65cf45b85ada1481f559ccbe32a2f8a34ddc9913a352501",
+        "historical_sha256": "e04085d2b55fb6f6a48202b5a4cdaeb9c14af9fb130ac47a474dc77267c5bd39",
+        "historical_bytes": 10324,
+        "historical_blob_oid": "12bb23f05541a8ab6f0814b4048ea62b20ab6708"
+      }
+    ],
+    "existing_review": "check-7：一般の任意n/σの散文点検と別実装。入力bytes一致。"
+  },
+  {
+    "stage": "P=Y",
+    "scope": "r=l=L=1",
+    "sources": [
+      {
+        "path": "next19/PY_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "cb8bfb5137a0b9414b22dd6494468ed67241f09a",
+        "snapshot": "inputs/frozen/next19/PY_COMPLETE.md",
+        "bytes": 2222,
+        "sha256": "b8350c819d31ffb1148a39012c5caeeb54ea3c537ee7e9c1fbf28d0118c11ac9",
+        "historical_sha256": "265e518a05fe45f3c48aab1de0d6fdced29c2fc8bc6dd9e7e163ab4a9cd97e0a",
+        "historical_bytes": 1952,
+        "historical_blob_oid": "7a7bbed52579b15b08e2047af2e019e7bef14f1b"
+      },
+      {
+        "path": "next19/PY_NONAP.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "eef0f4b981b2b417ec504260ce3676ff15f070cd",
+        "snapshot": "inputs/frozen/next19/PY_NONAP.md",
+        "bytes": 4342,
+        "sha256": "44a93199eca85c9eeab762aa006de1bce6818d770cec32b100384565800e0884",
+        "historical_sha256": "abbac9e4d86c85cb1f6817c74adb75a3b6acd06ec40ae3afd4f1b382e05c23fe",
+        "historical_bytes": 4078,
+        "historical_blob_oid": "84d08281d6d094232920fb9909ef75f4342e230f"
+      },
+      {
+        "path": "next19/PERIODIC_PY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "cb8bfb5137a0b9414b22dd6494468ed67241f09a",
+        "snapshot": "inputs/frozen/next19/PERIODIC_PY.md",
+        "bytes": 5203,
+        "sha256": "cf13e2ce9ad852cf36e9261da50ff025403699624d578f97ad48d0a634bcf132",
+        "historical_sha256": "7f26f6d4965db724731c04abb920aae147fcc35cf8de0307efa60d8c84e9bb70",
+        "historical_bytes": 4939,
+        "historical_blob_oid": "411d030269e248a842bf6c27c6eae718b11d2ed8"
+      },
+      {
+        "path": "next16/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "aef1e10c7c239ce9a1b5b2830fe01fc0c803e99e",
+        "snapshot": "inputs/frozen/next16/PROOF.md",
+        "bytes": 32928,
+        "sha256": "21dfe44e45d40a30941dcf018ad6ada46de35f8520d7fb6588e0a1051d66dbea",
+        "historical_sha256": "11d236ece65990e6cb674621db7bd2633b27185358ba93f34fabd0fdb45f3944",
+        "historical_bytes": 32635,
+        "historical_blob_oid": "91a338c8cc230280a81466c241e1c29110b52f55"
+      }
+    ],
+    "existing_review": "check-6〜10の該当する全体点検なし。"
+  },
+  {
+    "stage": "O3のl<rと均衡",
+    "scope": "Pi1/Pi2",
+    "sources": [
+      {
+        "path": "next19/WEIGHTED_PAIR.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "eef0f4b981b2b417ec504260ce3676ff15f070cd",
+        "snapshot": "inputs/frozen/next19/WEIGHTED_PAIR.md",
+        "bytes": 3222,
+        "sha256": "b2b08d971fdc907222d0a5cc3172bd8ba3b237862a73ccbe54c33062c73c52bb",
+        "historical_sha256": "18563ee6e65e64d35dec492b49db443e9235a6564141eda9ccb6666f36960835",
+        "historical_bytes": 2958,
+        "historical_blob_oid": "e09459524be98435a7a99566b09a75ca6ab741af"
+      },
+      {
+        "path": "next19/BALANCED_GENERAL.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "ee329b194e68580ff11b82336b271230fef773c6",
+        "snapshot": "inputs/frozen/next19/BALANCED_GENERAL.md",
+        "bytes": 3924,
+        "sha256": "142dea12baf168c12b7b489db73f15e875b7ef9fc3a17712f3e9e984c033a3a8",
+        "historical_sha256": "f19e73b4ab82d70564017e47e117bc59af3f6d4e05baa951be385cdc3e59a813",
+        "historical_bytes": 3660,
+        "historical_blob_oid": "e814a336d31d123b80eaee2fd790e94ab7ad03c6"
+      }
+    ],
+    "existing_review": "check-6〜10の全体点検なし。"
+  },
+  {
+    "stage": "O3の密度と整数剛性",
+    "scope": "Pi3及びL_COUNT",
+    "sources": [
+      {
+        "path": "next19/GENERAL_EXTRA.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "c25545bcf8813fed2f2e037b775d267c190db13f",
+        "snapshot": "inputs/frozen/next19/GENERAL_EXTRA.md",
+        "bytes": 8290,
+        "sha256": "a18b580ab478d14667febd976f996b0d9785b6e3f22e9e228a2d4b00c335b063",
+        "historical_sha256": "c6d2345f25cdfbbb14fb2cde6d207cd605fb0d668d7d3be0ff4162b260dd22c0",
+        "historical_bytes": 8026,
+        "historical_blob_oid": "952c6c387daafc42375c84386cc40d5927770554"
+      },
+      {
+        "path": "next19/CYCLOTOMIC_RIGIDITY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "2d49981dacc3e66f6a233852a3ce009324df6956",
+        "snapshot": "inputs/frozen/next19/CYCLOTOMIC_RIGIDITY.md",
+        "bytes": 9625,
+        "sha256": "be2f5653d5f749adcac30805b12522283046353ba4f04c273ddbcfef64c1fde5",
+        "historical_sha256": "e0d0dd782238ff46ca83f132d5e91663530a22113af3ac83df74f1cc3e57e9a8",
+        "historical_bytes": 9395,
+        "historical_blob_oid": "c3ba769c450892d424fd03a5a524beb87aca8ce7"
+      },
+      {
+        "path": "next19/ALL_INTERVAL_RIGIDITY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ceca388471e0082c450407886acda464a6ba37f",
+        "snapshot": "inputs/frozen/next19/ALL_INTERVAL_RIGIDITY.md",
+        "bytes": 10215,
+        "sha256": "80290793d4f2c3ee810bcc4028b5947e0085fb4bb129df72202376bfca8ee9e1",
+        "historical_sha256": "79f8ad41b068d604dbc82e67b5beb580689d2e6b649f7a6656955667ccdf2e9c",
+        "historical_bytes": 10044,
+        "historical_blob_oid": "f5ad6fbd1a75bfac8d791e4f6fa22994b5d1670c"
+      },
+      {
+        "path": "next19/CONTACT_COUNT_CORRECTED.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ceca388471e0082c450407886acda464a6ba37f",
+        "snapshot": "inputs/frozen/next19/CONTACT_COUNT_CORRECTED.md",
+        "bytes": 9678,
+        "sha256": "b83b6d271752cb10d6437ade960c214ab24061a8842cbe856bcb085024364943",
+        "historical_sha256": "15a3187c043c2f9b5dc331e33ebe14f446cb1acde6192e6298e2611ecd42cab4",
+        "historical_bytes": 9414,
+        "historical_blob_oid": "a45adcefcd19d96e3c391a454b88ff99739d10cf"
+      }
+    ],
+    "existing_review": "check-6〜10のこれら全体の点検なし。"
+  },
+  {
+    "stage": "接触・実費用・幾何・EEE・逆順条件",
+    "scope": "Pi4〜8とL系の対応する十分条件",
+    "sources": [
+      {
+        "path": "next21/CONDITION_CATALOG.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e498f11ef56739d10e7638f542f421f54cb90e91",
+        "snapshot": "inputs/frozen/next21/CONDITION_CATALOG.md",
+        "bytes": 14206,
+        "sha256": "b6056422ae02568004efc3e08a9f045537fa57c3e879693270971dcaf00b84c5",
+        "historical_sha256": "d2b33b842280926b661aeb60a4873151739b616102d8f6772549b808dd4e59fb",
+        "historical_bytes": 13942,
+        "historical_blob_oid": "24e026ef727cd54e1dcb77afcebac07fe29fce84"
+      },
+      {
+        "path": "next21/CLAIM_REGISTRY.json",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ae0855765ce568513b6c16c7cd71ed152968fc6",
+        "snapshot": "inputs/frozen/next21/CLAIM_REGISTRY.json",
+        "bytes": 175738,
+        "sha256": "25c6012e34925bdc78278e3b15809c43d939cf8d395b683c6cdb8c7d32e609fd",
+        "historical_sha256": "953c577d23ffd01574c4c4dd2b7a0b083c19fabe10cfd5fb5a637bff87e5bcf7",
+        "historical_bytes": 171216,
+        "historical_blob_oid": "d6afc69afc4d5c5ec34a9d30a855b9a87ee2a572"
+      }
+    ],
+    "existing_review": "check-8はDEPTH_CONTACT等の限定帰着/有限点検。これら全条件の一般証明の点検ではない。"
+  },
+  {
+    "stage": "局所根障害と帰着",
+    "scope": "Pi6,Pi9〜13等",
+    "sources": [
+      {
+        "path": "next20/ROOT_OBSTRUCTIONS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "6a6c0b9ce545685a47379eb23b5de2d34715efde",
+        "snapshot": "inputs/frozen/next20/ROOT_OBSTRUCTIONS.md",
+        "bytes": 5950,
+        "sha256": "dc9be2195984abb5861cf8276b03adbb910ec299434638fa4db5607e9272d277",
+        "historical_sha256": "7bb77310bc225c50f529173927d74458c2d3dc638d884aaa813297eefdb88a84",
+        "historical_bytes": 5686,
+        "historical_blob_oid": "f7c2f6001552b521b74875325cddce1c1617a505"
+      },
+      {
+        "path": "next20/ROOT_OBSTRUCTION_REDUCTION.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "488cd6c99c6a38375e2790efd14ac89a91400e92",
+        "snapshot": "inputs/frozen/next20/ROOT_OBSTRUCTION_REDUCTION.md",
+        "bytes": 6424,
+        "sha256": "8a1b4edfd3f8462001ef60ed5fe6923413ecc6e8d487e83d79155f442afce5d3",
+        "historical_sha256": "0130ca6300efba9d679ad1d4ecd5b873a07ea1c98be4e335c46820ddce23c5e1",
+        "historical_bytes": 6160,
+        "historical_blob_oid": "bc91522fb624c3c65f5f8ac85d3ed524238171d9"
+      },
+      {
+        "path": "next20/LATE_P1_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "2a3831977f3cc27a2614d262b5a8825ba901f989",
+        "snapshot": "inputs/frozen/next20/LATE_P1_CONTACT.md",
+        "bytes": 5100,
+        "sha256": "87a178fa886db995460fbcc22e4336a8f455064bd225fe4cc0ac01e7a3e039dc",
+        "historical_sha256": "dfe661265c25ae1641321209089c0df61ef78a5220eec7ecc010ace4e075d50b",
+        "historical_bytes": 4836,
+        "historical_blob_oid": "349abed9b93e6ff03af4bb91c23615114e32442f"
+      }
+    ],
+    "existing_review": "check-6〜10の局所表全体の点検なし。C1/C2の個別帰着は下の範囲。"
+  },
+  {
+    "stage": "短い向き",
+    "scope": "S_SHORTとその先行F1/F2",
+    "sources": [
+      {
+        "path": "next19/SHORT_ROOT_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d25e6f78f87729bc4cc2cde5b4ee9d0674094d65",
+        "snapshot": "inputs/frozen/next19/SHORT_ROOT_COMPLETE.md",
+        "bytes": 2083,
+        "sha256": "0485823457cee0afd7fb0af48fbc29c8f0b7f2f2148098064255caeae41b6f3f",
+        "historical_sha256": "a70ac099bd05f52e3a195cd4d4de871d6c0e4c34ac0b532e1f09e2563415a688",
+        "historical_bytes": 1865,
+        "historical_blob_oid": "40039c3ec04c0cbf08d470141bf3446c6d11314a"
+      },
+      {
+        "path": "next19/F1_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d25e6f78f87729bc4cc2cde5b4ee9d0674094d65",
+        "snapshot": "inputs/frozen/next19/F1_COMPLETE.md",
+        "bytes": 6959,
+        "sha256": "5c6ded5021167fe46ab9f2af605e32270b8b531ce5a83fa18db9de0ec1f41f18",
+        "historical_sha256": "36c4fd515e6e2a9455272d27079fa4b25f81caca0aa9fa5b6120a1eade2e99b2",
+        "historical_bytes": 6740,
+        "historical_blob_oid": "1fe98676de47503a6f84b6daf8d7d3d9c6f07b43"
+      },
+      {
+        "path": "next19/F2_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "3fae07979da081b717f13d6892a3d17e2344ec8c",
+        "snapshot": "inputs/frozen/next19/F2_COMPLETE.md",
+        "bytes": 5476,
+        "sha256": "a9af3c945036c30375165378af3df44eeaf2f057c1391e0129d91a6cb650996b",
+        "historical_sha256": "c88a410e4403fd1c068702c377d3b16a811164c85a20cd18113e5bc27262c5fd",
+        "historical_bytes": 5257,
+        "historical_blob_oid": "04dd2190acefb6e13fa35701b3929585bdb072b0"
+      }
+    ],
+    "existing_review": "check-9はF2の指定依存範囲。S_SHORTの全依存の独立な点検ではない。"
+  },
+  {
+    "stage": "反対向き短弧・AP",
+    "scope": "S_ARCの局所分類とAP部分",
+    "sources": [
+      {
+        "path": "next19/OPPOSITE_SHORT_ARC.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "087d08f1e8ecc338f9e9bcfd4d2931c52f8702cf",
+        "snapshot": "inputs/frozen/next19/OPPOSITE_SHORT_ARC.md",
+        "bytes": 5724,
+        "sha256": "034dd41008b4ecaa50292a93c454a706975289b7ede0f79ba1ee69f5770aadcf",
+        "historical_sha256": "9f1ca053dc0ba7775c2671468f627498499453acf2919bf0c28a6de925fe2810",
+        "historical_bytes": 5492,
+        "historical_blob_oid": "4439969efd1fed50296cc41f91caf6ab56975761"
+      },
+      {
+        "path": "next19/AP_GATE_DEFICIT_COUNT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "a5b3c09f1e7e38d89382251883040b910382b163",
+        "snapshot": "inputs/frozen/next19/AP_GATE_DEFICIT_COUNT.md",
+        "bytes": 8467,
+        "sha256": "7e595473ecf7248e8ca8a658e66c9c392076b9cbc257c2c884012dc4d2af617f",
+        "historical_sha256": "18a2307a191b934a903dd84fac52e5e09711875e7e0174954b0d48abadfa511d",
+        "historical_bytes": 8236,
+        "historical_blob_oid": "4a56e054a65eb3c9b7de07a57515e69b8b267367"
+      }
+    ],
+    "existing_review": "check-6〜10のこの結合全体の点検なし。C1/C2は次行。"
+  },
+  {
+    "stage": "一般C2と拡張C1",
+    "scope": "S_ARCのC1/C2、Pi13",
+    "sources": [
+      {
+        "path": "next20/C2_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "7b707f3650a1cc0b70929d47420b7a0d0e49fe95",
+        "snapshot": "inputs/frozen/next20/C2_COMPLETE.md",
+        "bytes": 4952,
+        "sha256": "576772d60ab0de8601ffe37ff6dae12d0ba711ab753d2a7d2429ce03e999d983",
+        "historical_sha256": "1b8d1f721bd5d1403d2f5e073d9141aadb7de427ddbba461539436315ca4203a",
+        "historical_bytes": 4703,
+        "historical_blob_oid": "d0331e4aab0790e9451f45af83e5b5442cd4523d"
+      },
+      {
+        "path": "next20/C1_EXTENDED.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "488cd6c99c6a38375e2790efd14ac89a91400e92",
+        "snapshot": "inputs/frozen/next20/C1_EXTENDED.md",
+        "bytes": 5379,
+        "sha256": "cb6188a060460e7825dbd5b13ad3de3a7d33072ee92bef5c0f3acb07b1768f92",
+        "historical_sha256": "ed05b3cae81639ec4b8485745d2864878cb8635122e364bf6270f7b7b2ba5842",
+        "historical_bytes": 5115,
+        "historical_blob_oid": "bbaca1ec7e0cf22d7df945432a027811bd31c4ed"
+      }
+    ],
+    "existing_review": "check-9：指定一般C2と二点/密度等。check-10：C1_EXTENDEDの4d<m<6dのC1形。"
+  },
+  {
+    "stage": "旧C2の有限部分",
+    "scope": "r2/3、最短長鎖等",
+    "sources": [
+      {
+        "path": "next19/C2_R2_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e814b206ffe7c27bdc580422fd78a3bf4576926b",
+        "snapshot": "inputs/frozen/next19/C2_R2_COMPLETE.md",
+        "bytes": 4631,
+        "sha256": "f28df22de1837514316f9cad88706c8a0c2d0a3f3a1082240bd73af0caa4a297",
+        "historical_sha256": "a4c66e697b8a9e448aaa79a4740171da530129bbf156f915d5631c960e03e838",
+        "historical_bytes": 4421,
+        "historical_blob_oid": "a83a8db6ddcd9a9a67be47e151e9953a67d81e3a"
+      },
+      {
+        "path": "next19/C2_R3_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "c15c8f3cdfefd9c741f35a56523531fe75200c0b",
+        "snapshot": "inputs/frozen/next19/C2_R3_COMPLETE.md",
+        "bytes": 6270,
+        "sha256": "f208173c57bd07e336891d57bde468de9cd922774e0563f7628ab1cdf672c341",
+        "historical_sha256": "6ac64443574d01f318f702520447f14c1927c344326ae535ebb8e29d118db9a2",
+        "historical_bytes": 6059,
+        "historical_blob_oid": "493a8bdab645d9e11ef4c0291d336e95d1c5958e"
+      },
+      {
+        "path": "next19/C2_BOUNDARY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+        "snapshot": "inputs/frozen/next19/C2_BOUNDARY.md",
+        "bytes": 5831,
+        "sha256": "4db4d2319643dfb64d29d01ddd090f4077ef9567f7510eff18374ef892d5202e",
+        "historical_sha256": "a58bad2ede5f8ae30cc217fd0b6398f655f6168f714c88a22981f39ea17692cd",
+        "historical_bytes": 5629,
+        "historical_blob_oid": "b31cbbac7d43392937eefd4751ce57f8ed1c16b6"
+      },
+      {
+        "path": "next19/C2_MINIMAL_LONG.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ad42d6e604168ee3d88d658f9ce4cbe4268aa0b",
+        "snapshot": "inputs/frozen/next19/C2_MINIMAL_LONG.md",
+        "bytes": 5391,
+        "sha256": "c8616a4f0952dfec990659c50786560316ba0343dec1de1ed96b3d0e73bf19c6",
+        "historical_sha256": "5c8c04f96822b49fcb49b5111554093eeaae8a10339acf30cfe7a1eb49f49d40",
+        "historical_bytes": 5154,
+        "historical_blob_oid": "841844ffa1e574f13d3b80ab5e4b8d8f5124bcf9"
+      }
+    ],
+    "existing_review": "check-8：有限列挙/標本PASS、先行補題全体は未完。check-9がm16の120960幾何を別に確認。新一般C2はこの有限補題に依存しない。"
+  },
+  {
+    "stage": "LOW",
+    "scope": "Pi14〜16",
+    "sources": [
+      {
+        "path": "next20/LOW_C2_ROOT_GATE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "11d2478d3bd8ad65ae6018e165ba1bf630643c44",
+        "snapshot": "inputs/frozen/next20/LOW_C2_ROOT_GATE.md",
+        "bytes": 5916,
+        "sha256": "7f98d3ab33366233110b4f01b5188d0995e7983eabb00cf249ce01fdbac52372",
+        "historical_sha256": "39416de9622b6c887847f20e7e01c2ebf1d0074a37adf424f6cbeef75271074b",
+        "historical_bytes": 5652,
+        "historical_blob_oid": "a886ffb4c6121ef5793559f3dd1b800f975831c6"
+      },
+      {
+        "path": "next20/LOW_C2_COMPLEMENT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b2153f40615a354d035932f66cced962a154103f",
+        "snapshot": "inputs/frozen/next20/LOW_C2_COMPLEMENT.md",
+        "bytes": 5061,
+        "sha256": "2b02f7f64382d76247c74bff60ecde856caf4e04fb32ca6d9bf5f2b6fde831e6",
+        "historical_sha256": "1a973f914d71ca4f904f8784516279a3447a0371cd3d417e0f804effb7e3ca43",
+        "historical_bytes": 4797,
+        "historical_blob_oid": "43a9e9c7f6d904457ef2401abe2ad37e40695d92"
+      }
+    ],
+    "existing_review": "check-10：記載された早いDの十分条件、Δが早いD外、d≥3Δの帯に限定。"
+  },
+  {
+    "stage": "数値R2-B",
+    "scope": "Pi17〜23",
+    "sources": [
+      {
+        "path": "next20/JOINT_B_CONTACT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "1526632f3f6af0c00d38fa56d94bed91f794c5f1",
+        "snapshot": "inputs/frozen/next20/JOINT_B_CONTACT.md",
+        "bytes": 4855,
+        "sha256": "a22d9698ef47a7041a0932bfa4e7b159370a9e646ec0122e42f5980486f00565",
+        "historical_sha256": "33a06f1cf10dc257b91084930b90063ca6eb715e71b4a11f0ed2c2c8cc032a01",
+        "historical_bytes": 4591,
+        "historical_blob_oid": "c5376ad4154c8add953d9bfb17ab79d6ba5fcef1"
+      },
+      {
+        "path": "next20/VIRTUAL_B_COMPONENTS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "30e19ef8791d350248fa7912ef58d41402a53b19",
+        "snapshot": "inputs/frozen/next20/VIRTUAL_B_COMPONENTS.md",
+        "bytes": 6049,
+        "sha256": "5116df4133137e56ca44999e78bda254124c47903ae54203e592386bc7c81a18",
+        "historical_sha256": "13a76f3588dba474ee0cda798687323baf59949fbb6ce091713d5cc1f36be01c",
+        "historical_bytes": 5785,
+        "historical_blob_oid": "bc9971363ced64721ae4fd61fdbcf6422e3cb244"
+      },
+      {
+        "path": "next20/EE_PHASE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "30e19ef8791d350248fa7912ef58d41402a53b19",
+        "snapshot": "inputs/frozen/next20/EE_PHASE.md",
+        "bytes": 5620,
+        "sha256": "a019832d2ea5b2b8eca1647fcdc38350d9384f56f258c1a4ce87ad3e692e588e",
+        "historical_sha256": "e7b1e5130ab0bba5528d9598126868ab8294afb5ba9dee3111d69f1404d3eede",
+        "historical_bytes": 5356,
+        "historical_blob_oid": "bc27d5aad51f26f62b6e873c8851827192f78c89"
+      },
+      {
+        "path": "next20/B_NUMERIC_COMPLETE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "a3645ab953dd950c5adbf2490e0f3d857c22732e",
+        "snapshot": "inputs/frozen/next20/B_NUMERIC_COMPLETE.md",
+        "bytes": 5148,
+        "sha256": "d897fdffea8102ed5133b23ea32074cffdfc2ad3f684b86357bdcba35cca6166",
+        "historical_sha256": "234f97d32354d9d44ff8b86af331f780f2602c42b4b4be683ea579346ca61353",
+        "historical_bytes": 4884,
+        "historical_blob_oid": "8b9438ffa6ac053383449da74ce0ff3c06b1299b"
+      }
+    ],
+    "existing_review": "check-10：η≥0の指定範囲。VIRTUAL単独はE/Eの条件付き、全BはB_NUMERIC_COMPLETEとの接続。"
+  },
+  {
+    "stage": "数値R3-B/C",
+    "scope": "Pi24/Pi25",
+    "sources": [
+      {
+        "path": "next20/R3_B_NUMERIC.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "81341465af55bd418e759dd777ee120a1299fc92",
+        "snapshot": "inputs/frozen/next20/R3_B_NUMERIC.md",
+        "bytes": 7102,
+        "sha256": "2328d051edc2d7083c8eeb16ac387665350e635f01b856bdfd6ecbcc831818b0",
+        "historical_sha256": "d9e1fac7c2caaebbb56097af6ac07ffac165005c38f82049a039f897682127dc",
+        "historical_bytes": 6874,
+        "historical_blob_oid": "74c47dcdd578bdd6303f16d650c0cb02dd294216"
+      },
+      {
+        "path": "next20/R3_C_NUMERIC.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "dc8f3eba49dde55d30a8371279e8e7ee5639913a",
+        "snapshot": "inputs/frozen/next20/R3_C_NUMERIC.md",
+        "bytes": 6512,
+        "sha256": "120aee77523c1c007d46fc90c3222d6616b52eedaa58827ad8f5c24a6256e04f",
+        "historical_sha256": "2ac9dbc1a6cd7eb211bf26a192b554a7d506d0e16bec4de2f1032f45159e207d",
+        "historical_bytes": 6278,
+        "historical_blob_oid": "ebff2c3797040f3ec6d3b7f4e7f2f9686ed0ff3e"
+      }
+    ],
+    "existing_review": "check-10：不等長・η≥0の指定根ラベルの文書。η<0又は次の根交換補足の点検ではない。"
+  },
+  {
+    "stage": "R2-A成分と旧周期窓",
+    "scope": "Pi26〜28",
+    "sources": [
+      {
+        "path": "next20/R2_A_COMPONENTS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "0a6e459e15b786300e58cda84782daa6059c273e",
+        "snapshot": "inputs/frozen/next20/R2_A_COMPONENTS.md",
+        "bytes": 6287,
+        "sha256": "db78fac29db2370ea51f4333b857a1e742d31b941c86e54900aebd13adf85cd1",
+        "historical_sha256": "26eca23a4bbdcddc98b65799011e204946e29bde10b88d72d92366e865c7a83b",
+        "historical_bytes": 6023,
+        "historical_blob_oid": "61eddceaca99bc24131c5657729f19a5c81feb08"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。"
+  },
+  {
+    "stage": "条件の包含と根割当て",
+    "scope": "Pi1〜46の原文対応、R3両向き",
+    "sources": [
+      {
+        "path": "next21/INCLUSIONS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ae0855765ce568513b6c16c7cd71ed152968fc6",
+        "snapshot": "inputs/frozen/next21/INCLUSIONS.md",
+        "bytes": 9788,
+        "sha256": "90006f8ed25c4628701c2dd753d9776e987bc0c5abefd40c78f0baf076baae59",
+        "historical_sha256": "e6b6adf7e46dde6ae812b2556452c3ea2e7189449b7c0fbe6e60f471abd348b5",
+        "historical_bytes": 9528,
+        "historical_blob_oid": "f1ca66748d2324dac878073ef8dd7f5d4d3ef8f4"
+      },
+      {
+        "path": "next21/ROOT_LABELS.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "5ae0855765ce568513b6c16c7cd71ed152968fc6",
+        "snapshot": "inputs/frozen/next21/ROOT_LABELS.md",
+        "bytes": 3415,
+        "sha256": "14a7953cb0ce50d6ebd29a414042866c852ccc8d2c68c878f1fa049cc4bfaa55",
+        "historical_sha256": "22efd9373731598b68fdb77db0a6c195c7a79181b6e32218678bf9ce7dd81777",
+        "historical_bytes": 3151,
+        "historical_blob_oid": "c436aadb10e649ff10332174bd5d4044b530a1ff"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。根交換32写像は同一の作成者の固定検算。"
+  },
+  {
+    "stage": "実E費用・帯・位相",
+    "scope": "J_E/J_BAND/J_V/J_RELAY",
+    "sources": [
+      {
+        "path": "next21/E_TAIL_PAIR.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e498f11ef56739d10e7638f542f421f54cb90e91",
+        "snapshot": "inputs/frozen/next21/E_TAIL_PAIR.md",
+        "bytes": 4953,
+        "sha256": "2e428b952ab5bb7da4f1c266d04cc47e237a4c1d27c3bbb81c0cfe66ab78df78",
+        "historical_sha256": "24312722c81b8a52a0420aff1e9203cf714f5c3399502a1aa74a898bc59b1fa9",
+        "historical_bytes": 4689,
+        "historical_blob_oid": "3f0accfef142829d1e706b9f9b645644d07ba334"
+      },
+      {
+        "path": "next21/R2_A_HALF_BAND.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e498f11ef56739d10e7638f542f421f54cb90e91",
+        "snapshot": "inputs/frozen/next21/R2_A_HALF_BAND.md",
+        "bytes": 4478,
+        "sha256": "7e3d534383bbe1cac26955e6bb31dbbb007bd1e734821005b5fefe2fc19e8fe2",
+        "historical_sha256": "d54b5294f91364823630b2810af2c3c52e16ba08ab88b41d86ecc7bbfc5b9b8a",
+        "historical_bytes": 4214,
+        "historical_blob_oid": "0901b470bf5263f9de9195a73b0090f947e30cb2"
+      },
+      {
+        "path": "next21/EE_PHASE_GATE.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "e498f11ef56739d10e7638f542f421f54cb90e91",
+        "snapshot": "inputs/frozen/next21/EE_PHASE_GATE.md",
+        "bytes": 5038,
+        "sha256": "52580a8ba816cbe3f3545113e89359d51ebc0ea8d70a0ad55a01a54ce75cf9a2",
+        "historical_sha256": "f598908ec5acf076ee369696c9320759bc43278ea11a02ab4206b60a861112dd",
+        "historical_bytes": 4774,
+        "historical_blob_oid": "8bc214939ada66087d3f0bd27cb4d32e84ca2ce7"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。同一の作成者の固定検算/算術のみ。"
+  },
+  {
+    "stage": "真のP_r同周期",
+    "scope": "T22",
+    "sources": [
+      {
+        "path": "next22/TRUE_PR.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b53ccccdcf213bf9d52ddf7cbecb78fb1c6efa49",
+        "snapshot": "inputs/frozen/next22/TRUE_PR.md",
+        "bytes": 3422,
+        "sha256": "b65cfc64551176856e509e14233a83fcdb87802271b0b0d2fe4ccc1cf7793c67",
+        "historical_sha256": "c3c19763906f44f182809dca2dfbdce4a6b92a2d841fc7c363164c2c2b595552",
+        "historical_bytes": 3205,
+        "historical_blob_oid": "d3830df607e520ec774aa9a0cf871a55212bf37b"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。一般rの散文候補、同一の作成者の固定3語と不合法対照。"
+  },
+  {
+    "stage": "通算量",
+    "scope": "J(a)を一般閉鎖条件へは未採用",
+    "sources": [
+      {
+        "path": "next22/JOINT_COST.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b53ccccdcf213bf9d52ddf7cbecb78fb1c6efa49",
+        "snapshot": "inputs/frozen/next22/JOINT_COST.md",
+        "bytes": 3812,
+        "sha256": "7a49c809dd42c92e68e7782189d232a55a1d22663a53026957967a37ca9c6c8f",
+        "historical_sha256": "63ae4ca9266e19170b7f327973c46f6acc52e93e15b7adc69f4ef4522f3a4066",
+        "historical_bytes": 3579,
+        "historical_blob_oid": "7b13abc1bea27ffc6030d03a6da96e0d0ecd6b62"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。一般の全称上界は未証明。"
+  },
+  {
+    "stage": "有限m≤13",
+    "scope": "F13、R21を含むUの有限不在",
+    "sources": [
+      {
+        "path": "next22/FINITE_RESULT.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b53ccccdcf213bf9d52ddf7cbecb78fb1c6efa49",
+        "snapshot": "inputs/frozen/next22/FINITE_RESULT.md",
+        "bytes": 2670,
+        "sha256": "699d58feab24668f41f68e6e6be21a5577ba35822da4f1ac3f9309ddc4a8ce01",
+        "historical_sha256": "8451fff0e4e857e0bc236ec3f9b59c5da81e5bc05b7e112b171bed86a503e5fc",
+        "historical_bytes": 2406,
+        "historical_blob_oid": "3d04bfd92a4e4158cd38c7b3d7e61d1d3af51a6c"
+      },
+      {
+        "path": "next22/results/exhaustive-aggregate.json",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b53ccccdcf213bf9d52ddf7cbecb78fb1c6efa49",
+        "blob_oid": "759b86e9ae0599cb8bd0450339f548e4413f610e",
+        "snapshot": "inputs/frozen/next22/results/exhaustive-aggregate.json",
+        "bytes": 14961,
+        "sha256": "04cd486d2008e6316997710359ceef409008f8b4ad6e957df7208be58fe1074f"
+      }
+    ],
+    "existing_review": "check-6〜10の対象外。同一の作成者のm9別生成/前向き全数と各最大値確認。"
+  },
+  {
+    "stage": "next9〜15の原稿の版",
+    "scope": "next16/PROOFへ接続した八原稿。next16入力保存時のshaとも一致",
+    "sources": [
+      {
+        "path": "next10/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "eb3c08f6de7a57ff4ad1269bd3cd00ce08aef122",
+        "snapshot": "inputs/frozen/next10/PROOF.md",
+        "bytes": 8000,
+        "sha256": "d9827c83dae0585c324d3b95cc256b59cafef5056643a17cd284daf6c82c7e5c",
+        "historical_sha256": "ae337805d93298418bacf69633a484ccaf76369c4bdaa605beae6c7e93055d07",
+        "historical_bytes": 7736,
+        "historical_blob_oid": "d7ffc4b650c8022c28231efd506fdeb6c13e9957"
+      },
+      {
+        "path": "next11/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "d94b2c0a7bd46adfbb4983d50b2235e0d4c90a36",
+        "snapshot": "inputs/frozen/next11/PROOF.md",
+        "bytes": 11629,
+        "sha256": "145dc8566477bb57c7ad8ba10708f98189bdb93360a1b6002c023c7d788cbccb",
+        "historical_sha256": "63e72c596a82bca821a77f98765c90a928bd61e64dda30080acbeb214a809c0a",
+        "historical_bytes": 11370,
+        "historical_blob_oid": "29dbd8618dd5063310fa7d06ef1d2924fa350a8a"
+      },
+      {
+        "path": "next12/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "dc9d724ef3138bb026fbc0010da1e487d59f6582",
+        "snapshot": "inputs/frozen/next12/PROOF.md",
+        "bytes": 10080,
+        "sha256": "3e5c88f599ae9ff792c75f141221174410a53be4e4336d661353da1584ac9d9e",
+        "historical_sha256": "161358e3963c4e28864b9b9b72758d9e4005d29fb6503c6af5cfebf8237e7f63",
+        "historical_bytes": 9803,
+        "historical_blob_oid": "a6712e74ce54b9e70ef33cce5ccfa36f610fc8ed"
+      },
+      {
+        "path": "next13/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "4bbc4d5594bc0e002f1d2c8b07adbfa10fad2e73",
+        "snapshot": "inputs/frozen/next13/PROOF.md",
+        "bytes": 8919,
+        "sha256": "2752bef509a928488c42dd604dfb14478c6006759e12a1591f279db26b1f29db",
+        "historical_sha256": "5611e2d79ff6bb7a8d5845b16bfbc2791af14e23e269858707c5554bf82acc0e",
+        "historical_bytes": 8660,
+        "historical_blob_oid": "cbaf8eda0dd0ac86b7cc0470378ba7e4a1b20043"
+      },
+      {
+        "path": "next14/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "b7a2207bc485990b440b92c15896a1b115a9bf9d",
+        "snapshot": "inputs/frozen/next14/PROOF.md",
+        "bytes": 8613,
+        "sha256": "96c9ca4f0cfb25ac9b9c693be459235d5c717c8beb444f57f9bf2f72a59abeef",
+        "historical_sha256": "b63423367ba642aa31d08211e8b55036baf842b5c8da77501fc7658d86bbf12e",
+        "historical_bytes": 8354,
+        "historical_blob_oid": "48571c6eb0d90de775ea749f6a75a792454dd75c"
+      },
+      {
+        "path": "next15/PROOF.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "c662e425b4fb22ddae45aaff24ec0eb090ba3b52",
+        "snapshot": "inputs/frozen/next15/PROOF.md",
+        "bytes": 7228,
+        "sha256": "7e821eadc8ecc2ec97ac20d74b9f54a7f05bb704d7d60cb24a642d43e3023602",
+        "historical_sha256": "5c643d4d6988719ab8bd581291b7c0dd1a24f7a4c1151771dc36f55759befb85",
+        "historical_bytes": 6969,
+        "historical_blob_oid": "124bf6c139bf546555ed3a5969afaa44b7c93102"
+      },
+      {
+        "path": "next9/REDUCTION.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "afb128e9a88ae22157058cc9ccb22376fd040618",
+        "snapshot": "inputs/frozen/next9/REDUCTION.md",
+        "bytes": 5704,
+        "sha256": "9dcb43074f2f4cf4b4e7fede8460463610e03aad3c759009b47f7b77f4df299a",
+        "historical_sha256": "b905ddad06866b3d5127aae14df7945ad65ac0cd61cbc56681af22e5fcb2322a",
+        "historical_bytes": 5440,
+        "historical_blob_oid": "1fef4adeb9b1a0511071e70f9a0d642eb6291a87"
+      },
+      {
+        "path": "next9/FAMILY.md",
+        "commit": "1d5c590d1a50d651d8d1e17f9cb8214617d6dfca",
+        "last_change_commit": "afb128e9a88ae22157058cc9ccb22376fd040618",
+        "snapshot": "inputs/frozen/next9/FAMILY.md",
+        "bytes": 9153,
+        "sha256": "ca820e4edfcc0d658726fe230529502bcfb8ac38abcfeca76859d0559b2dff74",
+        "historical_sha256": "aa1a31f529d720998ee6581031e08c1e8a4f62922181e3184d6be2634280e6cd",
+        "historical_bytes": 8889,
+        "historical_blob_oid": "346f9a45ff5e7f5a2c2e940330e0eefffd64c64c"
+      }
+    ],
+    "existing_review": "check-6〜10による八原稿全体の点検なし。集約は点検ではない。"
+  }
+]

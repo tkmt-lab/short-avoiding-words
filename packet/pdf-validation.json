@@ -1,0 +1,104 @@
+{
+  "edition": "December prepublication revision of manuscript 1.1",
+  "distribution_version": "1.0.0",
+  "pages": 20,
+  "build": "Two pdfLaTeX passes with the timestamp and options in VERIFY.md.",
+  "inspection": "All 20 pages viewed in a contact sheet for gross layout; all page text, metadata, annotations and links inspected. The final two-pass log reports no overfull boxes or unresolved references.",
+  "preceding_december_candidate": {
+    "edition": "December supplement candidate",
+    "date": "2026-11-23",
+    "pages": 20,
+    "pdf_sha256": "64a88994cd8eba34898fd40fc8cdc3b27bb624dc9776fc35b3f7fca0eb8f3a0b",
+    "tex_sha256": "4a94f1ad297c649fdbd6951bca1841b52efcfc647a75be799cf807b7a795a185",
+    "appendix_sources": {
+      "catalogue.tex": "9a252c107d39a28c41ea77cc621b0fbcbd0efe44fc45b9cabfa5390ceca15163",
+      "finite.tex": "511bec90ba1f966123bd6edd3202eb4e9712c31c0b61f0e0bf7ebb43e17bcfda",
+      "dependencies.tex": "45f02e9a17ec0644b1b81ecc4a4c5a285138119e17fafa9d2ddaec76e1192ea2"
+    },
+    "build": "Two pdfLaTeX passes followed by Poppler rendering, see VERIFY.md.",
+    "inspection_resolution_dpi": 60,
+    "visual_findings": "All 20 pages viewed at overview scale. No gross clipping or overlap; Sections 7–8, predicate names, numeric counts, date, author and AI responsibility checked in the extracted text. Final render identical to the inspected pages after a bookmark correction.",
+    "previous_edition": {
+      "status": "PASS_LAYOUT_OVERVIEW",
+      "date": "2026-11-06",
+      "pages": 19,
+      "all_pages_viewed": true,
+      "inspection_resolution_dpi": null,
+      "inspection_scope": "All 19 pages rendered at maximum dimension 700 pixels and viewed in a contact sheet for gross clipping or overlap; title/date and revised paragraphs checked with pdftotext. Not line-by-line mathematical proof review.",
+      "pdf_sha256": "1728cef550047c7a9934613a2a56a7f338c110b4e3e9bdd0d99d2310263c1bb1",
+      "tex_sha256": "f855e4e30ac2c6296913dc3b0e86af8f81c0b5bc3b8da4a61f87a2d4700e55dc",
+      "appendix_sources": {
+        "catalogue.tex": "9a252c107d39a28c41ea77cc621b0fbcbd0efe44fc45b9cabfa5390ceca15163",
+        "finite.tex": "511bec90ba1f966123bd6edd3202eb4e9712c31c0b61f0e0bf7ebb43e17bcfda",
+        "dependencies.tex": "45f02e9a17ec0644b1b81ecc4a4c5a285138119e17fafa9d2ddaec76e1192ea2"
+      },
+      "build": "pdfLaTeX, TeX Live 2025/dev/Debian; two successful passes; Poppler rendering",
+      "warnings": 0,
+      "visual_findings": "No gross clipping or overlap visible; release version and 23 November 2026 appear on title page.",
+      "edition": "textfix-2026-11-06",
+      "historical_validation_before_textfix_2026_11_06": {
+        "status": "PASS_LAYOUT_OVERVIEW",
+        "date": "2026-11-06",
+        "pages": 19,
+        "all_pages_viewed": true,
+        "inspection_resolution_dpi": 35,
+        "inspection_scope": "All 19 pages in a contact sheet checked for gross clipping/overlap; not a line-by-line readability or mathematical proof review. Title/date extracted with pdftotext.",
+        "pdf_sha256": "092cf54fec102a07eb8bae2ad83eb5f6090220a42716812c1f49d3f593aa93c1",
+        "tex_sha256": "83a884e628cf59eb160a32de64cae034d23871fedcf2aceb4933505d03ecc716",
+        "appendix_sources": {
+          "catalogue.tex": "9a252c107d39a28c41ea77cc621b0fbcbd0efe44fc45b9cabfa5390ceca15163",
+          "finite.tex": "83e7a4bad0e652b4ded186c0e614f7822d2c3735f73c5f654021097b3009ffd4",
+          "dependencies.tex": "45f02e9a17ec0644b1b81ecc4a4c5a285138119e17fafa9d2ddaec76e1192ea2"
+        },
+        "build": "pdfLaTeX, TeX Live 2025/dev/Debian; two successful passes; Poppler rendering",
+        "warnings": 0,
+        "visual_findings": "No gross clipping or overlap visible; release version and 23 November 2026 appear on title page.",
+        "historical_validation_2026_11_05": {
+          "status": "PASS",
+          "date": "2026-11-05",
+          "pages": 19,
+          "all_pages_viewed": true,
+          "inspected_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pdf_sha256": "fbc01b59000d176c04d64c9bcffeee64170de4f7243686cd88fdac367ca07f33",
+          "tex_sha256": "f6689961b1f2c6c70292fbda3efe3f199d0724018d5f021cd8fe167c91e1f3f6",
+          "appendix_sources": {
+            "catalogue.tex": "9a252c107d39a28c41ea77cc621b0fbcbd0efe44fc45b9cabfa5390ceca15163",
+            "finite.tex": "83e7a4bad0e652b4ded186c0e614f7822d2c3735f73c5f654021097b3009ffd4",
+            "dependencies.tex": "45f02e9a17ec0644b1b81ecc4a4c5a285138119e17fafa9d2ddaec76e1192ea2"
+          },
+          "build": "Tectonic cached-only; Poppler 75 dpi rendering",
+          "warnings": 0,
+          "visual_findings": "All 19 final pages inspected; no clipping or overlap. New equality and support-count formulas, bibliography, finite tables and Appendix C dependency outline/table are legible.",
+          "scope": "Document layout and source transcription, not independent acceptance of the mathematics."
+        }
+      }
+    }
+  },
+  "pdf_sha256": "67948c1c9f306555121e4e982411716ed529ec7ae7f72eace7cd6c1f2578d4c5",
+  "tex_sha256": "724a13b9e374ab2c54097a23368cf48e64c316a026806b999aaecb057942bd4c",
+  "appendix_sources": {
+    "catalogue.tex": "3323d3c7f8c11e7c26ba35da524671a7943dec39a267f1c670b92ce6d67a4c01",
+    "finite.tex": "511bec90ba1f966123bd6edd3202eb4e9712c31c0b61f0e0bf7ebb43e17bcfda",
+    "dependencies.tex": "791d22c71fa1fb976eee15e41d59ae480958d8b5e46716f6be2d3b614ccf7a1a"
+  }
+}

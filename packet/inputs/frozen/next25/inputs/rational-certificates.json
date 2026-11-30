@@ -1,0 +1,266 @@
+{
+  "convention": "inequalities form>=0; equalities form=0; all coefficients exact rational",
+  "forms": {
+    "IE": {
+      "e": 1,
+      "d": -2,
+      "q": 1
+    },
+    "IF": {
+      "r": 1,
+      "d": -1,
+      "Delta": 1,
+      "constant": -2
+    },
+    "IR": {
+      "r": 1,
+      "L": -1,
+      "Delta": 1,
+      "theta": -2
+    },
+    "IL": {
+      "L": 1,
+      "Delta": -1,
+      "constant": -2
+    },
+    "Itheta": {
+      "theta": 1,
+      "constant": -1
+    },
+    "ID4": {
+      "Delta": 1,
+      "constant": -4
+    },
+    "Ieps": {
+      "eps": 1
+    },
+    "IdD": {
+      "d": 1,
+      "Delta": -1,
+      "constant": -2
+    },
+    "HE": {
+      "e": 1,
+      "d": -4,
+      "Delta": 1,
+      "r": 2,
+      "L": 1
+    },
+    "HM": {
+      "m": 1,
+      "d": -4,
+      "Delta": 1
+    },
+    "HD": {
+      "Delta": 1,
+      "q": -2,
+      "eps": -1
+    },
+    "Icycle": {
+      "e": 2,
+      "d": -7,
+      "Delta": 4,
+      "c": 3
+    },
+    "Ic": {
+      "d": 1,
+      "Delta": -1,
+      "c": -1
+    },
+    "IA": {
+      "alpha": 1,
+      "g": -1,
+      "c": 1
+    },
+    "IB": {
+      "c": 1,
+      "beta": 2,
+      "d": -3,
+      "Delta": 2
+    },
+    "IV": {
+      "c": 1,
+      "beta": 1,
+      "d": -3,
+      "Delta": 2
+    },
+    "Ibeta": {
+      "beta": 1
+    },
+    "Ies": {
+      "e": 1,
+      "s": -1
+    },
+    "Iet": {
+      "e": 1,
+      "s": -1,
+      "t": -1
+    },
+    "Is": {
+      "s": 1,
+      "g": -1,
+      "c": 1
+    },
+    "It": {
+      "t": 2,
+      "d": -3,
+      "Delta": 2,
+      "c": 1
+    },
+    "Hs": {
+      "s": 1,
+      "alpha": -1,
+      "beta": -1
+    },
+    "Hg": {
+      "g": 1,
+      "d": -2,
+      "Delta": 1
+    }
+  },
+  "certificates": [
+    {
+      "id": "same_blocked_cycle",
+      "nonnegative": {
+        "Ies": 2,
+        "IA": 2,
+        "IB": 1
+      },
+      "equalities": {
+        "Hs": 2,
+        "Hg": 2
+      },
+      "target": {
+        "e": 2,
+        "d": -7,
+        "Delta": 4,
+        "c": 3
+      }
+    },
+    {
+      "id": "same_unblocked_cycle",
+      "nonnegative": {
+        "Ies": 2,
+        "IA": 2,
+        "IV": 1,
+        "Ibeta": 1
+      },
+      "equalities": {
+        "Hs": 2,
+        "Hg": 2
+      },
+      "target": {
+        "e": 2,
+        "d": -7,
+        "Delta": 4,
+        "c": 3
+      }
+    },
+    {
+      "id": "different_cycles",
+      "nonnegative": {
+        "Iet": 2,
+        "Is": 2,
+        "It": 1
+      },
+      "equalities": {
+        "Hg": 2
+      },
+      "target": {
+        "e": 2,
+        "d": -7,
+        "Delta": 4,
+        "c": 3
+      }
+    },
+    {
+      "id": "cycle_to_integer_budget",
+      "nonnegative": {
+        "Icycle": 1,
+        "Ic": 3
+      },
+      "equalities": {
+        "HD": -1
+      },
+      "target": {
+        "e": 2,
+        "d": -4,
+        "q": 2,
+        "eps": 1
+      }
+    },
+    {
+      "id": "F_cycle_budget",
+      "nonnegative": {
+        "IE": 1,
+        "IF": 2,
+        "IL": 1
+      },
+      "equalities": {
+        "HE": -1
+      },
+      "target": {
+        "q": 1,
+        "constant": -6
+      }
+    },
+    {
+      "id": "L_cycle_budget",
+      "nonnegative": {
+        "IE": 1,
+        "IR": 2,
+        "IL": 3,
+        "Itheta": 4
+      },
+      "equalities": {
+        "HE": -1
+      },
+      "target": {
+        "d": 2,
+        "Delta": -2,
+        "q": 1,
+        "constant": -10
+      }
+    },
+    {
+      "id": "L_Delta_ge_4_m_ge_28",
+      "nonnegative": {
+        "IE": 2,
+        "IR": 4,
+        "IL": 6,
+        "Itheta": 8,
+        "ID4": 2,
+        "Ieps": 1
+      },
+      "equalities": {
+        "HE": -2,
+        "HM": 1,
+        "HD": 1
+      },
+      "target": {
+        "m": 1,
+        "constant": -28
+      }
+    },
+    {
+      "id": "basic_m_ge_3Delta8",
+      "nonnegative": {
+        "IdD": 4
+      },
+      "equalities": {
+        "HM": 1
+      },
+      "target": {
+        "m": 1,
+        "Delta": -3,
+        "constant": -8
+      }
+    }
+  ],
+  "integer_steps": [
+    "2*(e-2d+q)+eps>=0, integer e-2d+q and eps in {0,1} imply e-2d+q>=0",
+    "q=floor(Delta/2), Delta=2q+eps, eps in {0,1}",
+    "F: q>=6 implies Delta>=12",
+    "L with Delta=3: 2d>=15 and integer d imply d>=8 and m>=29"
+  ]
+}

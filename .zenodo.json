@@ -1,0 +1,39 @@
+{
+  "title": "Short avoiding words for binary automata with a fixed state and a cyclic complement",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "creators": [
+    {
+      "name": "Takimoto, Tatsuhiko",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/1607.04025v1",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.4230/LIPIcs.MFCS.2021.46",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tkmt-lab/short-avoiding-words",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For binary automata with a fixed state and a cyclic complement, rank n-2 and a main cycle of length two, with at least two states on additional cycles and a longer incoming chain of length at least two, the paper constructs a word of length at most 2n-2 avoiding the distinguished state, without assuming synchronization. Sufficient contact conditions for longer main cycles, an assembled partial result outside an explicitly specified residual family under synchronization, and two finite-parameter coverage results in Section 8 are included. The general case and the residual family remain open. The Python verifier replays m=6..8 and checks saved larger records; it is not a formal proof certificate.</p><p>Tatsuhiko Takimoto is the author and is responsible for the manuscript. AI tools assisted exploration, implementation, checking and drafting.</p><p>Licences: article text and data CC BY 4.0; code Apache-2.0 (see LICENSE).</p>",
+  "keywords": [
+    "avoiding words",
+    "synchronizing automata",
+    "finite automata",
+    "preimage problems",
+    "partial theorem"
+  ]
+}

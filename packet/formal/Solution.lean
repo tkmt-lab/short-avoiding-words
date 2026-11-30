@@ -1,0 +1,3 @@
+-- No Lean proof is provided in this packet.
+-- Challenge.lean defines the statement of the main structural theorem.
+-- This file intentionally contains neither a theorem declaration nor `sorry`.

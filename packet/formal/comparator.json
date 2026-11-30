@@ -1,0 +1,13 @@
+{
+  "status": "not_run_no_solution",
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "statement_definition": "ShortAvoiding.MainTheoremStatement",
+  "theorem_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "note": "L1 statement definition only. No proof theorem exists for comparison; no comparator/kernel result is asserted."
+}
